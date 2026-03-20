@@ -13,9 +13,4 @@ export const menuData: MenuItem[] = [
     title: "Accessories",
     path: "/shop-with-sidebar",
   },
-
-  {
-    title: "Contact",
-    path: "/contact",
-  },
 ];
