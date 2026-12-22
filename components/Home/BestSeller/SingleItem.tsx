@@ -89,10 +89,10 @@ const SingleItem = ({ item }: { item: Product }) => {
   return (
     <div className="group">
       <div
-        className="relative overflow-hidden rounded-xl bg-card min-h-[403px]"
+        className="relative overflow-hidden rounded-xl bg-card"
       >
         <div className="text-center px-4 py-7.5">
-          <h3 className="font-semibold text-lg text-dark-6 ease-out duration-200 hover:text-green-bright mb-1.5">
+          <h3 className="font-semibold text-lg text-dark-6 ease-out duration-200 hover:text-green-bright mb-1.5 line-clamp-2 min-h-14">
             <Link href={`/products/${item?.slug}`}>{item.title}</Link>
           </h3>
 
@@ -108,10 +108,11 @@ const SingleItem = ({ item }: { item: Product }) => {
           </span>
         </div>
 
-        <div className="flex items-center justify-center">
+        <div className="relative aspect-square w-full">
           <Link href={`/products/${item?.slug}`}>
             <Image
               alt={item.title || "product-image"}
+              className="absolute inset-0 h-full w-full object-contain p-4"
               height={280}
               src={defaultVariant?.image ? defaultVariant.image : ""}
               width={280}

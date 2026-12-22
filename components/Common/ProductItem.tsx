@@ -105,10 +105,11 @@ const ProductItem = ({ item, bgClr = "[#F6F7FB]" }: Props) => {
         }}
       >
         <div
-          className={`relative overflow-hidden flex items-center justify-center rounded-xl bg-card min-h-[270px] mb-4`}
+          className={`relative overflow-hidden flex items-center justify-center rounded-xl bg-card aspect-square w-full mb-4`}
         >
           <Image
             alt={item.title || "product-image"}
+            className="absolute inset-0 h-full w-full object-contain p-4"
             height={250}
             src={defaultVariant?.image ? defaultVariant.image : ""}
             width={250}
