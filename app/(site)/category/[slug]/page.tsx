@@ -17,7 +17,7 @@ export default async function CategoryPage({
   if (!current) notFound();
 
   return (
-    <div className="pt-35 pb-20">
+    <div className="pt-35 lg:pt-28 pb-20">
       <div className="max-w-7xl w-full mx-auto px-4 sm:px-8 xl:px-0">
         <h1 className="text-3xl font-bold text-dark mb-2">{current.title}</h1>
         <p className="text-dark-3 mb-8">{current.description}</p>

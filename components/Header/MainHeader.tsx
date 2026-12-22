@@ -15,29 +15,52 @@ import { useAppSelector } from "@/redux/store";
 const badge =
   "absolute -top-1 -right-1 h-[18px] min-w-[18px] rounded-full bg-brand-neon px-1 text-[10px] font-bold text-brand-black ring-2 ring-white inline-flex items-center justify-center";
 const iconButton = "relative inline-flex h-11 w-11 items-center justify-center rounded-full text-brand-black transition hover:bg-brand-black hover:text-brand-neon";
-const navLink = "flex h-11 items-center px-3 text-sm font-medium text-white transition hover:text-brand-neon whitespace-nowrap";
 
-function Search({ onDone }: { onDone?: () => void }) {
+const searchCategories = [
+  { title: "Phones & Tablets", path: "/category/mobile" },
+  { title: "Laptops & PC", path: "/category/laptops" },
+  ...categoryLinks,
+];
+
+function Search() {
   const router = useRouter();
   const [q, setQ] = useState("");
+  const [category, setCategory] = useState("");
 
   const submit = (e: FormEvent) => {
     e.preventDefault();
-    router.push(`/shop-with-sidebar?q=${encodeURIComponent(q.trim())}`);
-    onDone?.();
+    const params = new URLSearchParams();
+
+    if (q.trim()) params.set("q", q.trim());
+    if (category) params.set("category", category);
+    router.push(`/shop-with-sidebar?${params}`);
   };
 
   return (
-    <form className="flex h-11 w-full items-center rounded-full border border-gray-3 bg-gray-1 p-1 transition focus-within:border-brand-black/40 focus-within:bg-white focus-within:ring-2 focus-within:ring-brand-neon/40" role="search" onSubmit={submit}>
+    <form className="header-search flex h-11 w-full items-center rounded-full border border-gray-3 bg-gray-1 p-1 transition focus-within:border-brand-neon" role="search" onSubmit={submit}>
+      <select
+        aria-label="Category"
+        className="h-full w-28 shrink-0 cursor-pointer truncate border-0 border-r border-gray-4 bg-transparent py-0 pl-3 pr-7 text-xs font-semibold text-brand-black sm:w-44 sm:text-sm"
+        value={category}
+        onChange={(e) => setCategory(e.target.value)}
+      >
+        <option value="">All Categories</option>
+        {searchCategories.map((c) => (
+          <option key={c.path} value={c.path.split("/").pop()}>
+            {c.title}
+          </option>
+        ))}
+      </select>
       <input
         aria-label="Search products"
-        className="min-w-0 flex-1 border-0 bg-transparent px-4 text-base text-brand-black outline-none placeholder:text-dark-3 lg:text-sm"
-        placeholder="Search chargers, earbuds, watches..."
+        className="min-w-0 flex-1 border-0 bg-transparent px-3 text-base text-brand-black placeholder:text-dark-3 lg:text-sm"
+        enterKeyHint="search"
+        placeholder="Search products..."
         type="search"
         value={q}
         onChange={(e) => setQ(e.target.value)}
       />
-      <button aria-label="Search" className="inline-flex h-9 w-12 shrink-0 items-center justify-center rounded-full bg-brand-neon text-brand-black transition hover:bg-brand-black hover:text-brand-neon [&_svg]:h-5 [&_svg]:w-5" type="submit">
+      <button aria-label="Search" className="inline-flex h-9 w-11 shrink-0 items-center justify-center rounded-full bg-brand-neon text-brand-black [&_svg]:h-5 [&_svg]:w-5" type="submit">
         <SearchIcon />
       </button>
     </form>
@@ -76,7 +99,6 @@ function ThemeToggle() {
 
 const MainHeader = ({ headerData }: { headerData?: HeaderSetting | null }) => {
   const [open, setOpen] = useState(false);
-  const [categoriesOpen, setCategoriesOpen] = useState(false);
   const pathname = usePathname();
   const { handleCartClick, cartCount } = useCart();
   const wishlistCount = useAppSelector((state) => state.wishlistReducer.items)?.length;
@@ -84,7 +106,6 @@ const MainHeader = ({ headerData }: { headerData?: HeaderSetting | null }) => {
 
   const closeAll = () => {
     setOpen(false);
-    setCategoriesOpen(false);
   };
 
   useEffect(closeAll, [pathname]);
@@ -121,7 +142,7 @@ const MainHeader = ({ headerData }: { headerData?: HeaderSetting | null }) => {
           <div className="mx-auto hidden max-w-2xl flex-1 lg:block">
             <Search />
           </div>
-          <div className="-mr-2 ml-auto flex items-center gap-1 lg:ml-0">
+          <div className="ml-auto flex items-center gap-1 lg:ml-0">
             <ThemeToggle />
             <Link aria-label="Wishlist" className={iconButton} href="/wishlist">
               <HeartIcon />
@@ -137,43 +158,6 @@ const MainHeader = ({ headerData }: { headerData?: HeaderSetting | null }) => {
         <div className="px-4 pb-2 sm:px-8 lg:hidden">
           <Search />
         </div>
-
-        <nav aria-label="Main" className="hidden bg-brand-black lg:block">
-          <div className="mx-auto flex max-w-7xl items-center gap-1 px-4 sm:px-8 xl:px-1">
-            <div className="relative" onMouseEnter={() => setCategoriesOpen(true)} onMouseLeave={() => setCategoriesOpen(false)}>
-              <button
-                aria-expanded={categoriesOpen}
-                className="mr-2 flex h-11 items-center gap-2 bg-brand-neon px-4 text-sm font-bold text-brand-black"
-                type="button"
-                onClick={() => setCategoriesOpen(true)}
-              >
-                <MenuIcon /> All Categories
-              </button>
-              {categoriesOpen && (
-                <div className="absolute left-0 top-full w-64 rounded-b-xl bg-brand-black py-2 shadow-xl">
-                  {categoryLinks.map((l) => (
-                    <Link key={l.path} className={navLink} href={l.path} onClick={closeAll}>
-                      {l.title}
-                    </Link>
-                  ))}
-                </div>
-              )}
-            </div>
-            {mainLinks.map((l) => (
-              <Link key={l.path} className={navLink} href={l.path}>
-                {l.title}
-              </Link>
-            ))}
-            <div className="-mr-3 ml-auto flex items-center">
-              <span className="mr-1 border-l border-white/20 pl-4 text-xs font-bold uppercase tracking-wider text-brand-neon">Brands</span>
-              {brandLinks.map((l) => (
-                <Link key={l.path} className={navLink} href={l.path}>
-                  {l.title}
-                </Link>
-              ))}
-            </div>
-          </div>
-        </nav>
       </header>
 
       {open && (

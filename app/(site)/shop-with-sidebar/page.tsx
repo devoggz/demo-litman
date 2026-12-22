@@ -7,14 +7,14 @@ import ShopWithSidebarClient from "@/components/Shop/ShopWithSidebarClient";
 export default async function ShopWithSidebarPage({
   searchParams,
 }: {
-  searchParams: Promise<{ q?: string; brand?: string }>;
+  searchParams: Promise<{ q?: string; brand?: string; category?: string }>;
 }) {
-  const { q = "", brand = "" } = await searchParams;
+  const { q = "", brand = "", category = "" } = await searchParams;
   const products = await getAllProducts();
   const categories = await getCategories();
 
   return (
-    <div className="pt-35 pb-20">
+    <div className="pt-35 lg:pt-28 pb-20">
       <div className="max-w-7xl w-full mx-auto px-4 sm:px-8 xl:px-0">
         {q && (
           <p className="mb-6 text-dark">
@@ -23,8 +23,9 @@ export default async function ShopWithSidebarPage({
           </p>
         )}
         <ShopWithSidebarClient
-          key={`${q}|${brand}`}
+          key={`${q}|${brand}|${category}`}
           categories={categories}
+          initialCategory={category || null}
           initialBrands={brand ? [brand] : []}
           initialProducts={products}
           query={q}

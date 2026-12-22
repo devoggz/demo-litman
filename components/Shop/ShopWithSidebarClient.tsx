@@ -41,9 +41,14 @@ export default function ShopWithSidebarClient({
         (!filters.selectedBrands.length ||
           filters.selectedBrands.includes(brandOf(p))) &&
         p.price <= filters.maxPrice &&
-        `${p.title} ${p.shortDescription} ${p.category?.title ?? ""}`
+        query
           .toLowerCase()
-          .includes(query.toLowerCase()),
+          .split(/\s+/)
+          .every((word) =>
+            `${p.title} ${p.shortDescription} ${p.category?.title ?? ""}`
+              .toLowerCase()
+              .includes(word),
+          ),
     )
     .sort((a, b) => b.price - a.price);
 

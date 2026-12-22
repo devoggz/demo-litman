@@ -140,7 +140,7 @@ export default function ProductPageClient({ product }: ProductPageClientProps) {
   };
 
   return (
-    <div className="pt-35 pb-20">
+    <div className="pt-35 lg:pt-28 pb-20">
       <div className="max-w-7xl mx-auto px-4 sm:px-8 xl:px-0">
         {/* Product Grid */}
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 mb-15">
