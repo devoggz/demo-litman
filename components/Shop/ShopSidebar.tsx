@@ -21,12 +21,12 @@ type Props = {
   onFilterChange: (filters: FilterState) => void;
 };
 
-const ICON_ONLY = ["Apple", "Redmi"];
+const ICON_ONLY = ["Apple", "Redmi", "Tecno"];
 
 function BrandLogo({ name }: { name: string }) {
   const [failed, setFailed] = useState(false);
 
-  if (failed) return <span className="text-base font-bold text-dark">{name}</span>;
+  if (failed) return ICON_ONLY.includes(name) ? null : <span className="text-base font-bold text-dark">{name}</span>;
 
   return (
     // eslint-disable-next-line @next/next/no-img-element

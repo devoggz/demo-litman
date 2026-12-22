@@ -12,11 +12,6 @@ export default function HeroBannerItem({
   return (
     <div
       className="relative w-full flex-1 px-6 bg-card rounded-2xl"
-      style={{
-        backgroundBlendMode: "soft-light",
-        backgroundImage: `url('/images/hero/pattern.svg')`,
-        backgroundSize: "auto",
-      }}
     >
       <div className="flex items-center justify-between gap-5 h-full py-6">
         <div className="w-1/2 flex flex-col justify-center">

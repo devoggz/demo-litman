@@ -17,7 +17,7 @@ export const getProductsIdAndTitle = unstable_cache(
     return products as ProductIdAndTitle[];
   },
   ["products"],
-  { tags: ["products"] },
+  { revalidate: 60, tags: ["products"] },
 );
 
 // Get new arrival products
@@ -50,7 +50,7 @@ export const getNewArrivalsProduct = unstable_cache(
     })) as Product[];
   },
   ["products"],
-  { tags: ["products"] },
+  { revalidate: 60, tags: ["products"] },
 );
 
 // Get bestselling products
@@ -87,7 +87,7 @@ export const getBestSellingProducts = unstable_cache(
     })) as Product[];
   },
   ["products"],
-  { tags: ["products"] },
+  { revalidate: 60, tags: ["products"] },
 );
 
 // Get latest products
@@ -120,7 +120,7 @@ export const getLatestProducts = unstable_cache(
     })) as Product[];
   },
   ["products"],
-  { tags: ["products"] },
+  { revalidate: 60, tags: ["products"] },
 );
 
 // GET ALL PRODUCTS
@@ -162,7 +162,7 @@ export const getAllProducts = unstable_cache(
     })) as Product[];
   },
   ["products"],
-  { tags: ["products"] },
+  { revalidate: 60, tags: ["products"] },
 );
 
 // GET PRODUCT BY SLUG
@@ -289,5 +289,5 @@ export const getRelatedProducts = unstable_cache(
     })) as Product[];
   },
   ["related-products"],
-  { tags: ["products"] },
+  { revalidate: 60, tags: ["products"] },
 );

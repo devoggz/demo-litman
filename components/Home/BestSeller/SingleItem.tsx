@@ -90,11 +90,6 @@ const SingleItem = ({ item }: { item: Product }) => {
     <div className="group">
       <div
         className="relative overflow-hidden rounded-xl bg-card min-h-[403px]"
-        style={{
-          backgroundBlendMode: "multiply",
-          backgroundImage: `url('/images/hero/pattern.svg')`,
-          backgroundSize: "auto",
-        }}
       >
         <div className="text-center px-4 py-7.5">
           <h3 className="font-semibold text-lg text-dark-6 ease-out duration-200 hover:text-green-bright mb-1.5">

@@ -105,7 +105,7 @@ const ProductItem = ({ item, bgClr = "[#F6F7FB]" }: Props) => {
         }}
       >
         <div
-          className={`relative overflow-hidden border border-gray-3 flex items-center justify-center rounded-xl bg-${bgClr} min-h-[270px] mb-4`}
+          className={`relative overflow-hidden flex items-center justify-center rounded-xl bg-card min-h-[270px] mb-4`}
         >
           <Image
             alt={item.title || "product-image"}
@@ -130,7 +130,7 @@ const ProductItem = ({ item, bgClr = "[#F6F7FB]" }: Props) => {
           <div className="absolute bottom-0 left-0 flex w-full translate-y-full items-center justify-center gap-2.5 pb-5 duration-200 ease-linear group-hover:translate-y-0">
             <Tooltip content="Quick View" placement="top">
               <button
-                className="flex h-[38px] w-[38px] items-center justify-center rounded-lg border border-gray-3 bg-white text-dark-6 hover:text-green-bright"
+                className="flex h-[38px] w-[38px] items-center justify-center rounded-lg bg-page text-dark-6 hover:text-green-bright"
                 type="button"
                 onClick={(e) => {
                   e.stopPropagation();

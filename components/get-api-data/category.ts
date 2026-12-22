@@ -13,5 +13,5 @@ export const getCategories = unstable_cache(
     return categories as Category[];
   },
   ["categories"],
-  { tags: ["categories"] },
+  { revalidate: 60, tags: ["categories"] },
 );

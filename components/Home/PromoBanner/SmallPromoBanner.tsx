@@ -27,11 +27,6 @@ export default function SmallPromoBanner({
   return (
     <div
       className={`relative z-1 overflow-hidden rounded-2xl bg-card py-10 xl:py-16 px-4 sm:px-7.5 xl:px-10`}
-      style={{
-        backgroundBlendMode: "soft-light",
-        backgroundImage: `url('/images/hero/pattern.svg')`,
-        backgroundSize: "auto",
-      }}
     >
       <div className={`${rightAlign ? "text-right" : ""}`}>
         <span className="block text-lg text-muted mb-1.5">{subtitle}</span>

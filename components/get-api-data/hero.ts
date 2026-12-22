@@ -28,7 +28,7 @@ export const getHeroBanners = unstable_cache(
     return heroBanners as IHeroBanner[];
   },
   ["heroBanners"],
-  { tags: ["heroBanners"] },
+  { revalidate: 60, tags: ["heroBanners"] },
 );
 
 /**
@@ -57,7 +57,7 @@ export const getHeroSliders = unstable_cache(
     return heroSliders as IHeroSlider[];
   },
   ["heroSliders"],
-  { tags: ["heroSliders"] },
+  { revalidate: 60, tags: ["heroSliders"] },
 );
 
 /**
@@ -74,5 +74,5 @@ export const getSingleHeroBanner = async (id: number) =>
       });
     },
     ["single-hero-banner"],
-    { tags: [`single-hero-banner-${id}`] },
+    { revalidate: 60, tags: [`single-hero-banner-${id}`] },
   )();

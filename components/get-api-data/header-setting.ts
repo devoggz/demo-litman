@@ -11,5 +11,5 @@ export const getHeaderSettings = unstable_cache(
     return headerSetting as HeaderSetting;
   },
   ["header-setting"],
-  { tags: ["header-setting"] },
+  { revalidate: 60, tags: ["header-setting"] },
 );

@@ -575,19 +575,19 @@ input[type="search"]::-webkit-search-results-decoration {
 /* Brand only: neon, black, white (neutrals are black/white mixes) */
 :root {
   --color-page: #ffffff;
-  --color-card: color-mix(in srgb, #040d08 4%, #ffffff);
-  --color-soft: color-mix(in srgb, #040d08 8%, #ffffff);
-  --color-line: color-mix(in srgb, #040d08 14%, #ffffff);
+  --color-card: #f1f2f1;
+  --color-soft: #e6e8e7;
+  --color-line: #dcdfdd;
   --color-ink: #040d08;
   --color-muted: color-mix(in srgb, #040d08 68%, #ffffff);
   --color-accent: #040d08; /* neon text is unreadable on white */
 }
 .dark {
   color-scheme: dark;
-  --color-page: #040d08;
-  --color-card: color-mix(in srgb, #ffffff 6%, #040d08);
-  --color-soft: color-mix(in srgb, #ffffff 11%, #040d08);
-  --color-line: color-mix(in srgb, #ffffff 14%, #040d08);
+  --color-page: #000000;
+  --color-card: #0b100d;
+  --color-soft: #141a16;
+  --color-line: #1f2721;
   --color-ink: #ffffff;
   --color-muted: color-mix(in srgb, #ffffff 72%, #040d08);
   --color-accent: #0df205;
@@ -621,3 +621,20 @@ option { background-color: var(--color-page); color: var(--color-ink); }
 .header-search input:focus, .header-search select:focus { outline: none; box-shadow: none; }
 .header-search select:focus-visible { text-decoration: underline; }
 .header-search:focus-within { border-color: #0df205; }
+
+/* surfaces */
+body { background: #eef0ef; }
+.surface-card { background-color: #fff; border: 1px solid #e2e6e3; box-shadow: 0 8px 24px rgb(4 13 8 / 0.07); }
+.surface-card h1, .surface-card h2, .surface-card h3, .surface-card p,
+.surface-card .text-meta-3, .surface-card .text-meta-4, .surface-card .text-meta-5 { color: #1c2420; }
+.surface-card .text-green-bright { color: #087a04; }
+.surface-card [class*="bg-green-bright"] { color: #040d08; }
+.dark body { background: #030504; }
+.dark .bg-white, .dark .surface-card { background-color: #0d110e; }
+.dark .surface-card { border-color: #1a211c; box-shadow: 0 10px 30px rgb(0 0 0 / 0.6); }
+.dark .surface-card h1, .dark .surface-card h2, .dark .surface-card h3, .dark .surface-card p,
+.dark .surface-card .text-meta-3, .dark .surface-card .text-meta-4, .dark .surface-card .text-meta-5,
+.dark .newsletter-text { color: #e8efea; }
+.dark .surface-card .text-green-bright { color: #0df205; }
+.dark .text-dark-6, .dark .text-dark-5 { color: #e8efea; }
+.dark .bg-white.text-dark-6 { background-color: #1a211c; }

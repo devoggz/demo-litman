@@ -21,11 +21,6 @@ export default function LargePromoBanner({
   return (
     <div
       className="relative hidden lg:block  z-1 overflow-hidden rounded-2xl bg-card py-12.5 lg:py-17.5 xl:py-22.5 px-4 sm:px-7.5 lg:px-14 xl:px-19 mb-7.5"
-      style={{
-        backgroundBlendMode: "soft-light",
-        backgroundImage: `url('/images/hero/pattern.svg')`,
-        backgroundSize: "auto",
-      }}
     >
       <div className="max-w-[550px] w-full">
         <span className="block mb-3 text-xl font-medium text-muted">
