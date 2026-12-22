@@ -14,12 +14,12 @@
 /*}*/
 
 @theme {
-  --color-brand-neon: #0df205;
-  --color-brand-black: #040d08;
   --font-*: initial;
   --font-body: "DM Sans", sans-serif;
 
   --color-*: initial;
+  --color-brand-neon: #0df205;
+  --color-brand-black: #040d08;
   --color-current: currentColor;
   --color-transparent: transparent;
   --color-white: #ffffff;
@@ -570,3 +570,19 @@ input[type="search"]::-webkit-search-results-decoration {
   font-size: 16px;
   line-height: 1.5;
 }
+
+/* dark mode */
+.dark { color-scheme: dark; }
+.dark body { background: #0a0f0c; color: #c9d3cc; }
+.dark .bg-white { background-color: #121a15; }
+.dark .bg-gray, .dark .bg-gray-1, .dark .bg-gray-2, .dark .bg-gray-3, .dark .bg-meta { background-color: #1a241d; }
+.dark .bg-dark { background-color: #26382c; }
+.dark .text-dark, .dark .text-brand-black:not(.bg-brand-neon) { color: #eef4f0; }
+.dark .text-dark-2, .dark .text-dark-3, .dark .text-dark-4, .dark .text-body, .dark .text-gray-6, .dark .text-gray-7 { color: #a9b6ad; }
+.dark .hover\:text-brand-neon:hover:not(.bg-brand-neon) { color: #0df205; }
+.dark .hover\:bg-gray-3:hover { background-color: #26382c; }
+.dark .border-gray-3, .dark .border-gray-4 { border-color: #2b3a30; }
+.dark .border-dark { border-color: #0df205; }
+.dark input, .dark select, .dark textarea { background-color: #121a15; color: #eef4f0; }
+.dark header form input { background-color: transparent; }
+.dark header img[alt="Logo"] { background: #fff; border-radius: 8px; padding: 4px; }

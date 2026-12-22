@@ -15,6 +15,8 @@ export const brandLinks = ["Oraimo", "Itel", "Tecno"].map((title) => ({
 }));
 
 export const mainLinks = [
+  { title: "Phones", path: "/category/mobile" },
+  { title: "Laptops", path: "/category/laptops" },
   { title: "All Products", path: shop },
   { title: "New Arrivals", path: "/#new-arrivals" },
   { title: "Best Sellers", path: "/#best-sellers" },

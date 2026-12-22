@@ -57,6 +57,23 @@ function Group({ title, links, onSelect }: { title: string; links: { title: stri
   );
 }
 
+function ThemeToggle() {
+  const toggle = () => {
+    const dark = document.documentElement.classList.toggle("dark");
+
+    try {
+      localStorage.setItem("theme", dark ? "dark" : "light");
+    } catch {}
+  };
+
+  return (
+    <button aria-label="Toggle light or dark mode" className={iconButton} type="button" onClick={toggle}>
+      <span aria-hidden className="text-xl dark:hidden">☾</span>
+      <span aria-hidden className="hidden text-xl dark:inline">☀</span>
+    </button>
+  );
+}
+
 const MainHeader = ({ headerData }: { headerData?: HeaderSetting | null }) => {
   const [open, setOpen] = useState(false);
   const [categoriesOpen, setCategoriesOpen] = useState(false);
@@ -88,7 +105,7 @@ const MainHeader = ({ headerData }: { headerData?: HeaderSetting | null }) => {
     <>
       <header className="fixed left-0 top-0 z-50 w-full border-b border-gray-3 bg-white">
         <div className="hidden bg-brand-black text-white lg:block">
-          <div className="mx-auto flex h-8 max-w-7xl items-center justify-between px-4 text-xs font-medium sm:px-8 xl:px-0">
+          <div className="mx-auto flex h-8 max-w-7xl items-center justify-between px-4 text-xs font-medium sm:px-8 xl:px-1">
             <p>{headerData?.headerText || "Free delivery around Kakamega"}</p>
             <a className="text-brand-neon hover:underline" href={`tel:${PHONE.replace(/\s/g, "")}`}>Call us: {PHONE}</a>
           </div>
@@ -105,6 +122,7 @@ const MainHeader = ({ headerData }: { headerData?: HeaderSetting | null }) => {
             <Search />
           </div>
           <div className="-mr-2 ml-auto flex items-center gap-1 lg:ml-0">
+            <ThemeToggle />
             <Link aria-label="Wishlist" className={iconButton} href="/wishlist">
               <HeartIcon />
               <span className={badge}>{wishlistCount || 0}</span>
@@ -121,7 +139,7 @@ const MainHeader = ({ headerData }: { headerData?: HeaderSetting | null }) => {
         </div>
 
         <nav aria-label="Main" className="hidden bg-brand-black lg:block">
-          <div className="mx-auto flex max-w-7xl items-center gap-1 px-4 sm:px-8 xl:px-0">
+          <div className="mx-auto flex max-w-7xl items-center gap-1 px-4 sm:px-8 xl:px-1">
             <div className="relative" onMouseEnter={() => setCategoriesOpen(true)} onMouseLeave={() => setCategoriesOpen(false)}>
               <button
                 aria-expanded={categoriesOpen}

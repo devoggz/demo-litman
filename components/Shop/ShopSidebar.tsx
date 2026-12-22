@@ -4,7 +4,7 @@ import { useState } from "react";
 import { Category } from "@/types/category";
 import { Product } from "@/types/product";
 
-export const BRANDS = ["Oraimo", "Itel", "Tecno"];
+export const BRANDS = ["Oraimo", "Itel", "Tecno", "HP", "Lenovo", "Dell", "Apple", "Samsung", "Infinix", "Oppo", "Vivo", "Redmi", "Atel", "Saffron", "Vifone", "Luxus", "Q-Seven", "X.Oda", "Corn", "F+", "Calus", "Oking", "KGTel", "Winro", "Gerd", "Ugbad", "Damal"];
 export const brandOf = (p: Product) => p.title.split(" ")[0].toLowerCase();
 
 export type FilterState = {
@@ -21,6 +21,8 @@ type Props = {
   onFilterChange: (filters: FilterState) => void;
 };
 
+const ICON_ONLY = ["Apple", "Redmi"];
+
 function BrandLogo({ name }: { name: string }) {
   const [failed, setFailed] = useState(false);
 
@@ -30,7 +32,7 @@ function BrandLogo({ name }: { name: string }) {
     // eslint-disable-next-line @next/next/no-img-element
     <img
       alt={name}
-      className="h-6 w-auto max-w-24 object-contain"
+      className="h-7 w-auto max-w-24 rounded bg-[#fff] object-contain p-0.5"
       src={`/images/brands/${name.toLowerCase()}.svg`}
       ref={(el) => {
         if (el?.complete && !el.naturalWidth) setFailed(true);
@@ -83,6 +85,8 @@ export default function ShopSidebar({
             const active = filters.selectedBrands.includes(slug);
             const count = products.filter((p) => brandOf(p) === slug).length;
 
+            if (!count) return null;
+
             return (
               <button
                 key={slug}
@@ -93,7 +97,10 @@ export default function ShopSidebar({
                 type="button"
                 onClick={() => toggleBrand(slug)}
               >
-                <BrandLogo name={name} />
+                <span className="flex items-center gap-2">
+                  <BrandLogo name={name} />
+                  {ICON_ONLY.includes(name) && <span className="text-sm font-bold text-dark">{name}</span>}
+                </span>
                 <span
                   className={`rounded-full px-2 py-0.5 text-xs font-bold ${
                     active ? "bg-dark text-white" : "bg-gray-3 text-dark"

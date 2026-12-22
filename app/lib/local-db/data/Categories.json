@@ -5,7 +5,7 @@
     "image": "/images/categories/categories-02.png",
     "slug": "laptops",
     "description": "Description Goes here",
-    "productCount": 2,
+    "productCount": 74,
     "postCount": 4
   },
   {
@@ -14,7 +14,7 @@
     "image": "/images/categories/categories-08.png",
     "slug": "accessories",
     "description": "Description Goes here",
-    "productCount": 26,
+    "productCount": 30,
     "postCount": 4
   },
   {
@@ -32,7 +32,7 @@
     "image": "/images/categories/categories-03.png",
     "slug": "mobile",
     "description": "Description Goes here",
-    "productCount": 2,
+    "productCount": 90,
     "postCount": 4
   },
   {
