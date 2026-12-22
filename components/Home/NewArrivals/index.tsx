@@ -1,13 +1,13 @@
 import NewArrivalTitle from "./NewArrivalTitle";
 
 import ProductItem from "@/components/Common/ProductItem";
-import { getNewArrivalsProduct } from "@/components/get-api-data/product";
+import { getHomePicks } from "@/components/Home/pickProducts";
 
 const NewArrival = async () => {
-  const newProducts = await getNewArrivalsProduct();
+  const newProducts = (await getHomePicks()).newArrivals;
 
   return (
-    <section className="overflow-hidden pt-15">
+    <section className="overflow-hidden pt-15 scroll-mt-36" id="new-arrivals">
       <div className="max-w-7xl w-full mx-auto px-4 sm:px-8 xl:px-0">
         <NewArrivalTitle />
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-x-7.5 gap-y-9">

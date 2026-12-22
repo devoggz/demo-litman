@@ -2,192 +2,181 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { useEffect, useState } from "react";
+import { usePathname, useRouter } from "next/navigation";
+import { FormEvent, useEffect, useState } from "react";
 
-import { menuData } from "./menuData";
-import MobileMenu from "./MobileMenu";
-import DesktopMenu from "./DesktopMenu";
-import {
-  SearchIcon,
-  UserIcon,
-  HeartIcon,
-  CartIcon,
-  MenuIcon,
-  CloseIcon,
-} from "./icons";
+import { brandLinks, categoryLinks, mainLinks, PHONE } from "./menuData";
+import { CartIcon, CloseIcon, HeartIcon, MenuIcon, SearchIcon } from "./icons";
 
 import { useCart } from "@/hooks/useCart";
 import { HeaderSetting } from "@/types/header-setting";
 import { useAppSelector } from "@/redux/store";
 
-type IProps = {
-  headerData?: HeaderSetting | null;
-};
+const badge =
+  "absolute -top-1 -right-1 h-[18px] min-w-[18px] rounded-full bg-dark px-1 text-[10px] font-bold text-white inline-flex items-center justify-center";
+const iconButton = "relative inline-flex h-11 w-11 items-center justify-center rounded-lg text-dark hover:bg-gray-3";
+const navLink = "flex h-11 items-center px-3 text-sm font-semibold text-dark hover:bg-gray-3 rounded-lg whitespace-nowrap";
 
-const MainHeader = ({ headerData }: IProps) => {
-  const [navigationOpen, setNavigationOpen] = useState(false);
-  const [stickyMenu, setStickyMenu] = useState(false);
+function Search({ onDone }: { onDone?: () => void }) {
+  const router = useRouter();
+  const [q, setQ] = useState("");
 
+  const submit = (e: FormEvent) => {
+    e.preventDefault();
+    router.push(`/shop-with-sidebar?q=${encodeURIComponent(q.trim())}`);
+    onDone?.();
+  };
+
+  return (
+    <form className="flex w-full overflow-hidden rounded-lg border-2 border-dark" role="search" onSubmit={submit}>
+      <input
+        aria-label="Search products"
+        className="min-w-0 flex-1 px-3 py-2 text-base text-dark outline-none"
+        placeholder="Search chargers, earbuds, watches..."
+        type="search"
+        value={q}
+        onChange={(e) => setQ(e.target.value)}
+      />
+      <button aria-label="Search" className="bg-dark px-4 text-white" type="submit">
+        <SearchIcon />
+      </button>
+    </form>
+  );
+}
+
+function Group({ title, links, onSelect }: { title: string; links: { title: string; path: string }[]; onSelect: () => void }) {
+  return (
+    <details className="border-b border-gray-3" open={title === "Categories"}>
+      <summary className="cursor-pointer px-4 py-3 text-sm font-bold uppercase text-dark">{title}</summary>
+      {links.map((l) => (
+        <Link key={l.path} className="block px-6 py-3 text-sm text-dark hover:bg-gray-3" href={l.path} onClick={onSelect}>
+          {l.title}
+        </Link>
+      ))}
+    </details>
+  );
+}
+
+const MainHeader = ({ headerData }: { headerData?: HeaderSetting | null }) => {
+  const [open, setOpen] = useState(false);
+  const [categoriesOpen, setCategoriesOpen] = useState(false);
+  const pathname = usePathname();
   const { handleCartClick, cartCount } = useCart();
+  const wishlistCount = useAppSelector((state) => state.wishlistReducer.items)?.length;
+  const logo = headerData?.headerLogo || "/images/logo/logo.svg";
 
-  const wishlistCount = useAppSelector(
-    (state) => state.wishlistReducer.items,
-  )?.length;
-
-  const handleOpenCartModal = () => {
-    handleCartClick();
+  const closeAll = () => {
+    setOpen(false);
+    setCategoriesOpen(false);
   };
 
-  // Sticky menu
-  const handleStickyMenu = () => {
-    if (window.scrollY >= 80) {
-      setStickyMenu(true);
-    } else {
-      setStickyMenu(false);
-    }
-  };
+  useEffect(closeAll, [pathname]);
 
   useEffect(() => {
-    window.addEventListener("scroll", handleStickyMenu);
+    document.body.style.overflow = open ? "hidden" : "";
+    const onKey = (e: KeyboardEvent) => e.key === "Escape" && closeAll();
+
+    window.addEventListener("keydown", onKey);
 
     return () => {
-      window.removeEventListener("scroll", handleStickyMenu);
+      document.body.style.overflow = "";
+      window.removeEventListener("keydown", onKey);
     };
-  }, []);
-
-  // Close mobile menu when screen size changes to desktop
-  useEffect(() => {
-    const handleResize = () => {
-      if (window.innerWidth >= 1280) {
-        setNavigationOpen(false);
-      }
-    };
-
-    window.addEventListener("resize", handleResize);
-
-    return () => {
-      window.removeEventListener("resize", handleResize);
-    };
-  }, []);
+  }, [open]);
 
   return (
     <>
-      <header
-        className={`fixed left-0 top-0 w-full z-50 bg-white transition-all ease-in-out duration-300 ${
-          stickyMenu ? "shadow-sm" : ""
-        }`}
-      >
-        {/* Topbar */}
-        <div className="bg-dark-6 py-1">
-          <div className="px-4 mx-auto max-w-7xl sm:px-6 xl:px-0">
-            <div className="flex justify-between">
-              <div className="hidden lg:block">
-                <p className="text-xs font-bold text-white">
-                  {headerData?.headerText || "Free delivery around Kakamega"}
-                </p>
-              </div>
-              <div className="flex divide-x divide-white/20">
-                <Link
-                  className="pr-3 text-sm font-medium text-white transition hover:text-blue-300"
-                  href="/signup"
-                >
-                  Create an account
-                </Link>
-                <Link
-                  className="pl-3 text-sm font-medium text-white transition hover:text-blue-300"
-                  href="#"
-                >
-                  Sign In
-                </Link>
-              </div>
-            </div>
+      <header className="fixed left-0 top-0 z-50 w-full border-b border-gray-3 bg-white">
+        <div className="hidden bg-dark text-white lg:block">
+          <div className="mx-auto flex h-8 max-w-7xl items-center justify-between px-4 text-xs font-medium xl:px-0">
+            <p>{headerData?.headerText || "Free delivery around Kakamega"}</p>
+            <a href={`tel:${PHONE.replace(/\s/g, "")}`}>Call us: {PHONE}</a>
           </div>
         </div>
 
-        {/* Main Header */}
-        <div className="px-4 mx-auto max-w-7xl sm:px-6 xl:px-0">
-          <div className="flex items-center justify-between py-4 xl:py-0">
-            {/* Logo */}
-            <div>
-              <Link className="block py-2 shrink-0" href="/">
-                <div className="flex items-center gap-1">
-                  <Image
-                    priority
-                    alt="Logo"
-                    height={80}
-                    src={headerData?.headerLogo || "/images/logo/logo.svg"}
-                    width={160}
-                  />
+        <div className="mx-auto flex h-14 max-w-7xl items-center gap-2 px-3 lg:h-16 lg:gap-8 xl:px-0">
+          <button aria-expanded={open} aria-label="Open menu" className={`${iconButton} lg:hidden`} type="button" onClick={() => setOpen(true)}>
+            <MenuIcon />
+          </button>
+          <Link className="shrink-0" href="/">
+            <Image priority alt="Logo" className="h-10 w-auto lg:h-12" height={48} src={logo} width={120} />
+          </Link>
+          <div className="hidden max-w-2xl flex-1 lg:block">
+            <Search />
+          </div>
+          <div className="ml-auto flex items-center gap-1">
+            <Link aria-label="Wishlist" className={iconButton} href="/wishlist">
+              <HeartIcon />
+              <span className={badge}>{wishlistCount || 0}</span>
+            </Link>
+            <button aria-label="Cart" className={iconButton} type="button" onClick={() => handleCartClick()}>
+              <CartIcon />
+              <span className={badge}>{cartCount || 0}</span>
+            </button>
+          </div>
+        </div>
+
+        <div className="px-3 pb-2 lg:hidden">
+          <Search />
+        </div>
+
+        <nav aria-label="Main" className="hidden border-t border-gray-3 lg:block">
+          <div className="mx-auto flex max-w-7xl items-center gap-1 px-4 xl:px-0">
+            <div className="relative" onMouseEnter={() => setCategoriesOpen(true)} onMouseLeave={() => setCategoriesOpen(false)}>
+              <button
+                aria-expanded={categoriesOpen}
+                className="flex h-11 items-center gap-2 bg-dark px-4 text-sm font-bold text-white"
+                type="button"
+                onClick={() => setCategoriesOpen(true)}
+              >
+                <MenuIcon /> All Categories
+              </button>
+              {categoriesOpen && (
+                <div className="absolute left-0 top-full w-64 rounded-b-xl border border-gray-3 bg-white p-2 shadow-xl">
+                  {categoryLinks.map((l) => (
+                    <Link key={l.path} className={navLink} href={l.path} onClick={closeAll}>
+                      {l.title}
+                    </Link>
+                  ))}
                 </div>
-              </Link>
+              )}
             </div>
-
-            {/* Desktop Menu */}
-            <div className="hidden xl:block">
-              <DesktopMenu menuData={menuData} stickyMenu={stickyMenu} />
-            </div>
-
-            {/* Action Buttons */}
-            <div className="flex items-center gap-3">
-              <button
-                aria-label="Search"
-                className="transition hover:text-green-bright focus:outline-none"
-                type="button"
-              >
-                <SearchIcon />
-              </button>
-
-              <Link
-                aria-label="Account"
-                className="transition hover:text-green-bright focus:outline-none"
-                href="#"
-              >
-                <UserIcon />
+            {mainLinks.map((l) => (
+              <Link key={l.path} className={navLink} href={l.path}>
+                {l.title}
               </Link>
-
-              <Link
-                aria-label="Wishlist"
-                className="relative text-gray-700 transition hover:text-green-bright focus:outline-none"
-                href="/wishlist"
-              >
-                <HeartIcon />
-                <span className="absolute -top-1.5 -right-1.5 w-[18px] h-[18px] text-white bg-green-bright text-[10px] font-normal rounded-full inline-flex items-center justify-center">
-                  {wishlistCount || 0}
-                </span>
-              </Link>
-
-              <button
-                aria-label="Cart"
-                className="relative text-gray-700 transition hover:text-green-bright focus:outline-none"
-                type="button"
-                onClick={handleOpenCartModal}
-              >
-                <CartIcon />
-                <span className="absolute -top-1.5 -right-1.5 w-[18px] h-[18px] text-white bg-green-bright text-[10px] font-normal rounded-full inline-flex items-center justify-center">
-                  {cartCount || 0}
-                </span>
-              </button>
-
-              {/* Mobile Menu Toggle */}
-              <button
-                aria-label={navigationOpen ? "Close menu" : "Open menu"}
-                className="transition xl:hidden focus:outline-none"
-                type="button"
-                onClick={() => setNavigationOpen(!navigationOpen)}
-              >
-                {navigationOpen ? <CloseIcon /> : <MenuIcon />}
-              </button>
+            ))}
+            <div className="ml-auto flex items-center">
+              <span className="pr-2 text-xs font-bold uppercase text-dark-3">Brands</span>
+              {brandLinks.map((l) => (
+                <Link key={l.path} className={navLink} href={l.path}>
+                  {l.title}
+                </Link>
+              ))}
             </div>
           </div>
-        </div>
+        </nav>
       </header>
 
-      <MobileMenu
-        headerLogo={headerData?.headerLogo || null}
-        isOpen={navigationOpen}
-        menuData={menuData}
-        onClose={() => setNavigationOpen(false)}
-      />
+      {open && (
+        <div className="fixed inset-0 z-[60] lg:hidden">
+          <button aria-label="Close menu overlay" className="absolute inset-0 bg-dark/60" type="button" onClick={closeAll} />
+          <div className="relative flex h-full w-[85%] max-w-xs flex-col overflow-y-auto bg-white shadow-xl">
+            <div className="flex items-center justify-between border-b border-gray-3 p-3">
+              <Image alt="Logo" className="h-10 w-auto" height={40} src={logo} width={100} />
+              <button aria-label="Close menu" className={iconButton} type="button" onClick={closeAll}>
+                <CloseIcon />
+              </button>
+            </div>
+            <Group links={categoryLinks} title="Categories" onSelect={closeAll} />
+            <Group links={brandLinks} title="Brands" onSelect={closeAll} />
+            <Group links={mainLinks} title="Shop" onSelect={closeAll} />
+            <a className="m-4 rounded-lg bg-dark p-3 text-center text-sm font-bold text-white" href={`tel:${PHONE.replace(/\s/g, "")}`}>
+              Call us: {PHONE}
+            </a>
+          </div>
+        </div>
+      )}
     </>
   );
 };

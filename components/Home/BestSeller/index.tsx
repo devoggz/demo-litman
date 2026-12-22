@@ -3,13 +3,13 @@ import Link from "next/link";
 import BestSellerSectionTitle from "./BestSellerSectionTitle";
 import SingleItem from "./SingleItem";
 
-import { getBestSellingProducts } from "@/components/get-api-data/product";
+import { getHomePicks } from "@/components/Home/pickProducts";
 
 const BestSeller = async () => {
-  const bestSellProducts = await getBestSellingProducts();
+  const bestSellProducts = (await getHomePicks()).bestSellers;
 
   return (
-    <section className="overflow-hidden">
+    <section className="overflow-hidden scroll-mt-36" id="best-sellers">
       <div className="w-full px-4 mx-auto max-w-7xl sm:px-8 mb-16 xl:px-0">
         <BestSellerSectionTitle />
 
