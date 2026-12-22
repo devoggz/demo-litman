@@ -39,7 +39,7 @@ function Search() {
 
   return (
     <form
-      className="header-search flex h-11 w-full items-center rounded-full border border-transparent bg-card p-1 transition focus-within:border-brand-neon"
+      className="header-search flex h-11 w-full items-center rounded-full border border-line bg-page p-1 transition focus-within:border-brand-neon"
       role="search"
       onSubmit={submit}
     >
@@ -159,7 +159,7 @@ const MainHeader = ({ headerData }: { headerData?: HeaderSetting | null }) => {
 
   return (
     <>
-      <header className="fixed left-0 top-0 z-50 w-full bg-page">
+      <header className="fixed left-0 top-0 z-50 w-full bg-card shadow-sm">
         <div className="hidden bg-brand-black text-white lg:block">
           <div className="mx-auto flex h-8 max-w-7xl items-center justify-between px-4 text-xs font-medium sm:px-8 xl:px-1">
             <p>{headerData?.headerText || "Free delivery around Kakamega"}</p>
