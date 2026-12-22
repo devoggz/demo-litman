@@ -19,7 +19,7 @@ export type FilterState = {
 
 export default function ShopSidebar({ categories, onFilterChange }: Props) {
   const [selectedCategory, setSelectedCategory] = useState<string | null>(null);
-  const [priceRange, setPriceRange] = useState<[number, number]>([0, 999]);
+  const [priceRange, setPriceRange] = useState<[number, number]>([0, 10000]);
   const [selectedSizes, setSelectedSizes] = useState<string[]>([]);
   const [selectedColors, setSelectedColors] = useState<string[]>([]);
   const [expandedSections, setExpandedSections] = useState({
@@ -94,12 +94,12 @@ export default function ShopSidebar({ categories, onFilterChange }: Props) {
 
   const handleClearAll = () => {
     setSelectedCategory(null);
-    setPriceRange([0, 999]);
+    setPriceRange([0, 10000]);
     setSelectedSizes([]);
     setSelectedColors([]);
     onFilterChange({
       selectedCategory: null,
-      priceRange: [0, 999],
+      priceRange: [0, 10000],
       selectedSizes: [],
       selectedColors: [],
       sortBy: "default",
@@ -301,7 +301,7 @@ export default function ShopSidebar({ categories, onFilterChange }: Props) {
             <div className="relative">
               <input
                 className="w-full h-2 bg-gray-3 rounded-lg appearance-none cursor-pointer accent-green-bright"
-                max="999"
+                max="10000"
                 min="0"
                 type="range"
                 value={priceRange[1]}

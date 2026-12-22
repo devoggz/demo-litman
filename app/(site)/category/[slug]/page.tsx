@@ -17,7 +17,7 @@ export default async function CategoryPage({
   const categories = await getCategories();
 
   // Find the current category
-  const currentCategory = categories.find((cat) => cat.slug?.current === slug);
+  const currentCategory = categories.find((cat) => String(cat.slug) === slug);
 
   if (!currentCategory) {
     notFound();
@@ -25,7 +25,7 @@ export default async function CategoryPage({
 
   // Filter products by category
   const categoryProducts = allProducts.filter(
-    (product) => product.category?.slug?.current === slug,
+    (product) => String(product.category?.slug) === slug,
   );
 
   return (

@@ -4,8 +4,8 @@
     "title": "Havit HV-G69 USB Gamepad",
     "shortDescription": "Professional USB gaming controller with ergonomic design",
     "description": "The Havit HV-G69 USB Gamepad offers precise control and comfortable gaming experience. Features dual analog sticks, vibration feedback, and plug-and-play compatibility with PC and gaming consoles.",
-    "price": 59.0,
-    "discountedPrice": 29.0,
+    "price": 59,
+    "discountedPrice": 29,
     "slug": "havit-hv-g69-usb-gamepad",
     "quantity": 45,
     "updatedAt": "2026-02-01T10:30:00.000Z",
@@ -58,8 +58,16 @@
       }
     ],
     "body": "<h2>Ultimate Gaming Control</h2><p>Experience responsive gaming with the Havit HV-G69 gamepad. Dual analog sticks and vibration feedback provide immersive gameplay for all your favorite titles.</p>",
-    "tags": ["Gaming", "Controller", "USB", "Gamepad"],
-    "offers": ["Free Shipping", "30-Day Returns"],
+    "tags": [
+      "Gaming",
+      "Controller",
+      "USB",
+      "Gamepad"
+    ],
+    "offers": [
+      "Free Shipping",
+      "30-Day Returns"
+    ],
     "sku": "HAVIT-G69-001"
   },
   {
@@ -67,8 +75,8 @@
     "title": "iPhone 14 Plus, 6/128GB",
     "shortDescription": "Large display iPhone with advanced camera system and all-day battery",
     "description": "iPhone 14 Plus features a stunning 6.7-inch Super Retina XDR display, advanced dual-camera system, and all-day battery life. Experience the power of A15 Bionic chip.",
-    "price": 899.0,
-    "discountedPrice": 99.0,
+    "price": 899,
+    "discountedPrice": 99,
     "slug": "iphone-14-plus-6-128gb",
     "quantity": 32,
     "updatedAt": "2026-02-04T09:15:00.000Z",
@@ -129,8 +137,17 @@
       }
     ],
     "body": "<h2>Big and Beautiful</h2><p>The iPhone 14 Plus brings you a larger 6.7-inch display for an immersive viewing experience. Advanced camera features like Photographic Styles and Cinematic mode.</p>",
-    "tags": ["iPhone", "Apple", "Smartphone", "5G"],
-    "offers": ["Trade-In Credit", "AppleCare+ Available", "Free Shipping"],
+    "tags": [
+      "iPhone",
+      "Apple",
+      "Smartphone",
+      "5G"
+    ],
+    "offers": [
+      "Trade-In Credit",
+      "AppleCare+ Available",
+      "Free Shipping"
+    ],
     "sku": "APPLE-IP14PLUS-128-001"
   },
   {
@@ -138,8 +155,8 @@
     "title": "Apple iMac M1 24-inch 2021",
     "shortDescription": "Strikingly thin all-in-one desktop powered by M1 chip",
     "description": "The 24-inch iMac with M1 chip delivers powerful performance in a spectacularly thin design. Features a 4.5K Retina display, advanced camera and audio, and vibrant color options.",
-    "price": 59.0,
-    "discountedPrice": 29.0,
+    "price": 59,
+    "discountedPrice": 29,
     "slug": "apple-imac-m1-24-inch-2021",
     "quantity": 18,
     "updatedAt": "2026-02-03T14:20:00.000Z",
@@ -204,8 +221,17 @@
       }
     ],
     "body": "<h2>Impossibly Thin. Incredibly Powerful</h2><p>The new iMac features the M1 chip for incredible performance. The stunning 4.5K Retina display brings images to life with vivid colors and sharp text.</p>",
-    "tags": ["iMac", "Apple", "M1", "Desktop", "All-in-One"],
-    "offers": ["Free Engraving", "Education Discount Available"],
+    "tags": [
+      "iMac",
+      "Apple",
+      "M1",
+      "Desktop",
+      "All-in-One"
+    ],
+    "offers": [
+      "Free Engraving",
+      "Education Discount Available"
+    ],
     "sku": "APPLE-IMAC24-M1-001"
   },
   {
@@ -213,8 +239,8 @@
     "title": "MacBook Air M1 chip, 8/256GB",
     "shortDescription": "Thin, light, and powerful laptop with M1 chip",
     "description": "MacBook Air with M1 chip delivers incredible performance and up to 18 hours of battery life. Features a stunning Retina display and fanless design for silent operation.",
-    "price": 59.0,
-    "discountedPrice": 29.0,
+    "price": 59,
+    "discountedPrice": 29,
     "slug": "macbook-air-m1-chip-8-256gb",
     "quantity": 24,
     "updatedAt": "2026-02-02T16:45:00.000Z",
@@ -275,8 +301,17 @@
       }
     ],
     "body": "<h2>Power. It's in the Air.</h2><p>The M1 chip makes MacBook Air incredibly fast and powerful. Work all day with up to 18 hours of battery life, fanless design keeps it silent.</p>",
-    "tags": ["MacBook", "Apple", "M1", "Laptop", "Ultrabook"],
-    "offers": ["Free Engraving", "Student Discount"],
+    "tags": [
+      "MacBook",
+      "Apple",
+      "M1",
+      "Laptop",
+      "Ultrabook"
+    ],
+    "offers": [
+      "Free Engraving",
+      "Student Discount"
+    ],
     "sku": "APPLE-MBA-M1-256-001"
   },
   {
@@ -284,8 +319,8 @@
     "title": "Apple Watch Ultra",
     "shortDescription": "Rugged and capable smartwatch for extreme athletes",
     "description": "The most rugged and capable Apple Watch. Features a 49mm titanium case, precision dual-frequency GPS, and up to 36 hours of battery life.",
-    "price": 99.0,
-    "discountedPrice": 29.0,
+    "price": 99,
+    "discountedPrice": 29,
     "slug": "apple-watch-ultra",
     "quantity": 27,
     "updatedAt": "2026-02-03T13:10:00.000Z",
@@ -346,8 +381,16 @@
       }
     ],
     "body": "<h2>Built for Adventure</h2><p>With a rugged titanium case, extra-long battery life, and specialized features for ocean sports, hiking, and more. The brightest Apple display ever at 3000 nits.</p>",
-    "tags": ["Apple Watch", "Smartwatch", "Fitness", "Ultra"],
-    "offers": ["Free Band Upgrade", "AppleCare+ Available"],
+    "tags": [
+      "Apple Watch",
+      "Smartwatch",
+      "Fitness",
+      "Ultra"
+    ],
+    "offers": [
+      "Free Band Upgrade",
+      "AppleCare+ Available"
+    ],
     "sku": "APPLE-WATCH-ULTRA-001"
   },
   {
@@ -355,8 +398,8 @@
     "title": "Logitech MX Master 3 Mouse",
     "shortDescription": "Advanced wireless mouse for power users and professionals",
     "description": "Logitech MX Master 3 features ultra-fast scrolling, ergonomic design, and customizable buttons. Works on any surface including glass with 4000 DPI Darkfield sensor.",
-    "price": 59.0,
-    "discountedPrice": 29.0,
+    "price": 59,
+    "discountedPrice": 29,
     "slug": "logitech-mx-master-3-mouse",
     "quantity": 56,
     "updatedAt": "2026-01-30T11:20:00.000Z",
@@ -417,8 +460,16 @@
       }
     ],
     "body": "<h2>Master Your Workflow</h2><p>The MX Master 3 is designed for power users. Ultra-fast scrolling, app-specific customization, and seamless multi-device control make it the ultimate productivity tool.</p>",
-    "tags": ["Logitech", "Mouse", "Wireless", "Productivity"],
-    "offers": ["Free Shipping", "1 Year Warranty"],
+    "tags": [
+      "Logitech",
+      "Mouse",
+      "Wireless",
+      "Productivity"
+    ],
+    "offers": [
+      "Free Shipping",
+      "1 Year Warranty"
+    ],
     "sku": "LOGI-MXMASTER3-001"
   },
   {
@@ -426,8 +477,8 @@
     "title": "Apple iPad Air 5th Gen - 64GB",
     "shortDescription": "Powerful and versatile tablet with M1 chip",
     "description": "iPad Air with M1 chip delivers incredible performance in a thin and light design. Features a stunning 10.9-inch Liquid Retina display and supports Apple Pencil and Magic Keyboard.",
-    "price": 59.0,
-    "discountedPrice": 29.0,
+    "price": 59,
+    "discountedPrice": 29,
     "slug": "apple-ipad-air-5th-gen-64gb",
     "quantity": 35,
     "updatedAt": "2026-02-02T15:00:00.000Z",
@@ -484,8 +535,16 @@
       }
     ],
     "body": "<h2>Light. Bright. Full of Might.</h2><p>iPad Air with M1 chip is a creative powerhouse. Supports Apple Pencil for note-taking and drawing, and Magic Keyboard for productivity.</p>",
-    "tags": ["iPad", "Apple", "Tablet", "M1"],
-    "offers": ["Apple Pencil Compatible", "Education Discount"],
+    "tags": [
+      "iPad",
+      "Apple",
+      "Tablet",
+      "M1"
+    ],
+    "offers": [
+      "Apple Pencil Compatible",
+      "Education Discount"
+    ],
     "sku": "APPLE-IPADAIR5-64-001"
   },
   {
@@ -493,8 +552,8 @@
     "title": "Asus RT Dual Band Router",
     "shortDescription": "High-performance WiFi 6 router for seamless connectivity",
     "description": "Asus RT WiFi 6 router delivers ultra-fast speeds and reliable connectivity. Features dual-band support, advanced security, and easy setup for home and office networks.",
-    "price": 59.0,
-    "discountedPrice": 29.0,
+    "price": 59,
+    "discountedPrice": 29,
     "slug": "asus-rt-dual-band-router",
     "quantity": 0,
     "updatedAt": "2026-01-31T12:00:00.000Z",
@@ -555,8 +614,5434 @@
       }
     ],
     "body": "<h2>Next-Gen WiFi Speed</h2><p>Experience the power of WiFi 6 with the Asus RT router. Supports multiple devices simultaneously with MU-MIMO technology and advanced QoS for gaming and streaming.</p>",
-    "tags": ["Asus", "Router", "WiFi 6", "Networking"],
-    "offers": ["Free Setup Service", "2 Year Warranty"],
+    "tags": [
+      "Asus",
+      "Router",
+      "WiFi 6",
+      "Networking"
+    ],
+    "offers": [
+      "Free Setup Service",
+      "2 Year Warranty"
+    ],
     "sku": "ASUS-RT-WIFI6-001"
+  },
+  {
+    "id": "p_oraimo-ocw-1112um",
+    "title": "Oraimo PowerMate 101 10W Micro USB Charger",
+    "shortDescription": "10W single port charger with Micro USB cable",
+    "description": "10W single port charger with Micro USB cable",
+    "price": 250,
+    "discountedPrice": null,
+    "slug": "oraimo-powermate-101-10w-micro-usb-charger-ocw-1112um",
+    "quantity": 50,
+    "updatedAt": "2026-12-22T07:15:19.753Z",
+    "reviews": 0,
+    "category": {
+      "title": "Power & Charging",
+      "slug": "power"
+    },
+    "productVariants": [
+      {
+        "color": "Default",
+        "image": "https://cdn-img.oraimo.com/BD/product/2025/11/24/OCW-1112UC.png",
+        "size": "Standard",
+        "isDefault": true
+      }
+    ],
+    "additionalInformation": [
+      {
+        "name": "Brand",
+        "description": "Oraimo"
+      },
+      {
+        "name": "Model",
+        "description": "OCW-1112UM"
+      }
+    ],
+    "customAttributes": [],
+    "body": "<p>10W single port charger with Micro USB cable</p>",
+    "tags": [
+      "Oraimo",
+      "Power & Charging"
+    ],
+    "offers": [],
+    "sku": "ORAIMO-OCW-1112UM"
+  },
+  {
+    "id": "p_oraimo-ocw-1112uc",
+    "title": "Oraimo PowerMate 101 10W Type-C Charger",
+    "shortDescription": "10W single port charger with Type-C cable",
+    "description": "10W single port charger with Type-C cable",
+    "price": 270,
+    "discountedPrice": null,
+    "slug": "oraimo-powermate-101-10w-type-c-charger-ocw-1112uc",
+    "quantity": 50,
+    "updatedAt": "2026-12-22T07:15:19.753Z",
+    "reviews": 0,
+    "category": {
+      "title": "Power & Charging",
+      "slug": "power"
+    },
+    "productVariants": [
+      {
+        "color": "Default",
+        "image": "https://cdn-img.oraimo.com/BD/product/2025/11/24/OCW-1112UC.png",
+        "size": "Standard",
+        "isDefault": true
+      }
+    ],
+    "additionalInformation": [
+      {
+        "name": "Brand",
+        "description": "Oraimo"
+      },
+      {
+        "name": "Model",
+        "description": "OCW-1112UC"
+      }
+    ],
+    "customAttributes": [],
+    "body": "<p>10W single port charger with Type-C cable</p>",
+    "tags": [
+      "Oraimo",
+      "Power & Charging"
+    ],
+    "offers": [],
+    "sku": "ORAIMO-OCW-1112UC"
+  },
+  {
+    "id": "p_oraimo-ocw-5202ucc",
+    "title": "Oraimo PowerCube 202 20W Charger",
+    "shortDescription": "Compact 20W charger with C-C cable",
+    "description": "Compact 20W charger with C-C cable",
+    "price": 520,
+    "discountedPrice": null,
+    "slug": "oraimo-powercube-202-20w-charger-ocw-5202ucc",
+    "quantity": 50,
+    "updatedAt": "2026-12-22T07:15:19.753Z",
+    "reviews": 0,
+    "category": {
+      "title": "Power & Charging",
+      "slug": "power"
+    },
+    "productVariants": [
+      {
+        "color": "Default",
+        "image": "https://cdn-img.oraimo.com/NG/product/2025/09/30/oraimo-uk-type-20w-compatible-charger-kit-powercube-202-ocw-5202u-image-black-ucc.png",
+        "size": "Standard",
+        "isDefault": true
+      }
+    ],
+    "additionalInformation": [
+      {
+        "name": "Brand",
+        "description": "Oraimo"
+      },
+      {
+        "name": "Model",
+        "description": "OCW-5202UCC"
+      }
+    ],
+    "customAttributes": [],
+    "body": "<p>Compact 20W charger with C-C cable</p>",
+    "tags": [
+      "Oraimo",
+      "Power & Charging"
+    ],
+    "offers": [],
+    "sku": "ORAIMO-OCW-5202UCC"
+  },
+  {
+    "id": "p_oraimo-ocw-5251ucc",
+    "title": "Oraimo PowerGaN 251 25W Charger",
+    "shortDescription": "25W GaN, PD 3.0 and QC3.0, C-C cable",
+    "description": "25W GaN, PD 3.0 and QC3.0, C-C cable",
+    "price": 690,
+    "discountedPrice": null,
+    "slug": "oraimo-powergan-251-25w-charger-ocw-5251ucc",
+    "quantity": 40,
+    "updatedAt": "2026-12-22T07:15:19.753Z",
+    "reviews": 0,
+    "category": {
+      "title": "Power & Charging",
+      "slug": "power"
+    },
+    "productVariants": [
+      {
+        "color": "Default",
+        "image": "https://cdn-img.oraimo.com/CI/product/2025/12/26/OCW-5251UCC-BLACK.png",
+        "size": "Standard",
+        "isDefault": true
+      }
+    ],
+    "additionalInformation": [
+      {
+        "name": "Brand",
+        "description": "Oraimo"
+      },
+      {
+        "name": "Model",
+        "description": "OCW-5251UCC"
+      }
+    ],
+    "customAttributes": [],
+    "body": "<p>25W GaN, PD 3.0 and QC3.0, C-C cable</p>",
+    "tags": [
+      "Oraimo",
+      "Power & Charging"
+    ],
+    "offers": [],
+    "sku": "ORAIMO-OCW-5251UCC"
+  },
+  {
+    "id": "p_oraimo-ocw-5351ucc",
+    "title": "Oraimo PowerGaN 351 35W Charger",
+    "shortDescription": "35W GaN, PD 3.0 and QC3.0, C-C cable",
+    "description": "35W GaN, PD 3.0 and QC3.0, C-C cable",
+    "price": 870,
+    "discountedPrice": null,
+    "slug": "oraimo-powergan-351-35w-charger-ocw-5351ucc",
+    "quantity": 40,
+    "updatedAt": "2026-12-22T07:15:19.753Z",
+    "reviews": 0,
+    "category": {
+      "title": "Power & Charging",
+      "slug": "power"
+    },
+    "productVariants": [
+      {
+        "color": "Default",
+        "image": "https://cdn-img.oraimo.com/EG/product/2026/03/30/OCW-5351UCC-BLACK-MAIN.png",
+        "size": "Standard",
+        "isDefault": true
+      }
+    ],
+    "additionalInformation": [
+      {
+        "name": "Brand",
+        "description": "Oraimo"
+      },
+      {
+        "name": "Model",
+        "description": "OCW-5351UCC"
+      }
+    ],
+    "customAttributes": [],
+    "body": "<p>35W GaN, PD 3.0 and QC3.0, C-C cable</p>",
+    "tags": [
+      "Oraimo",
+      "Power & Charging"
+    ],
+    "offers": [],
+    "sku": "ORAIMO-OCW-5351UCC"
+  },
+  {
+    "id": "p_oraimo-ocw-5451ucc",
+    "title": "Oraimo PowerGaN 451 45W Charger",
+    "shortDescription": "45W GaN, PD 3.0 and QC3.0, C-C cable",
+    "description": "45W GaN, PD 3.0 and QC3.0, C-C cable",
+    "price": 1240,
+    "discountedPrice": null,
+    "slug": "oraimo-powergan-451-45w-charger-ocw-5451ucc",
+    "quantity": 40,
+    "updatedAt": "2026-12-22T07:15:19.753Z",
+    "reviews": 0,
+    "category": {
+      "title": "Power & Charging",
+      "slug": "power"
+    },
+    "productVariants": [
+      {
+        "color": "Default",
+        "image": "https://cdn-img.oraimo.com/MA/product/2026/01/23/OCW-5451uCC.png",
+        "size": "Standard",
+        "isDefault": true
+      }
+    ],
+    "additionalInformation": [
+      {
+        "name": "Brand",
+        "description": "Oraimo"
+      },
+      {
+        "name": "Model",
+        "description": "OCW-5451UCC"
+      }
+    ],
+    "customAttributes": [],
+    "body": "<p>45W GaN, PD 3.0 and QC3.0, C-C cable</p>",
+    "tags": [
+      "Oraimo",
+      "Power & Charging"
+    ],
+    "offers": [],
+    "sku": "ORAIMO-OCW-5451UCC"
+  },
+  {
+    "id": "p_oraimo-ocw-7701u",
+    "title": "Oraimo PowerGaN 701 70W Dual Port Charger",
+    "shortDescription": "70W dual port with retractable C cable",
+    "description": "70W dual port with retractable C cable",
+    "price": 3410,
+    "discountedPrice": null,
+    "slug": "oraimo-powergan-701-70w-dual-port-charger-ocw-7701u",
+    "quantity": 40,
+    "updatedAt": "2026-12-22T07:15:19.753Z",
+    "reviews": 0,
+    "category": {
+      "title": "Power & Charging",
+      "slug": "power"
+    },
+    "productVariants": [
+      {
+        "color": "Default",
+        "image": "https://placehold.co/600x600/png?text=Oraimo%20PowerGaN%20701%2070W%20Dual%20Port%20Charger",
+        "size": "Standard",
+        "isDefault": true
+      }
+    ],
+    "additionalInformation": [
+      {
+        "name": "Brand",
+        "description": "Oraimo"
+      },
+      {
+        "name": "Model",
+        "description": "OCW-7701U"
+      }
+    ],
+    "customAttributes": [],
+    "body": "<p>70W dual port with retractable C cable</p>",
+    "tags": [
+      "Oraimo",
+      "Power & Charging"
+    ],
+    "offers": [],
+    "sku": "ORAIMO-OCW-7701U"
+  },
+  {
+    "id": "p_oraimo-occ-1152d",
+    "title": "Oraimo Highway 15 Dual Port Car Charger",
+    "shortDescription": "15.5W dual port car charger",
+    "description": "15.5W dual port car charger",
+    "price": 360,
+    "discountedPrice": null,
+    "slug": "oraimo-highway-15-dual-port-car-charger-occ-1152d",
+    "quantity": 60,
+    "updatedAt": "2026-12-22T07:15:19.753Z",
+    "reviews": 0,
+    "category": {
+      "title": "Accessories",
+      "slug": "accessories"
+    },
+    "productVariants": [
+      {
+        "color": "Default",
+        "image": "https://cdn-img.oraimo.com/KE/product/2024/07/10/OCC-1152D.png",
+        "size": "Standard",
+        "isDefault": true
+      }
+    ],
+    "additionalInformation": [
+      {
+        "name": "Brand",
+        "description": "Oraimo"
+      },
+      {
+        "name": "Model",
+        "description": "OCC-1152D"
+      }
+    ],
+    "customAttributes": [],
+    "body": "<p>15.5W dual port car charger</p>",
+    "tags": [
+      "Oraimo",
+      "Accessories"
+    ],
+    "offers": [],
+    "sku": "ORAIMO-OCC-1152D"
+  },
+  {
+    "id": "p_oraimo-occ-21d-plus-d61",
+    "title": "Oraimo Highway Car Charger with 2-in-1 Cable",
+    "shortDescription": "Dual port, Micro and iPhone cable",
+    "description": "Dual port, Micro and iPhone cable",
+    "price": 460,
+    "discountedPrice": null,
+    "slug": "oraimo-highway-car-charger-with-2-in-1-cable-occ-21d-plus-d61",
+    "quantity": 30,
+    "updatedAt": "2026-12-22T07:15:19.753Z",
+    "reviews": 0,
+    "category": {
+      "title": "Accessories",
+      "slug": "accessories"
+    },
+    "productVariants": [
+      {
+        "color": "Default",
+        "image": "https://placehold.co/600x600/png?text=Oraimo%20Highway%20Car%20Charger%20with%202-in-1%20Cable",
+        "size": "Standard",
+        "isDefault": true
+      }
+    ],
+    "additionalInformation": [
+      {
+        "name": "Brand",
+        "description": "Oraimo"
+      },
+      {
+        "name": "Model",
+        "description": "OCC-21D+D61"
+      }
+    ],
+    "customAttributes": [],
+    "body": "<p>Dual port, Micro and iPhone cable</p>",
+    "tags": [
+      "Oraimo",
+      "Accessories"
+    ],
+    "offers": [],
+    "sku": "ORAIMO-OCC-21D+D61"
+  },
+  {
+    "id": "p_oraimo-occ-1152d-plus-x93",
+    "title": "Oraimo Highway 15 Car Charger with 3-in-1 Cable",
+    "shortDescription": "15.5W dual port with 3-in-1 cable",
+    "description": "15.5W dual port with 3-in-1 cable",
+    "price": 550,
+    "discountedPrice": null,
+    "slug": "oraimo-highway-15-car-charger-with-3-in-1-cable-occ-1152d-plus-x93",
+    "quantity": 60,
+    "updatedAt": "2026-12-22T07:15:19.753Z",
+    "reviews": 0,
+    "category": {
+      "title": "Accessories",
+      "slug": "accessories"
+    },
+    "productVariants": [
+      {
+        "color": "Default",
+        "image": "https://cdn-img.oraimo.com/KE/product/2024/07/10/OCC-1152D-x93.png",
+        "size": "Standard",
+        "isDefault": true
+      }
+    ],
+    "additionalInformation": [
+      {
+        "name": "Brand",
+        "description": "Oraimo"
+      },
+      {
+        "name": "Model",
+        "description": "OCC-1152D+X93"
+      }
+    ],
+    "customAttributes": [],
+    "body": "<p>15.5W dual port with 3-in-1 cable</p>",
+    "tags": [
+      "Oraimo",
+      "Accessories"
+    ],
+    "offers": [],
+    "sku": "ORAIMO-OCC-1152D+X93"
+  },
+  {
+    "id": "p_oraimo-occ-73d",
+    "title": "Oraimo Bullet48 48W Car Charger",
+    "shortDescription": "30W PD + 18W USB",
+    "description": "30W PD + 18W USB",
+    "price": 800,
+    "discountedPrice": null,
+    "slug": "oraimo-bullet48-48w-car-charger-occ-73d",
+    "quantity": 33,
+    "updatedAt": "2026-12-22T07:15:19.753Z",
+    "reviews": 0,
+    "category": {
+      "title": "Accessories",
+      "slug": "accessories"
+    },
+    "productVariants": [
+      {
+        "color": "Default",
+        "image": "https://placehold.co/600x600/png?text=Oraimo%20Bullet48%2048W%20Car%20Charger",
+        "size": "Standard",
+        "isDefault": true
+      }
+    ],
+    "additionalInformation": [
+      {
+        "name": "Brand",
+        "description": "Oraimo"
+      },
+      {
+        "name": "Model",
+        "description": "OCC-73D"
+      }
+    ],
+    "customAttributes": [],
+    "body": "<p>30W PD + 18W USB</p>",
+    "tags": [
+      "Oraimo",
+      "Accessories"
+    ],
+    "offers": [],
+    "sku": "ORAIMO-OCC-73D"
+  },
+  {
+    "id": "p_oraimo-occ-32d",
+    "title": "Oraimo Boulevard Modulator 18W Car Charger",
+    "shortDescription": "Dual port, Bluetooth, digital display",
+    "description": "Dual port, Bluetooth, digital display",
+    "price": 1050,
+    "discountedPrice": null,
+    "slug": "oraimo-boulevard-modulator-18w-car-charger-occ-32d",
+    "quantity": 21,
+    "updatedAt": "2026-12-22T07:15:19.753Z",
+    "reviews": 0,
+    "category": {
+      "title": "Accessories",
+      "slug": "accessories"
+    },
+    "productVariants": [
+      {
+        "color": "Default",
+        "image": "https://placehold.co/600x600/png?text=Oraimo%20Boulevard%20Modulator%2018W%20Car%20Charger",
+        "size": "Standard",
+        "isDefault": true
+      }
+    ],
+    "additionalInformation": [
+      {
+        "name": "Brand",
+        "description": "Oraimo"
+      },
+      {
+        "name": "Model",
+        "description": "OCC-32D"
+      }
+    ],
+    "customAttributes": [],
+    "body": "<p>Dual port, Bluetooth, digital display</p>",
+    "tags": [
+      "Oraimo",
+      "Accessories"
+    ],
+    "offers": [],
+    "sku": "ORAIMO-OCC-32D"
+  },
+  {
+    "id": "p_oraimo-ocm-13",
+    "title": "Oraimo Hydra 4 Car Mount",
+    "shortDescription": "Super suction flexible mount",
+    "description": "Super suction flexible mount",
+    "price": 470,
+    "discountedPrice": null,
+    "slug": "oraimo-hydra-4-car-mount-ocm-13",
+    "quantity": 60,
+    "updatedAt": "2026-12-22T07:15:19.753Z",
+    "reviews": 0,
+    "category": {
+      "title": "Accessories",
+      "slug": "accessories"
+    },
+    "productVariants": [
+      {
+        "color": "Default",
+        "image": "https://placehold.co/600x600/png?text=Oraimo%20Hydra%204%20Car%20Mount",
+        "size": "Standard",
+        "isDefault": true
+      }
+    ],
+    "additionalInformation": [
+      {
+        "name": "Brand",
+        "description": "Oraimo"
+      },
+      {
+        "name": "Model",
+        "description": "OCM-13"
+      }
+    ],
+    "customAttributes": [],
+    "body": "<p>Super suction flexible mount</p>",
+    "tags": [
+      "Oraimo",
+      "Accessories"
+    ],
+    "offers": [],
+    "sku": "ORAIMO-OCM-13"
+  },
+  {
+    "id": "p_oraimo-ocm-14",
+    "title": "Oraimo Hydra 7 Car Mount",
+    "shortDescription": "Flexible mount with silicone padding",
+    "description": "Flexible mount with silicone padding",
+    "price": 440,
+    "discountedPrice": null,
+    "slug": "oraimo-hydra-7-car-mount-ocm-14",
+    "quantity": 60,
+    "updatedAt": "2026-12-22T07:15:19.753Z",
+    "reviews": 0,
+    "category": {
+      "title": "Accessories",
+      "slug": "accessories"
+    },
+    "productVariants": [
+      {
+        "color": "Default",
+        "image": "https://cdn-img.oraimo.com/KE/product/2026/05/18/oraimo-Car-Phone-Holder-Hydra-7-OCM-14-mainimage.png",
+        "size": "Standard",
+        "isDefault": true
+      }
+    ],
+    "additionalInformation": [
+      {
+        "name": "Brand",
+        "description": "Oraimo"
+      },
+      {
+        "name": "Model",
+        "description": "OCM-14"
+      }
+    ],
+    "customAttributes": [],
+    "body": "<p>Flexible mount with silicone padding</p>",
+    "tags": [
+      "Oraimo",
+      "Accessories"
+    ],
+    "offers": [],
+    "sku": "ORAIMO-OCM-14"
+  },
+  {
+    "id": "p_oraimo-ocm-30",
+    "title": "Oraimo Hydra 8 Magnetic Car Mount",
+    "shortDescription": "Magnetic hold, 360 degree rotation",
+    "description": "Magnetic hold, 360 degree rotation",
+    "price": 600,
+    "discountedPrice": null,
+    "slug": "oraimo-hydra-8-magnetic-car-mount-ocm-30",
+    "quantity": 60,
+    "updatedAt": "2026-12-22T07:15:19.753Z",
+    "reviews": 0,
+    "category": {
+      "title": "Accessories",
+      "slug": "accessories"
+    },
+    "productVariants": [
+      {
+        "color": "Default",
+        "image": "https://cdn-img.oraimo.com/CM/product/2026/07/16/oraimo-hydra-8-ocm-30-mainimage.png",
+        "size": "Standard",
+        "isDefault": true
+      }
+    ],
+    "additionalInformation": [
+      {
+        "name": "Brand",
+        "description": "Oraimo"
+      },
+      {
+        "name": "Model",
+        "description": "OCM-30"
+      }
+    ],
+    "customAttributes": [],
+    "body": "<p>Magnetic hold, 360 degree rotation</p>",
+    "tags": [
+      "Oraimo",
+      "Accessories"
+    ],
+    "offers": [],
+    "sku": "ORAIMO-OCM-30"
+  },
+  {
+    "id": "p_oraimo-ocd-114m",
+    "title": "Oraimo RobustLine 2A Micro USB Cable 1m",
+    "shortDescription": "2A data cable, boxed",
+    "description": "2A data cable, boxed",
+    "price": 120,
+    "discountedPrice": null,
+    "slug": "oraimo-robustline-2a-micro-usb-cable-1m-ocd-114m",
+    "quantity": 110,
+    "updatedAt": "2026-12-22T07:15:19.753Z",
+    "reviews": 0,
+    "category": {
+      "title": "Accessories",
+      "slug": "accessories"
+    },
+    "productVariants": [
+      {
+        "color": "Default",
+        "image": "https://cdn-img.oraimo.com/BD/product/2025/01/07/OCD-114M-black.png",
+        "size": "Standard",
+        "isDefault": true
+      }
+    ],
+    "additionalInformation": [
+      {
+        "name": "Brand",
+        "description": "Oraimo"
+      },
+      {
+        "name": "Model",
+        "description": "OCD-114M"
+      }
+    ],
+    "customAttributes": [],
+    "body": "<p>2A data cable, boxed</p>",
+    "tags": [
+      "Oraimo",
+      "Accessories"
+    ],
+    "offers": [],
+    "sku": "ORAIMO-OCD-114M"
+  },
+  {
+    "id": "p_oraimo-ocd-114c",
+    "title": "Oraimo RobustLine 2A Type-C Cable 1m",
+    "shortDescription": "2A data cable, boxed",
+    "description": "2A data cable, boxed",
+    "price": 140,
+    "discountedPrice": null,
+    "slug": "oraimo-robustline-2a-type-c-cable-1m-ocd-114c",
+    "quantity": 110,
+    "updatedAt": "2026-12-22T07:15:19.753Z",
+    "reviews": 0,
+    "category": {
+      "title": "Accessories",
+      "slug": "accessories"
+    },
+    "productVariants": [
+      {
+        "color": "Default",
+        "image": "https://placehold.co/600x600/png?text=Oraimo%20RobustLine%202A%20Type-C%20Cable%201m",
+        "size": "Standard",
+        "isDefault": true
+      }
+    ],
+    "additionalInformation": [
+      {
+        "name": "Brand",
+        "description": "Oraimo"
+      },
+      {
+        "name": "Model",
+        "description": "OCD-114C"
+      }
+    ],
+    "customAttributes": [],
+    "body": "<p>2A data cable, boxed</p>",
+    "tags": [
+      "Oraimo",
+      "Accessories"
+    ],
+    "offers": [],
+    "sku": "ORAIMO-OCD-114C"
+  },
+  {
+    "id": "p_oraimo-ocd-114c2",
+    "title": "Oraimo Udon 2A Type-C Cable 2m",
+    "shortDescription": "2 metre Type-C cable",
+    "description": "2 metre Type-C cable",
+    "price": 230,
+    "discountedPrice": null,
+    "slug": "oraimo-udon-2a-type-c-cable-2m-ocd-114c2",
+    "quantity": 70,
+    "updatedAt": "2026-12-22T07:15:19.753Z",
+    "reviews": 0,
+    "category": {
+      "title": "Accessories",
+      "slug": "accessories"
+    },
+    "productVariants": [
+      {
+        "color": "Default",
+        "image": "https://cdn-img.oraimo.com/KE/product/2025/08/18/OCD114C2.png",
+        "size": "Standard",
+        "isDefault": true
+      }
+    ],
+    "additionalInformation": [
+      {
+        "name": "Brand",
+        "description": "Oraimo"
+      },
+      {
+        "name": "Model",
+        "description": "OCD-114C2"
+      }
+    ],
+    "customAttributes": [],
+    "body": "<p>2 metre Type-C cable</p>",
+    "tags": [
+      "Oraimo",
+      "Accessories"
+    ],
+    "offers": [],
+    "sku": "ORAIMO-OCD-114C2"
+  },
+  {
+    "id": "p_oraimo-ocd-152c",
+    "title": "Oraimo Braid 3A 60W USB to Type-C Cable",
+    "shortDescription": "Braided fast charging cable",
+    "description": "Braided fast charging cable",
+    "price": 170,
+    "discountedPrice": null,
+    "slug": "oraimo-braid-3a-60w-usb-to-type-c-cable-ocd-152c",
+    "quantity": 110,
+    "updatedAt": "2026-12-22T07:15:19.753Z",
+    "reviews": 0,
+    "category": {
+      "title": "Accessories",
+      "slug": "accessories"
+    },
+    "productVariants": [
+      {
+        "color": "Default",
+        "image": "https://cdn-img.oraimo.com/KE/product/2025/08/08/A-to-C.png",
+        "size": "Standard",
+        "isDefault": true
+      }
+    ],
+    "additionalInformation": [
+      {
+        "name": "Brand",
+        "description": "Oraimo"
+      },
+      {
+        "name": "Model",
+        "description": "OCD-152C"
+      }
+    ],
+    "customAttributes": [],
+    "body": "<p>Braided fast charging cable</p>",
+    "tags": [
+      "Oraimo",
+      "Accessories"
+    ],
+    "offers": [],
+    "sku": "ORAIMO-OCD-152C"
+  },
+  {
+    "id": "p_oraimo-ocd-114cc",
+    "title": "Oraimo RobustLine 60W C-C Cable 1.5m",
+    "shortDescription": "3A Type-C to Type-C",
+    "description": "3A Type-C to Type-C",
+    "price": 230,
+    "discountedPrice": null,
+    "slug": "oraimo-robustline-60w-c-c-cable-1-5m-ocd-114cc",
+    "quantity": 110,
+    "updatedAt": "2026-12-22T07:15:19.753Z",
+    "reviews": 0,
+    "category": {
+      "title": "Accessories",
+      "slug": "accessories"
+    },
+    "productVariants": [
+      {
+        "color": "Default",
+        "image": "https://cdn-img.oraimo.com/KE/product/2025/04/22/OCD-114CC-black.png",
+        "size": "Standard",
+        "isDefault": true
+      }
+    ],
+    "additionalInformation": [
+      {
+        "name": "Brand",
+        "description": "Oraimo"
+      },
+      {
+        "name": "Model",
+        "description": "OCD-114CC"
+      }
+    ],
+    "customAttributes": [],
+    "body": "<p>3A Type-C to Type-C</p>",
+    "tags": [
+      "Oraimo",
+      "Accessories"
+    ],
+    "offers": [],
+    "sku": "ORAIMO-OCD-114CC"
+  },
+  {
+    "id": "p_oraimo-ocd-1145cc",
+    "title": "Oraimo RobustLine 100W C-C Cable",
+    "shortDescription": "5A with E-Marker, PD3.0 and QC4.0+",
+    "description": "5A with E-Marker, PD3.0 and QC4.0+",
+    "price": 220,
+    "discountedPrice": null,
+    "slug": "oraimo-robustline-100w-c-c-cable-ocd-1145cc",
+    "quantity": 100,
+    "updatedAt": "2026-12-22T07:15:19.753Z",
+    "reviews": 0,
+    "category": {
+      "title": "Accessories",
+      "slug": "accessories"
+    },
+    "productVariants": [
+      {
+        "color": "Default",
+        "image": "https://cdn-img.oraimo.com/BD/product/2025/12/01/OCD-1145CC-BLACK.png",
+        "size": "Standard",
+        "isDefault": true
+      }
+    ],
+    "additionalInformation": [
+      {
+        "name": "Brand",
+        "description": "Oraimo"
+      },
+      {
+        "name": "Model",
+        "description": "OCD-1145CC"
+      }
+    ],
+    "customAttributes": [],
+    "body": "<p>5A with E-Marker, PD3.0 and QC4.0+</p>",
+    "tags": [
+      "Oraimo",
+      "Accessories"
+    ],
+    "offers": [],
+    "sku": "ORAIMO-OCD-1145CC"
+  },
+  {
+    "id": "p_oraimo-ocd-118mcl",
+    "title": "Oraimo DuraLine 4 3-in-1 Cable 1.2m",
+    "shortDescription": "60W 3A, three connectors",
+    "description": "60W 3A, three connectors",
+    "price": 300,
+    "discountedPrice": null,
+    "slug": "oraimo-duraline-4-3-in-1-cable-1-2m-ocd-118mcl",
+    "quantity": 70,
+    "updatedAt": "2026-12-22T07:15:19.753Z",
+    "reviews": 0,
+    "category": {
+      "title": "Accessories",
+      "slug": "accessories"
+    },
+    "productVariants": [
+      {
+        "color": "Default",
+        "image": "https://cdn-img.oraimo.com/BD/product/2025/09/12/ocd-118mcl-black.png",
+        "size": "Standard",
+        "isDefault": true
+      }
+    ],
+    "additionalInformation": [
+      {
+        "name": "Brand",
+        "description": "Oraimo"
+      },
+      {
+        "name": "Model",
+        "description": "OCD-118MCL"
+      }
+    ],
+    "customAttributes": [],
+    "body": "<p>60W 3A, three connectors</p>",
+    "tags": [
+      "Oraimo",
+      "Accessories"
+    ],
+    "offers": [],
+    "sku": "ORAIMO-OCD-118MCL"
+  },
+  {
+    "id": "p_oraimo-oep-320s",
+    "title": "Oraimo Conch 2 Neo 3.5mm Earphones (Black)",
+    "shortDescription": "In-ear wired",
+    "description": "In-ear wired",
+    "price": 180,
+    "discountedPrice": null,
+    "slug": "oraimo-conch-2-neo-3-5mm-earphones-black-oep-320s",
+    "quantity": 100,
+    "updatedAt": "2026-12-22T07:15:19.753Z",
+    "reviews": 0,
+    "category": {
+      "title": "Audio",
+      "slug": "audio"
+    },
+    "productVariants": [
+      {
+        "color": "Default",
+        "image": "https://cdn-img.oraimo.com/KE/product/2025/02/12/OEP-320S-BLACK.png",
+        "size": "Standard",
+        "isDefault": true
+      }
+    ],
+    "additionalInformation": [
+      {
+        "name": "Brand",
+        "description": "Oraimo"
+      },
+      {
+        "name": "Model",
+        "description": "OEP-320S"
+      }
+    ],
+    "customAttributes": [],
+    "body": "<p>In-ear wired</p>",
+    "tags": [
+      "Oraimo",
+      "Audio"
+    ],
+    "offers": [],
+    "sku": "ORAIMO-OEP-320S"
+  },
+  {
+    "id": "p_oraimo-oep-320c",
+    "title": "Oraimo Conch 2C Type-C Earphones",
+    "shortDescription": "Half in-ear, Type-C",
+    "description": "Half in-ear, Type-C",
+    "price": 320,
+    "discountedPrice": null,
+    "slug": "oraimo-conch-2c-type-c-earphones-oep-320c",
+    "quantity": 200,
+    "updatedAt": "2026-12-22T07:15:19.753Z",
+    "reviews": 0,
+    "category": {
+      "title": "Audio",
+      "slug": "audio"
+    },
+    "productVariants": [
+      {
+        "color": "Default",
+        "image": "https://placehold.co/600x600/png?text=Oraimo%20Conch%202C%20Type-C%20Earphones",
+        "size": "Standard",
+        "isDefault": true
+      }
+    ],
+    "additionalInformation": [
+      {
+        "name": "Brand",
+        "description": "Oraimo"
+      },
+      {
+        "name": "Model",
+        "description": "OEP-320C"
+      }
+    ],
+    "customAttributes": [],
+    "body": "<p>Half in-ear, Type-C</p>",
+    "tags": [
+      "Oraimo",
+      "Audio"
+    ],
+    "offers": [],
+    "sku": "ORAIMO-OEP-320C"
+  },
+  {
+    "id": "p_oraimo-otw-325",
+    "title": "Oraimo SpaceBuds Lite 2",
+    "shortDescription": "Sound360, anti-lost, 50 hrs, AI translation, free lanyard",
+    "description": "Sound360, anti-lost, 50 hrs, AI translation, free lanyard",
+    "price": 1620,
+    "discountedPrice": null,
+    "slug": "oraimo-spacebuds-lite-2-otw-325",
+    "quantity": 120,
+    "updatedAt": "2026-12-22T07:15:19.753Z",
+    "reviews": 0,
+    "category": {
+      "title": "Audio",
+      "slug": "audio"
+    },
+    "productVariants": [
+      {
+        "color": "Default",
+        "image": "https://cdn-img.oraimo.com/NG/product/2026/06/24/OTW-325-LILACPURPLE-MAINA.png",
+        "size": "Standard",
+        "isDefault": true
+      }
+    ],
+    "additionalInformation": [
+      {
+        "name": "Brand",
+        "description": "Oraimo"
+      },
+      {
+        "name": "Model",
+        "description": "OTW-325"
+      }
+    ],
+    "customAttributes": [],
+    "body": "<p>Sound360, anti-lost, 50 hrs, AI translation, free lanyard</p>",
+    "tags": [
+      "Oraimo",
+      "Audio"
+    ],
+    "offers": [],
+    "sku": "ORAIMO-OTW-325"
+  },
+  {
+    "id": "p_oraimo-otw-325p",
+    "title": "Oraimo SpaceBuds Lite 2+ ANC",
+    "shortDescription": "ANC, 2 mics, 50 hrs, AI translation, free lanyard",
+    "description": "ANC, 2 mics, 50 hrs, AI translation, free lanyard",
+    "price": 2120,
+    "discountedPrice": null,
+    "slug": "oraimo-spacebuds-lite-2-plus-anc-otw-325p",
+    "quantity": 120,
+    "updatedAt": "2026-12-22T07:15:19.753Z",
+    "reviews": 0,
+    "category": {
+      "title": "Audio",
+      "slug": "audio"
+    },
+    "productVariants": [
+      {
+        "color": "Default",
+        "image": "https://placehold.co/600x600/png?text=Oraimo%20SpaceBuds%20Lite%202%2B%20ANC",
+        "size": "Standard",
+        "isDefault": true
+      }
+    ],
+    "additionalInformation": [
+      {
+        "name": "Brand",
+        "description": "Oraimo"
+      },
+      {
+        "name": "Model",
+        "description": "OTW-325P"
+      }
+    ],
+    "customAttributes": [],
+    "body": "<p>ANC, 2 mics, 50 hrs, AI translation, free lanyard</p>",
+    "tags": [
+      "Oraimo",
+      "Audio"
+    ],
+    "offers": [],
+    "sku": "ORAIMO-OTW-325P"
+  },
+  {
+    "id": "p_oraimo-otw-625",
+    "title": "Oraimo SpaceBuds Z ENC",
+    "shortDescription": "Spatial audio, 4 mics, IPX5, 38 hrs",
+    "description": "Spatial audio, 4 mics, IPX5, 38 hrs",
+    "price": 2440,
+    "discountedPrice": null,
+    "slug": "oraimo-spacebuds-z-enc-otw-625",
+    "quantity": 14,
+    "updatedAt": "2026-12-22T07:15:19.753Z",
+    "reviews": 0,
+    "category": {
+      "title": "Audio",
+      "slug": "audio"
+    },
+    "productVariants": [
+      {
+        "color": "Default",
+        "image": "https://cdn-img.oraimo.com/GH/product/2024/11/01/spacebuds-z-otw-625-en-black.png",
+        "size": "Standard",
+        "isDefault": true
+      }
+    ],
+    "additionalInformation": [
+      {
+        "name": "Brand",
+        "description": "Oraimo"
+      },
+      {
+        "name": "Model",
+        "description": "OTW-625"
+      }
+    ],
+    "customAttributes": [],
+    "body": "<p>Spatial audio, 4 mics, IPX5, 38 hrs</p>",
+    "tags": [
+      "Oraimo",
+      "Audio"
+    ],
+    "offers": [],
+    "sku": "ORAIMO-OTW-625"
+  },
+  {
+    "id": "p_oraimo-otw-631",
+    "title": "Oraimo SpaceBuds 2 AI ANC",
+    "shortDescription": "Grey / Magenta, AI ANC, Bluetooth 6.0, 45 hrs",
+    "description": "Grey / Magenta, AI ANC, Bluetooth 6.0, 45 hrs",
+    "price": 4320,
+    "discountedPrice": null,
+    "slug": "oraimo-spacebuds-2-ai-anc-otw-631",
+    "quantity": 14,
+    "updatedAt": "2026-12-22T07:15:19.753Z",
+    "reviews": 0,
+    "category": {
+      "title": "Audio",
+      "slug": "audio"
+    },
+    "productVariants": [
+      {
+        "color": "Default",
+        "image": "https://cdn-img.oraimo.com/MA/product/2026/05/25/oraimo-True-Wireless-Earbuds-SpaceBuds2-OTW-631-DIGITALLAVENDER.png",
+        "size": "Standard",
+        "isDefault": true
+      }
+    ],
+    "additionalInformation": [
+      {
+        "name": "Brand",
+        "description": "Oraimo"
+      },
+      {
+        "name": "Model",
+        "description": "OTW-631"
+      }
+    ],
+    "customAttributes": [],
+    "body": "<p>Grey / Magenta, AI ANC, Bluetooth 6.0, 45 hrs</p>",
+    "tags": [
+      "Oraimo",
+      "Audio"
+    ],
+    "offers": [],
+    "sku": "ORAIMO-OTW-631"
+  },
+  {
+    "id": "p_oraimo-opn-371",
+    "title": "Oraimo OpenSnap Air Clip-On Earbuds",
+    "shortDescription": "Open ear, AI translation, 35 hrs",
+    "description": "Open ear, AI translation, 35 hrs",
+    "price": 2720,
+    "discountedPrice": null,
+    "slug": "oraimo-opensnap-air-clip-on-earbuds-opn-371",
+    "quantity": 120,
+    "updatedAt": "2026-12-22T07:15:19.753Z",
+    "reviews": 0,
+    "category": {
+      "title": "Audio",
+      "slug": "audio"
+    },
+    "productVariants": [
+      {
+        "color": "Default",
+        "image": "https://cdn-img.oraimo.com/MZ/product/2026/07/10/oraimo-opensnap-air-open-ear-true-wireless-earbuds-africa-opn-371-black-mainimage.png",
+        "size": "Standard",
+        "isDefault": true
+      }
+    ],
+    "additionalInformation": [
+      {
+        "name": "Brand",
+        "description": "Oraimo"
+      },
+      {
+        "name": "Model",
+        "description": "OPN-371"
+      }
+    ],
+    "customAttributes": [],
+    "body": "<p>Open ear, AI translation, 35 hrs</p>",
+    "tags": [
+      "Oraimo",
+      "Audio"
+    ],
+    "offers": [],
+    "sku": "ORAIMO-OPN-371"
+  },
+  {
+    "id": "p_oraimo-ohp-317",
+    "title": "Oraimo BoomPop Lite Over-Ear Headphones",
+    "shortDescription": "ENC, Sound360, foldable, 65 hrs",
+    "description": "ENC, Sound360, foldable, 65 hrs",
+    "price": 2240,
+    "discountedPrice": null,
+    "slug": "oraimo-boompop-lite-over-ear-headphones-ohp-317",
+    "quantity": 10,
+    "updatedAt": "2026-12-22T07:15:19.753Z",
+    "reviews": 0,
+    "category": {
+      "title": "Audio",
+      "slug": "audio"
+    },
+    "productVariants": [
+      {
+        "color": "Default",
+        "image": "https://cdn-img.oraimo.com/KE/product/2025/02/07/OHP-317-BLACK.png",
+        "size": "Standard",
+        "isDefault": true
+      }
+    ],
+    "additionalInformation": [
+      {
+        "name": "Brand",
+        "description": "Oraimo"
+      },
+      {
+        "name": "Model",
+        "description": "OHP-317"
+      }
+    ],
+    "customAttributes": [],
+    "body": "<p>ENC, Sound360, foldable, 65 hrs</p>",
+    "tags": [
+      "Oraimo",
+      "Audio"
+    ],
+    "offers": [],
+    "sku": "ORAIMO-OHP-317"
+  },
+  {
+    "id": "p_oraimo-ohp-316",
+    "title": "Oraimo BoomPop Air Headphones",
+    "shortDescription": "Bluetooth 6.0, 80 hrs, game mode",
+    "description": "Bluetooth 6.0, 80 hrs, game mode",
+    "price": 2320,
+    "discountedPrice": null,
+    "slug": "oraimo-boompop-air-headphones-ohp-316",
+    "quantity": 30,
+    "updatedAt": "2026-12-22T07:15:19.753Z",
+    "reviews": 0,
+    "category": {
+      "title": "Audio",
+      "slug": "audio"
+    },
+    "productVariants": [
+      {
+        "color": "Default",
+        "image": "https://cdn-img.oraimo.com/KE/product/2026/05/13/oraimo-Headphone-BoomPop-Air-OHP-316-ELEMENTALBLUE-mainimage.png",
+        "size": "Standard",
+        "isDefault": true
+      }
+    ],
+    "additionalInformation": [
+      {
+        "name": "Brand",
+        "description": "Oraimo"
+      },
+      {
+        "name": "Model",
+        "description": "OHP-316"
+      }
+    ],
+    "customAttributes": [],
+    "body": "<p>Bluetooth 6.0, 80 hrs, game mode</p>",
+    "tags": [
+      "Oraimo",
+      "Audio"
+    ],
+    "offers": [],
+    "sku": "ORAIMO-OHP-316"
+  },
+  {
+    "id": "p_oraimo-oeb-311",
+    "title": "Oraimo Necklace Lite Neckband",
+    "shortDescription": "Heavy bass, call vibration, 30 hrs",
+    "description": "Heavy bass, call vibration, 30 hrs",
+    "price": 1250,
+    "discountedPrice": null,
+    "slug": "oraimo-necklace-lite-neckband-oeb-311",
+    "quantity": 20,
+    "updatedAt": "2026-12-22T07:15:19.753Z",
+    "reviews": 0,
+    "category": {
+      "title": "Audio",
+      "slug": "audio"
+    },
+    "productVariants": [
+      {
+        "color": "Default",
+        "image": "https://cdn-img.oraimo.com/MA/product/2024/03/19/OEB-311.png",
+        "size": "Standard",
+        "isDefault": true
+      }
+    ],
+    "additionalInformation": [
+      {
+        "name": "Brand",
+        "description": "Oraimo"
+      },
+      {
+        "name": "Model",
+        "description": "OEB-311"
+      }
+    ],
+    "customAttributes": [],
+    "body": "<p>Heavy bass, call vibration, 30 hrs</p>",
+    "tags": [
+      "Oraimo",
+      "Audio"
+    ],
+    "offers": [],
+    "sku": "ORAIMO-OEB-311"
+  },
+  {
+    "id": "p_oraimo-oeb-611",
+    "title": "Oraimo Necklace 5 ANC Neckband",
+    "shortDescription": "ANC, 40 hrs, magnetic switch",
+    "description": "ANC, 40 hrs, magnetic switch",
+    "price": 2550,
+    "discountedPrice": null,
+    "slug": "oraimo-necklace-5-anc-neckband-oeb-611",
+    "quantity": 20,
+    "updatedAt": "2026-12-22T07:15:19.753Z",
+    "reviews": 0,
+    "category": {
+      "title": "Audio",
+      "slug": "audio"
+    },
+    "productVariants": [
+      {
+        "color": "Default",
+        "image": "https://cdn-img.oraimo.com/BD/product/2025/09/15/OEB-611-BLACK.png",
+        "size": "Standard",
+        "isDefault": true
+      }
+    ],
+    "additionalInformation": [
+      {
+        "name": "Brand",
+        "description": "Oraimo"
+      },
+      {
+        "name": "Model",
+        "description": "OEB-611"
+      }
+    ],
+    "customAttributes": [],
+    "body": "<p>ANC, 40 hrs, magnetic switch</p>",
+    "tags": [
+      "Oraimo",
+      "Audio"
+    ],
+    "offers": [],
+    "sku": "ORAIMO-OEB-611"
+  },
+  {
+    "id": "p_oraimo-obs-382",
+    "title": "Oraimo SpaceBox 8W FM Speaker",
+    "shortDescription": "Palm size, light show, custom EQ",
+    "description": "Palm size, light show, custom EQ",
+    "price": 1440,
+    "discountedPrice": null,
+    "slug": "oraimo-spacebox-8w-fm-speaker-obs-382",
+    "quantity": 30,
+    "updatedAt": "2026-12-22T07:15:19.753Z",
+    "reviews": 0,
+    "category": {
+      "title": "Audio",
+      "slug": "audio"
+    },
+    "productVariants": [
+      {
+        "color": "Default",
+        "image": "https://cdn-img.oraimo.com/KE/product/2024/11/29/OBS-382-1080.png",
+        "size": "Standard",
+        "isDefault": true
+      }
+    ],
+    "additionalInformation": [
+      {
+        "name": "Brand",
+        "description": "Oraimo"
+      },
+      {
+        "name": "Model",
+        "description": "OBS-382"
+      }
+    ],
+    "customAttributes": [],
+    "body": "<p>Palm size, light show, custom EQ</p>",
+    "tags": [
+      "Oraimo",
+      "Audio"
+    ],
+    "offers": [],
+    "sku": "ORAIMO-OBS-382"
+  },
+  {
+    "id": "p_oraimo-obs-680",
+    "title": "Oraimo SpaceBox Active 25W Speaker",
+    "shortDescription": "FM radio, IP55, TF slot",
+    "description": "FM radio, IP55, TF slot",
+    "price": 4370,
+    "discountedPrice": null,
+    "slug": "oraimo-spacebox-active-25w-speaker-obs-680",
+    "quantity": 8,
+    "updatedAt": "2026-12-22T07:15:19.753Z",
+    "reviews": 0,
+    "category": {
+      "title": "Audio",
+      "slug": "audio"
+    },
+    "productVariants": [
+      {
+        "color": "Default",
+        "image": "https://cdn-img.oraimo.com/KE/product/2026/02/27/OBS-680.png",
+        "size": "Standard",
+        "isDefault": true
+      }
+    ],
+    "additionalInformation": [
+      {
+        "name": "Brand",
+        "description": "Oraimo"
+      },
+      {
+        "name": "Model",
+        "description": "OBS-680"
+      }
+    ],
+    "customAttributes": [],
+    "body": "<p>FM radio, IP55, TF slot</p>",
+    "tags": [
+      "Oraimo",
+      "Audio"
+    ],
+    "offers": [],
+    "sku": "ORAIMO-OBS-680"
+  },
+  {
+    "id": "p_oraimo-obs-75d",
+    "title": "Oraimo Boom 30W Speaker",
+    "shortDescription": "IPX5, party lights, TWS pairing",
+    "description": "IPX5, party lights, TWS pairing",
+    "price": 6000,
+    "discountedPrice": null,
+    "slug": "oraimo-boom-30w-speaker-obs-75d",
+    "quantity": 6,
+    "updatedAt": "2026-12-22T07:15:19.753Z",
+    "reviews": 0,
+    "category": {
+      "title": "Audio",
+      "slug": "audio"
+    },
+    "productVariants": [
+      {
+        "color": "Default",
+        "image": "https://cdn-img.oraimo.com/NG/album/obs-75d/obs-75d.png",
+        "size": "Standard",
+        "isDefault": true
+      }
+    ],
+    "additionalInformation": [
+      {
+        "name": "Brand",
+        "description": "Oraimo"
+      },
+      {
+        "name": "Model",
+        "description": "OBS-75D"
+      }
+    ],
+    "customAttributes": [],
+    "body": "<p>IPX5, party lights, TWS pairing</p>",
+    "tags": [
+      "Oraimo",
+      "Audio"
+    ],
+    "offers": [],
+    "sku": "ORAIMO-OBS-75D"
+  },
+  {
+    "id": "p_oraimo-obs-682",
+    "title": "Oraimo SpaceBox Pro 80W 2.1 Speaker",
+    "shortDescription": "Karaoke support, 24 hrs, shoulder strap",
+    "description": "Karaoke support, 24 hrs, shoulder strap",
+    "price": 9190,
+    "discountedPrice": null,
+    "slug": "oraimo-spacebox-pro-80w-2-1-speaker-obs-682",
+    "quantity": 6,
+    "updatedAt": "2026-12-22T07:15:19.753Z",
+    "reviews": 0,
+    "category": {
+      "title": "Audio",
+      "slug": "audio"
+    },
+    "productVariants": [
+      {
+        "color": "Default",
+        "image": "https://cdn-img.oraimo.com/MA/product/2025/06/18/speaker-spacebox-pro-obs-682.png",
+        "size": "Standard",
+        "isDefault": true
+      }
+    ],
+    "additionalInformation": [
+      {
+        "name": "Brand",
+        "description": "Oraimo"
+      },
+      {
+        "name": "Model",
+        "description": "OBS-682"
+      }
+    ],
+    "customAttributes": [],
+    "body": "<p>Karaoke support, 24 hrs, shoulder strap</p>",
+    "tags": [
+      "Oraimo",
+      "Audio"
+    ],
+    "offers": [],
+    "sku": "ORAIMO-OBS-682"
+  },
+  {
+    "id": "p_oraimo-opb-1103",
+    "title": "Oraimo PowerFlow L1 10000mAh 15W",
+    "shortDescription": "Detachable C-C cable, 3 outputs",
+    "description": "Detachable C-C cable, 3 outputs",
+    "price": 1320,
+    "discountedPrice": null,
+    "slug": "oraimo-powerflow-l1-10000mah-15w-opb-1103",
+    "quantity": 40,
+    "updatedAt": "2026-12-22T07:15:19.753Z",
+    "reviews": 0,
+    "category": {
+      "title": "Power & Charging",
+      "slug": "power"
+    },
+    "productVariants": [
+      {
+        "color": "Default",
+        "image": "https://placehold.co/600x600/png?text=Oraimo%20PowerFlow%20L1%2010000mAh%2015W",
+        "size": "Standard",
+        "isDefault": true
+      }
+    ],
+    "additionalInformation": [
+      {
+        "name": "Brand",
+        "description": "Oraimo"
+      },
+      {
+        "name": "Model",
+        "description": "OPB-1103"
+      }
+    ],
+    "customAttributes": [],
+    "body": "<p>Detachable C-C cable, 3 outputs</p>",
+    "tags": [
+      "Oraimo",
+      "Power & Charging"
+    ],
+    "offers": [],
+    "sku": "ORAIMO-OPB-1103"
+  },
+  {
+    "id": "p_oraimo-opb-7103c",
+    "title": "Oraimo PowerNova L11 10000mAh 22.5W",
+    "shortDescription": "Built-in Type-C cable, digital display",
+    "description": "Built-in Type-C cable, digital display",
+    "price": 2340,
+    "discountedPrice": null,
+    "slug": "oraimo-powernova-l11-10000mah-22-5w-opb-7103c",
+    "quantity": 20,
+    "updatedAt": "2026-12-22T07:15:19.753Z",
+    "reviews": 0,
+    "category": {
+      "title": "Power & Charging",
+      "slug": "power"
+    },
+    "productVariants": [
+      {
+        "color": "Default",
+        "image": "https://cdn-img.oraimo.com/AO/product/2026/01/04/OPB-7103c.png",
+        "size": "Standard",
+        "isDefault": true
+      }
+    ],
+    "additionalInformation": [
+      {
+        "name": "Brand",
+        "description": "Oraimo"
+      },
+      {
+        "name": "Model",
+        "description": "OPB-7103C"
+      }
+    ],
+    "customAttributes": [],
+    "body": "<p>Built-in Type-C cable, digital display</p>",
+    "tags": [
+      "Oraimo",
+      "Power & Charging"
+    ],
+    "offers": [],
+    "sku": "ORAIMO-OPB-7103C"
+  },
+  {
+    "id": "p_oraimo-opb-7270q",
+    "title": "Oraimo PowerNova QF1 27000mAh 22.5W",
+    "shortDescription": "Digital display, QC3.0 + PD3.0",
+    "description": "Digital display, QC3.0 + PD3.0",
+    "price": 3070,
+    "discountedPrice": null,
+    "slug": "oraimo-powernova-qf1-27000mah-22-5w-opb-7270q",
+    "quantity": 24,
+    "updatedAt": "2026-12-22T07:15:19.753Z",
+    "reviews": 0,
+    "category": {
+      "title": "Power & Charging",
+      "slug": "power"
+    },
+    "productVariants": [
+      {
+        "color": "Default",
+        "image": "https://cdn-img.oraimo.com/GH/product/2025/07/11/oraimo-power-bank-powernova-qf1-opb-7270q-0.png",
+        "size": "Standard",
+        "isDefault": true
+      }
+    ],
+    "additionalInformation": [
+      {
+        "name": "Brand",
+        "description": "Oraimo"
+      },
+      {
+        "name": "Model",
+        "description": "OPB-7270Q"
+      }
+    ],
+    "customAttributes": [],
+    "body": "<p>Digital display, QC3.0 + PD3.0</p>",
+    "tags": [
+      "Oraimo",
+      "Power & Charging"
+    ],
+    "offers": [],
+    "sku": "ORAIMO-OPB-7270Q"
+  },
+  {
+    "id": "p_oraimo-opb-7102w",
+    "title": "Oraimo MagPower 15 10000mAh Wireless",
+    "shortDescription": "22.5W wireless power bank",
+    "description": "22.5W wireless power bank",
+    "price": 3120,
+    "discountedPrice": null,
+    "slug": "oraimo-magpower-15-10000mah-wireless-opb-7102w",
+    "quantity": 20,
+    "updatedAt": "2026-12-22T07:15:19.753Z",
+    "reviews": 0,
+    "category": {
+      "title": "Power & Charging",
+      "slug": "power"
+    },
+    "productVariants": [
+      {
+        "color": "Default",
+        "image": "https://cdn-img.oraimo.com/GH/product/2025/01/09/magpower-15-opb-7102w-1.png",
+        "size": "Standard",
+        "isDefault": true
+      }
+    ],
+    "additionalInformation": [
+      {
+        "name": "Brand",
+        "description": "Oraimo"
+      },
+      {
+        "name": "Model",
+        "description": "OPB-7102W"
+      }
+    ],
+    "customAttributes": [],
+    "body": "<p>22.5W wireless power bank</p>",
+    "tags": [
+      "Oraimo",
+      "Power & Charging"
+    ],
+    "offers": [],
+    "sku": "ORAIMO-OPB-7102W"
+  },
+  {
+    "id": "p_oraimo-opb-1302",
+    "title": "Oraimo PowerNova B31 30000mAh 15W",
+    "shortDescription": "Type-C fast charging, LED torch",
+    "description": "Type-C fast charging, LED torch",
+    "price": 2820,
+    "discountedPrice": null,
+    "slug": "oraimo-powernova-b31-30000mah-15w-opb-1302",
+    "quantity": 24,
+    "updatedAt": "2026-12-22T07:15:19.753Z",
+    "reviews": 0,
+    "category": {
+      "title": "Power & Charging",
+      "slug": "power"
+    },
+    "productVariants": [
+      {
+        "color": "Default",
+        "image": "https://placehold.co/600x600/png?text=Oraimo%20PowerNova%20B31%2030000mAh%2015W",
+        "size": "Standard",
+        "isDefault": true
+      }
+    ],
+    "additionalInformation": [
+      {
+        "name": "Brand",
+        "description": "Oraimo"
+      },
+      {
+        "name": "Model",
+        "description": "OPB-1302"
+      }
+    ],
+    "customAttributes": [],
+    "body": "<p>Type-C fast charging, LED torch</p>",
+    "tags": [
+      "Oraimo",
+      "Power & Charging"
+    ],
+    "offers": [],
+    "sku": "ORAIMO-OPB-1302"
+  },
+  {
+    "id": "p_oraimo-opb-7300q",
+    "title": "Oraimo PowerNova Q31 30000mAh 22.5W",
+    "shortDescription": "Digital display",
+    "description": "Digital display",
+    "price": 3040,
+    "discountedPrice": null,
+    "slug": "oraimo-powernova-q31-30000mah-22-5w-opb-7300q",
+    "quantity": 24,
+    "updatedAt": "2026-12-22T07:15:19.753Z",
+    "reviews": 0,
+    "category": {
+      "title": "Power & Charging",
+      "slug": "power"
+    },
+    "productVariants": [
+      {
+        "color": "Default",
+        "image": "https://placehold.co/600x600/png?text=Oraimo%20PowerNova%20Q31%2030000mAh%2022.5W",
+        "size": "Standard",
+        "isDefault": true
+      }
+    ],
+    "additionalInformation": [
+      {
+        "name": "Brand",
+        "description": "Oraimo"
+      },
+      {
+        "name": "Model",
+        "description": "OPB-7300Q"
+      }
+    ],
+    "customAttributes": [],
+    "body": "<p>Digital display</p>",
+    "tags": [
+      "Oraimo",
+      "Power & Charging"
+    ],
+    "offers": [],
+    "sku": "ORAIMO-OPB-7300Q"
+  },
+  {
+    "id": "p_oraimo-opb-7401q",
+    "title": "Oraimo PowerNova Q41 40000mAh 35W",
+    "shortDescription": "Dual input, charges 4 devices",
+    "description": "Dual input, charges 4 devices",
+    "price": 4000,
+    "discountedPrice": null,
+    "slug": "oraimo-powernova-q41-40000mah-35w-opb-7401q",
+    "quantity": 16,
+    "updatedAt": "2026-12-22T07:15:19.753Z",
+    "reviews": 0,
+    "category": {
+      "title": "Power & Charging",
+      "slug": "power"
+    },
+    "productVariants": [
+      {
+        "color": "Default",
+        "image": "https://placehold.co/600x600/png?text=Oraimo%20PowerNova%20Q41%2040000mAh%2035W",
+        "size": "Standard",
+        "isDefault": true
+      }
+    ],
+    "additionalInformation": [
+      {
+        "name": "Brand",
+        "description": "Oraimo"
+      },
+      {
+        "name": "Model",
+        "description": "OPB-7401Q"
+      }
+    ],
+    "customAttributes": [],
+    "body": "<p>Dual input, charges 4 devices</p>",
+    "tags": [
+      "Oraimo",
+      "Power & Charging"
+    ],
+    "offers": [],
+    "sku": "ORAIMO-OPB-7401Q"
+  },
+  {
+    "id": "p_oraimo-opb-750sq",
+    "title": "Oraimo PowerJet 501 50000mAh 85W",
+    "shortDescription": "Laptop and phone power bank",
+    "description": "Laptop and phone power bank",
+    "price": 6570,
+    "discountedPrice": null,
+    "slug": "oraimo-powerjet-501-50000mah-85w-opb-750sq",
+    "quantity": 12,
+    "updatedAt": "2026-12-22T07:15:19.753Z",
+    "reviews": 0,
+    "category": {
+      "title": "Power & Charging",
+      "slug": "power"
+    },
+    "productVariants": [
+      {
+        "color": "Default",
+        "image": "https://placehold.co/600x600/png?text=Oraimo%20PowerJet%20501%2050000mAh%2085W",
+        "size": "Standard",
+        "isDefault": true
+      }
+    ],
+    "additionalInformation": [
+      {
+        "name": "Brand",
+        "description": "Oraimo"
+      },
+      {
+        "name": "Model",
+        "description": "OPB-750SQ"
+      }
+    ],
+    "customAttributes": [],
+    "body": "<p>Laptop and phone power bank</p>",
+    "tags": [
+      "Oraimo",
+      "Power & Charging"
+    ],
+    "offers": [],
+    "sku": "ORAIMO-OPB-750SQ"
+  },
+  {
+    "id": "p_oraimo-opb-p727sq",
+    "title": "Oraimo PowerJet 130 27600mAh 130W",
+    "shortDescription": "With 100W C-C cable and pouch",
+    "description": "With 100W C-C cable and pouch",
+    "price": 6820,
+    "discountedPrice": null,
+    "slug": "oraimo-powerjet-130-27600mah-130w-opb-p727sq",
+    "quantity": 16,
+    "updatedAt": "2026-12-22T07:15:19.753Z",
+    "reviews": 0,
+    "category": {
+      "title": "Power & Charging",
+      "slug": "power"
+    },
+    "productVariants": [
+      {
+        "color": "Default",
+        "image": "https://cdn-img.oraimo.com/NG/product/2024/08/14/OPB-727SQ.png",
+        "size": "Standard",
+        "isDefault": true
+      }
+    ],
+    "additionalInformation": [
+      {
+        "name": "Brand",
+        "description": "Oraimo"
+      },
+      {
+        "name": "Model",
+        "description": "OPB-P727SQ"
+      }
+    ],
+    "customAttributes": [],
+    "body": "<p>With 100W C-C cable and pouch</p>",
+    "tags": [
+      "Oraimo",
+      "Power & Charging"
+    ],
+    "offers": [],
+    "sku": "ORAIMO-OPB-P727SQ"
+  },
+  {
+    "id": "p_oraimo-osw-809",
+    "title": "Oraimo Watch 6 Lite 2.01\"",
+    "shortDescription": "HD calling, IP68, 7 days",
+    "description": "HD calling, IP68, 7 days",
+    "price": 1850,
+    "discountedPrice": null,
+    "slug": "oraimo-watch-6-lite-2-01-osw-809",
+    "quantity": 28,
+    "updatedAt": "2026-12-22T07:15:19.753Z",
+    "reviews": 0,
+    "category": {
+      "title": "Smartwatches",
+      "slug": "watches"
+    },
+    "productVariants": [
+      {
+        "color": "Default",
+        "image": "https://cdn-img.oraimo.com/EG/product/2026/01/28/oraimo-Smart-Watch-Watch-6-Lite-OSW-809-main.png",
+        "size": "Standard",
+        "isDefault": true
+      }
+    ],
+    "additionalInformation": [
+      {
+        "name": "Brand",
+        "description": "Oraimo"
+      },
+      {
+        "name": "Model",
+        "description": "OSW-809"
+      }
+    ],
+    "customAttributes": [],
+    "body": "<p>HD calling, IP68, 7 days</p>",
+    "tags": [
+      "Oraimo",
+      "Smartwatches"
+    ],
+    "offers": [],
+    "sku": "ORAIMO-OSW-809"
+  },
+  {
+    "id": "p_oraimo-osw-823",
+    "title": "Oraimo Watch 6R 1.39\" Round",
+    "shortDescription": "HD calling, IP68, 100+ sports modes",
+    "description": "HD calling, IP68, 100+ sports modes",
+    "price": 2190,
+    "discountedPrice": null,
+    "slug": "oraimo-watch-6r-1-39-round-osw-823",
+    "quantity": 28,
+    "updatedAt": "2026-12-22T07:15:19.753Z",
+    "reviews": 0,
+    "category": {
+      "title": "Smartwatches",
+      "slug": "watches"
+    },
+    "productVariants": [
+      {
+        "color": "Default",
+        "image": "https://cdn-img.oraimo.com/GH/product/2025/10/20/oraimo-anti-scratch-smart-watch-watch-6r-osw-823-image.png",
+        "size": "Standard",
+        "isDefault": true
+      }
+    ],
+    "additionalInformation": [
+      {
+        "name": "Brand",
+        "description": "Oraimo"
+      },
+      {
+        "name": "Model",
+        "description": "OSW-823"
+      }
+    ],
+    "customAttributes": [],
+    "body": "<p>HD calling, IP68, 100+ sports modes</p>",
+    "tags": [
+      "Oraimo",
+      "Smartwatches"
+    ],
+    "offers": [],
+    "sku": "ORAIMO-OSW-823"
+  },
+  {
+    "id": "p_oraimo-osw-807n",
+    "title": "Oraimo Watch 6 Nano 1.52\"",
+    "shortDescription": "TFT, IP68, free extra strap",
+    "description": "TFT, IP68, free extra strap",
+    "price": 2430,
+    "discountedPrice": null,
+    "slug": "oraimo-watch-6-nano-1-52-osw-807n",
+    "quantity": 60,
+    "updatedAt": "2026-12-22T07:15:19.753Z",
+    "reviews": 0,
+    "category": {
+      "title": "Smartwatches",
+      "slug": "watches"
+    },
+    "productVariants": [
+      {
+        "color": "Default",
+        "image": "https://cdn-img.oraimo.com/BD/product/2025/08/28/OSW-807N-BLACK.png",
+        "size": "Standard",
+        "isDefault": true
+      }
+    ],
+    "additionalInformation": [
+      {
+        "name": "Brand",
+        "description": "Oraimo"
+      },
+      {
+        "name": "Model",
+        "description": "OSW-807N"
+      }
+    ],
+    "customAttributes": [],
+    "body": "<p>TFT, IP68, free extra strap</p>",
+    "tags": [
+      "Oraimo",
+      "Smartwatches"
+    ],
+    "offers": [],
+    "sku": "ORAIMO-OSW-807N"
+  },
+  {
+    "id": "p_oraimo-osw-814l",
+    "title": "Oraimo Watch Nova 2 Lite AMOLED",
+    "shortDescription": "1.93\" AMOLED, HD calling, 8 days",
+    "description": "1.93\" AMOLED, HD calling, 8 days",
+    "price": 3500,
+    "discountedPrice": null,
+    "slug": "oraimo-watch-nova-2-lite-amoled-osw-814l",
+    "quantity": 20,
+    "updatedAt": "2026-12-22T07:15:19.753Z",
+    "reviews": 0,
+    "category": {
+      "title": "Smartwatches",
+      "slug": "watches"
+    },
+    "productVariants": [
+      {
+        "color": "Default",
+        "image": "https://placehold.co/600x600/png?text=Oraimo%20Watch%20Nova%202%20Lite%20AMOLED",
+        "size": "Standard",
+        "isDefault": true
+      }
+    ],
+    "additionalInformation": [
+      {
+        "name": "Brand",
+        "description": "Oraimo"
+      },
+      {
+        "name": "Model",
+        "description": "OSW-814L"
+      }
+    ],
+    "customAttributes": [],
+    "body": "<p>1.93\" AMOLED, HD calling, 8 days</p>",
+    "tags": [
+      "Oraimo",
+      "Smartwatches"
+    ],
+    "offers": [],
+    "sku": "ORAIMO-OSW-814L"
+  },
+  {
+    "id": "p_oraimo-osw-824",
+    "title": "Oraimo Watch Nova 2R Lite AMOLED",
+    "shortDescription": "1.43\" round AMOLED, HD calling",
+    "description": "1.43\" round AMOLED, HD calling",
+    "price": 3370,
+    "discountedPrice": null,
+    "slug": "oraimo-watch-nova-2r-lite-amoled-osw-824",
+    "quantity": 28,
+    "updatedAt": "2026-12-22T07:15:19.753Z",
+    "reviews": 0,
+    "category": {
+      "title": "Smartwatches",
+      "slug": "watches"
+    },
+    "productVariants": [
+      {
+        "color": "Default",
+        "image": "https://placehold.co/600x600/png?text=Oraimo%20Watch%20Nova%202R%20Lite%20AMOLED",
+        "size": "Standard",
+        "isDefault": true
+      }
+    ],
+    "additionalInformation": [
+      {
+        "name": "Brand",
+        "description": "Oraimo"
+      },
+      {
+        "name": "Model",
+        "description": "OSW-824"
+      }
+    ],
+    "customAttributes": [],
+    "body": "<p>1.43\" round AMOLED, HD calling</p>",
+    "tags": [
+      "Oraimo",
+      "Smartwatches"
+    ],
+    "offers": [],
+    "sku": "ORAIMO-OSW-824"
+  },
+  {
+    "id": "p_oraimo-osw-814",
+    "title": "Oraimo Watch Nova 2 AMOLED",
+    "shortDescription": "2.01\" AMOLED, 20 days",
+    "description": "2.01\" AMOLED, 20 days",
+    "price": 4490,
+    "discountedPrice": null,
+    "slug": "oraimo-watch-nova-2-amoled-osw-814",
+    "quantity": 20,
+    "updatedAt": "2026-12-22T07:15:19.753Z",
+    "reviews": 0,
+    "category": {
+      "title": "Smartwatches",
+      "slug": "watches"
+    },
+    "productVariants": [
+      {
+        "color": "Default",
+        "image": "https://placehold.co/600x600/png?text=Oraimo%20Watch%20Nova%202%20AMOLED",
+        "size": "Standard",
+        "isDefault": true
+      }
+    ],
+    "additionalInformation": [
+      {
+        "name": "Brand",
+        "description": "Oraimo"
+      },
+      {
+        "name": "Model",
+        "description": "OSW-814"
+      }
+    ],
+    "customAttributes": [],
+    "body": "<p>2.01\" AMOLED, 20 days</p>",
+    "tags": [
+      "Oraimo",
+      "Smartwatches"
+    ],
+    "offers": [],
+    "sku": "ORAIMO-OSW-814"
+  },
+  {
+    "id": "p_oraimo-osw-831n",
+    "title": "Oraimo Watch Muse 1.32\" (Moca Gold)",
+    "shortDescription": "AMOLED, rose gold metal case, 2 straps",
+    "description": "AMOLED, rose gold metal case, 2 straps",
+    "price": 5110,
+    "discountedPrice": null,
+    "slug": "oraimo-watch-muse-1-32-moca-gold-osw-831n",
+    "quantity": 60,
+    "updatedAt": "2026-12-22T07:15:19.753Z",
+    "reviews": 0,
+    "category": {
+      "title": "Smartwatches",
+      "slug": "watches"
+    },
+    "productVariants": [
+      {
+        "color": "Default",
+        "image": "https://cdn-img.oraimo.com/KE/product/2025/05/23/oraimo-watch-muse-OSW-831N-4.png",
+        "size": "Standard",
+        "isDefault": true
+      }
+    ],
+    "additionalInformation": [
+      {
+        "name": "Brand",
+        "description": "Oraimo"
+      },
+      {
+        "name": "Model",
+        "description": "OSW-831N"
+      }
+    ],
+    "customAttributes": [],
+    "body": "<p>AMOLED, rose gold metal case, 2 straps</p>",
+    "tags": [
+      "Oraimo",
+      "Smartwatches"
+    ],
+    "offers": [],
+    "sku": "ORAIMO-OSW-831N"
+  },
+  {
+    "id": "p_oraimo-otr-210",
+    "title": "Oraimo SmartTrimmer Home",
+    "shortDescription": "Cordless, 7000 rpm, 4 guide combs",
+    "description": "Cordless, 7000 rpm, 4 guide combs",
+    "price": 1290,
+    "discountedPrice": null,
+    "slug": "oraimo-smarttrimmer-home-otr-210",
+    "quantity": 40,
+    "updatedAt": "2026-12-22T07:15:19.753Z",
+    "reviews": 0,
+    "category": {
+      "title": "Personal Care",
+      "slug": "care"
+    },
+    "productVariants": [
+      {
+        "color": "Default",
+        "image": "https://cdn-img.oraimo.com/GH/product/2025/02/19/smarttrimmer-otr-210.png",
+        "size": "Standard",
+        "isDefault": true
+      }
+    ],
+    "additionalInformation": [
+      {
+        "name": "Brand",
+        "description": "Oraimo"
+      },
+      {
+        "name": "Model",
+        "description": "OTR-210"
+      }
+    ],
+    "customAttributes": [],
+    "body": "<p>Cordless, 7000 rpm, 4 guide combs</p>",
+    "tags": [
+      "Oraimo",
+      "Personal Care"
+    ],
+    "offers": [],
+    "sku": "ORAIMO-OTR-210"
+  },
+  {
+    "id": "p_oraimo-opc-tr12",
+    "title": "Oraimo Smart Trimmer 2 All-in-One",
+    "shortDescription": "Adjustable speed, travel lock, Type-C",
+    "description": "Adjustable speed, travel lock, Type-C",
+    "price": 1860,
+    "discountedPrice": null,
+    "slug": "oraimo-smart-trimmer-2-all-in-one-opc-tr12",
+    "quantity": 30,
+    "updatedAt": "2026-12-22T07:15:19.753Z",
+    "reviews": 0,
+    "category": {
+      "title": "Personal Care",
+      "slug": "care"
+    },
+    "productVariants": [
+      {
+        "color": "Default",
+        "image": "https://placehold.co/600x600/png?text=Oraimo%20Smart%20Trimmer%202%20All-in-One",
+        "size": "Standard",
+        "isDefault": true
+      }
+    ],
+    "additionalInformation": [
+      {
+        "name": "Brand",
+        "description": "Oraimo"
+      },
+      {
+        "name": "Model",
+        "description": "OPC-TR12"
+      }
+    ],
+    "customAttributes": [],
+    "body": "<p>Adjustable speed, travel lock, Type-C</p>",
+    "tags": [
+      "Oraimo",
+      "Personal Care"
+    ],
+    "offers": [],
+    "sku": "ORAIMO-OPC-TR12"
+  },
+  {
+    "id": "p_oraimo-ocl-230",
+    "title": "Oraimo EasyCut Hair Clipper",
+    "shortDescription": "7000 rpm, 2.5 hr use",
+    "description": "7000 rpm, 2.5 hr use",
+    "price": 1620,
+    "discountedPrice": null,
+    "slug": "oraimo-easycut-hair-clipper-ocl-230",
+    "quantity": 30,
+    "updatedAt": "2026-12-22T07:15:19.753Z",
+    "reviews": 0,
+    "category": {
+      "title": "Personal Care",
+      "slug": "care"
+    },
+    "productVariants": [
+      {
+        "color": "Default",
+        "image": "https://cdn-img.oraimo.com/GH/product/2025/07/14/oraimo-Hair-Clipper-EasyCut-OCL-230-0.png",
+        "size": "Standard",
+        "isDefault": true
+      }
+    ],
+    "additionalInformation": [
+      {
+        "name": "Brand",
+        "description": "Oraimo"
+      },
+      {
+        "name": "Model",
+        "description": "OCL-230"
+      }
+    ],
+    "customAttributes": [],
+    "body": "<p>7000 rpm, 2.5 hr use</p>",
+    "tags": [
+      "Oraimo",
+      "Personal Care"
+    ],
+    "offers": [],
+    "sku": "ORAIMO-OCL-230"
+  },
+  {
+    "id": "p_oraimo-opc-cl30c",
+    "title": "Oraimo SmartClipper 2C",
+    "shortDescription": "6000 rpm, Type-C, zero gap",
+    "description": "6000 rpm, Type-C, zero gap",
+    "price": 2000,
+    "discountedPrice": null,
+    "slug": "oraimo-smartclipper-2c-opc-cl30c",
+    "quantity": 20,
+    "updatedAt": "2026-12-22T07:15:19.753Z",
+    "reviews": 0,
+    "category": {
+      "title": "Personal Care",
+      "slug": "care"
+    },
+    "productVariants": [
+      {
+        "color": "Default",
+        "image": "https://placehold.co/600x600/png?text=Oraimo%20SmartClipper%202C",
+        "size": "Standard",
+        "isDefault": true
+      }
+    ],
+    "additionalInformation": [
+      {
+        "name": "Brand",
+        "description": "Oraimo"
+      },
+      {
+        "name": "Model",
+        "description": "OPC-CL30C"
+      }
+    ],
+    "customAttributes": [],
+    "body": "<p>6000 rpm, Type-C, zero gap</p>",
+    "tags": [
+      "Oraimo",
+      "Personal Care"
+    ],
+    "offers": [],
+    "sku": "ORAIMO-OPC-CL30C"
+  },
+  {
+    "id": "p_oraimo-opc-cl30",
+    "title": "Oraimo SmartClipper 2",
+    "shortDescription": "Digital display, Type-C",
+    "description": "Digital display, Type-C",
+    "price": 2820,
+    "discountedPrice": null,
+    "slug": "oraimo-smartclipper-2-opc-cl30",
+    "quantity": 20,
+    "updatedAt": "2026-12-22T07:15:19.753Z",
+    "reviews": 0,
+    "category": {
+      "title": "Personal Care",
+      "slug": "care"
+    },
+    "productVariants": [
+      {
+        "color": "Default",
+        "image": "https://cdn-img.oraimo.com/album/opc-cl30/opc-cl30.png",
+        "size": "Standard",
+        "isDefault": true
+      }
+    ],
+    "additionalInformation": [
+      {
+        "name": "Brand",
+        "description": "Oraimo"
+      },
+      {
+        "name": "Model",
+        "description": "OPC-CL30"
+      }
+    ],
+    "customAttributes": [],
+    "body": "<p>Digital display, Type-C</p>",
+    "tags": [
+      "Oraimo",
+      "Personal Care"
+    ],
+    "offers": [],
+    "sku": "ORAIMO-OPC-CL30"
+  },
+  {
+    "id": "p_oraimo-ors-280",
+    "title": "Oraimo EasyShave Shaver",
+    "shortDescription": "Floating head, LED display, Type-C",
+    "description": "Floating head, LED display, Type-C",
+    "price": 2250,
+    "discountedPrice": null,
+    "slug": "oraimo-easyshave-shaver-ors-280",
+    "quantity": 40,
+    "updatedAt": "2026-12-22T07:15:19.753Z",
+    "reviews": 0,
+    "category": {
+      "title": "Personal Care",
+      "slug": "care"
+    },
+    "productVariants": [
+      {
+        "color": "Default",
+        "image": "https://cdn-img.oraimo.com/KE/product/2025/04/20/oraimo-EasyShave-ORS-280-Shaver.png",
+        "size": "Standard",
+        "isDefault": true
+      }
+    ],
+    "additionalInformation": [
+      {
+        "name": "Brand",
+        "description": "Oraimo"
+      },
+      {
+        "name": "Model",
+        "description": "ORS-280"
+      }
+    ],
+    "customAttributes": [],
+    "body": "<p>Floating head, LED display, Type-C</p>",
+    "tags": [
+      "Oraimo",
+      "Personal Care"
+    ],
+    "offers": [],
+    "sku": "ORAIMO-ORS-280"
+  },
+  {
+    "id": "p_oraimo-oic-201a",
+    "title": "Oraimo InstaCooker 2100W Induction Cooker",
+    "shortDescription": "Portable, microcrystal panel",
+    "description": "Portable, microcrystal panel",
+    "price": 4500,
+    "discountedPrice": null,
+    "slug": "oraimo-instacooker-2100w-induction-cooker-oic-201a",
+    "quantity": 6,
+    "updatedAt": "2026-12-22T07:15:19.753Z",
+    "reviews": 0,
+    "category": {
+      "title": "Home Appliances",
+      "slug": "appliances"
+    },
+    "productVariants": [
+      {
+        "color": "Default",
+        "image": "https://placehold.co/600x600/png?text=Oraimo%20InstaCooker%202100W%20Induction%20Cooker",
+        "size": "Standard",
+        "isDefault": true
+      }
+    ],
+    "additionalInformation": [
+      {
+        "name": "Brand",
+        "description": "Oraimo"
+      },
+      {
+        "name": "Model",
+        "description": "OIC-201A"
+      }
+    ],
+    "customAttributes": [],
+    "body": "<p>Portable, microcrystal panel</p>",
+    "tags": [
+      "Oraimo",
+      "Home Appliances"
+    ],
+    "offers": [],
+    "sku": "ORAIMO-OIC-201A"
+  },
+  {
+    "id": "p_oraimo-ohp-201a",
+    "title": "Oraimo SmartCooker 3L Electric Cooker",
+    "shortDescription": "1000W non-stick, glass lid",
+    "description": "1000W non-stick, glass lid",
+    "price": 2960,
+    "discountedPrice": null,
+    "slug": "oraimo-smartcooker-3l-electric-cooker-ohp-201a",
+    "quantity": 8,
+    "updatedAt": "2026-12-22T07:15:19.753Z",
+    "reviews": 0,
+    "category": {
+      "title": "Home Appliances",
+      "slug": "appliances"
+    },
+    "productVariants": [
+      {
+        "color": "Default",
+        "image": "https://placehold.co/600x600/png?text=Oraimo%20SmartCooker%203L%20Electric%20Cooker",
+        "size": "Standard",
+        "isDefault": true
+      }
+    ],
+    "additionalInformation": [
+      {
+        "name": "Brand",
+        "description": "Oraimo"
+      },
+      {
+        "name": "Model",
+        "description": "OHP-201A"
+      }
+    ],
+    "customAttributes": [],
+    "body": "<p>1000W non-stick, glass lid</p>",
+    "tags": [
+      "Oraimo",
+      "Home Appliances"
+    ],
+    "offers": [],
+    "sku": "ORAIMO-OHP-201A"
+  },
+  {
+    "id": "p_oraimo-ohp-261a",
+    "title": "Oraimo MultiPot 3L Electric Cooker",
+    "shortDescription": "Titanium non-stick, free spatula",
+    "description": "Titanium non-stick, free spatula",
+    "price": 3440,
+    "discountedPrice": null,
+    "slug": "oraimo-multipot-3l-electric-cooker-ohp-261a",
+    "quantity": 1,
+    "updatedAt": "2026-12-22T07:15:19.753Z",
+    "reviews": 0,
+    "category": {
+      "title": "Home Appliances",
+      "slug": "appliances"
+    },
+    "productVariants": [
+      {
+        "color": "Default",
+        "image": "https://cdn-img.oraimo.com/KE/product/2025/09/28/oraimo-Electric-Cooker-OHP-261A.png",
+        "size": "Standard",
+        "isDefault": true
+      }
+    ],
+    "additionalInformation": [
+      {
+        "name": "Brand",
+        "description": "Oraimo"
+      },
+      {
+        "name": "Model",
+        "description": "OHP-261A"
+      }
+    ],
+    "customAttributes": [],
+    "body": "<p>Titanium non-stick, free spatula</p>",
+    "tags": [
+      "Oraimo",
+      "Home Appliances"
+    ],
+    "offers": [],
+    "sku": "ORAIMO-OHP-261A"
+  },
+  {
+    "id": "p_oraimo-ohcc-001",
+    "title": "Oraimo FlexClean 4-in-1 Cleaning Set",
+    "shortDescription": "Scrapers, brush, long pole",
+    "description": "Scrapers, brush, long pole",
+    "price": 1500,
+    "discountedPrice": null,
+    "slug": "oraimo-flexclean-4-in-1-cleaning-set-ohcc-001",
+    "quantity": 10,
+    "updatedAt": "2026-12-22T07:15:19.753Z",
+    "reviews": 0,
+    "category": {
+      "title": "Home Appliances",
+      "slug": "appliances"
+    },
+    "productVariants": [
+      {
+        "color": "Default",
+        "image": "https://cdn-img.oraimo.com/MA/product/2026/01/19/OHCC-001.png",
+        "size": "Standard",
+        "isDefault": true
+      }
+    ],
+    "additionalInformation": [
+      {
+        "name": "Brand",
+        "description": "Oraimo"
+      },
+      {
+        "name": "Model",
+        "description": "OHCC-001"
+      }
+    ],
+    "customAttributes": [],
+    "body": "<p>Scrapers, brush, long pole</p>",
+    "tags": [
+      "Oraimo",
+      "Home Appliances"
+    ],
+    "offers": [],
+    "sku": "ORAIMO-OHCC-001"
+  },
+  {
+    "id": "p_oraimo-oh-k500",
+    "title": "Oraimo SmartKettle Byte 1.7L",
+    "shortDescription": "2000W stainless steel",
+    "description": "2000W stainless steel",
+    "price": 3500,
+    "discountedPrice": null,
+    "slug": "oraimo-smartkettle-byte-1-7l-oh-k500",
+    "quantity": 6,
+    "updatedAt": "2026-12-22T07:15:19.753Z",
+    "reviews": 0,
+    "category": {
+      "title": "Home Appliances",
+      "slug": "appliances"
+    },
+    "productVariants": [
+      {
+        "color": "Default",
+        "image": "https://cdn-img.oraimo.com/CI/product/2025/10/21/K500.png",
+        "size": "Standard",
+        "isDefault": true
+      }
+    ],
+    "additionalInformation": [
+      {
+        "name": "Brand",
+        "description": "Oraimo"
+      },
+      {
+        "name": "Model",
+        "description": "OH-K500"
+      }
+    ],
+    "customAttributes": [],
+    "body": "<p>2000W stainless steel</p>",
+    "tags": [
+      "Oraimo",
+      "Home Appliances"
+    ],
+    "offers": [],
+    "sku": "ORAIMO-OH-K500"
+  },
+  {
+    "id": "p_oraimo-obc-293a",
+    "title": "Oraimo PicBuddy Kids Camera",
+    "shortDescription": "Dual camera, MP3, 2.4\" screen",
+    "description": "Dual camera, MP3, 2.4\" screen",
+    "price": 3690,
+    "discountedPrice": null,
+    "slug": "oraimo-picbuddy-kids-camera-obc-293a",
+    "quantity": 30,
+    "updatedAt": "2026-12-22T07:15:19.753Z",
+    "reviews": 0,
+    "category": {
+      "title": "Home Appliances",
+      "slug": "appliances"
+    },
+    "productVariants": [
+      {
+        "color": "Default",
+        "image": "https://placehold.co/600x600/png?text=Oraimo%20PicBuddy%20Kids%20Camera",
+        "size": "Standard",
+        "isDefault": true
+      }
+    ],
+    "additionalInformation": [
+      {
+        "name": "Brand",
+        "description": "Oraimo"
+      },
+      {
+        "name": "Model",
+        "description": "OBC-293A"
+      }
+    ],
+    "customAttributes": [],
+    "body": "<p>Dual camera, MP3, 2.4\" screen</p>",
+    "tags": [
+      "Oraimo",
+      "Home Appliances"
+    ],
+    "offers": [],
+    "sku": "ORAIMO-OBC-293A"
+  },
+  {
+    "id": "p_oraimo-obc-294a",
+    "title": "Oraimo ColorPad Kids Drawing Board",
+    "shortDescription": "Multicolour, one-tap erase",
+    "description": "Multicolour, one-tap erase",
+    "price": 1320,
+    "discountedPrice": null,
+    "slug": "oraimo-colorpad-kids-drawing-board-obc-294a",
+    "quantity": 40,
+    "updatedAt": "2026-12-22T07:15:19.753Z",
+    "reviews": 0,
+    "category": {
+      "title": "Home Appliances",
+      "slug": "appliances"
+    },
+    "productVariants": [
+      {
+        "color": "Default",
+        "image": "https://placehold.co/600x600/png?text=Oraimo%20ColorPad%20Kids%20Drawing%20Board",
+        "size": "Standard",
+        "isDefault": true
+      }
+    ],
+    "additionalInformation": [
+      {
+        "name": "Brand",
+        "description": "Oraimo"
+      },
+      {
+        "name": "Model",
+        "description": "OBC-294A"
+      }
+    ],
+    "customAttributes": [],
+    "body": "<p>Multicolour, one-tap erase</p>",
+    "tags": [
+      "Oraimo",
+      "Home Appliances"
+    ],
+    "offers": [],
+    "sku": "ORAIMO-OBC-294A"
+  },
+  {
+    "id": "p_oraimo-obf-521a",
+    "title": "Oraimo PureJuice Baby Juicer",
+    "shortDescription": "Blade-free, rechargeable",
+    "description": "Blade-free, rechargeable",
+    "price": 3880,
+    "discountedPrice": null,
+    "slug": "oraimo-purejuice-baby-juicer-obf-521a",
+    "quantity": 8,
+    "updatedAt": "2026-12-22T07:15:19.753Z",
+    "reviews": 0,
+    "category": {
+      "title": "Home Appliances",
+      "slug": "appliances"
+    },
+    "productVariants": [
+      {
+        "color": "Default",
+        "image": "https://placehold.co/600x600/png?text=Oraimo%20PureJuice%20Baby%20Juicer",
+        "size": "Standard",
+        "isDefault": true
+      }
+    ],
+    "additionalInformation": [
+      {
+        "name": "Brand",
+        "description": "Oraimo"
+      },
+      {
+        "name": "Model",
+        "description": "OBF-521A"
+      }
+    ],
+    "customAttributes": [],
+    "body": "<p>Blade-free, rechargeable</p>",
+    "tags": [
+      "Oraimo",
+      "Home Appliances"
+    ],
+    "offers": [],
+    "sku": "ORAIMO-OBF-521A"
+  },
+  {
+    "id": "p_oraimo-oh-vit201n",
+    "title": "Oraimo ThermoGo 750ml Thermos",
+    "shortDescription": "Vacuum insulated, built-in straw",
+    "description": "Vacuum insulated, built-in straw",
+    "price": 1750,
+    "discountedPrice": null,
+    "slug": "oraimo-thermogo-750ml-thermos-oh-vit201n",
+    "quantity": 20,
+    "updatedAt": "2026-12-22T07:15:19.753Z",
+    "reviews": 0,
+    "category": {
+      "title": "Home Appliances",
+      "slug": "appliances"
+    },
+    "productVariants": [
+      {
+        "color": "Default",
+        "image": "https://cdn-img.oraimo.com/KE/product/2026/10/21/OH-VIT201N-BLACK-MAIN.png",
+        "size": "Standard",
+        "isDefault": true
+      }
+    ],
+    "additionalInformation": [
+      {
+        "name": "Brand",
+        "description": "Oraimo"
+      },
+      {
+        "name": "Model",
+        "description": "OH-VIT201N"
+      }
+    ],
+    "customAttributes": [],
+    "body": "<p>Vacuum insulated, built-in straw</p>",
+    "tags": [
+      "Oraimo",
+      "Home Appliances"
+    ],
+    "offers": [],
+    "sku": "ORAIMO-OH-VIT201N"
+  },
+  {
+    "id": "p_oraimo-ohdw-010",
+    "title": "Oraimo ClickSip 1200ml Water Bottle",
+    "shortDescription": "Dual-sip insulated bottle",
+    "description": "Dual-sip insulated bottle",
+    "price": 2880,
+    "discountedPrice": null,
+    "slug": "oraimo-clicksip-1200ml-water-bottle-ohdw-010",
+    "quantity": 20,
+    "updatedAt": "2026-12-22T07:15:19.753Z",
+    "reviews": 0,
+    "category": {
+      "title": "Home Appliances",
+      "slug": "appliances"
+    },
+    "productVariants": [
+      {
+        "color": "Default",
+        "image": "https://placehold.co/600x600/png?text=Oraimo%20ClickSip%201200ml%20Water%20Bottle",
+        "size": "Standard",
+        "isDefault": true
+      }
+    ],
+    "additionalInformation": [
+      {
+        "name": "Brand",
+        "description": "Oraimo"
+      },
+      {
+        "name": "Model",
+        "description": "OHDW-010"
+      }
+    ],
+    "customAttributes": [],
+    "body": "<p>Dual-sip insulated bottle</p>",
+    "tags": [
+      "Oraimo",
+      "Home Appliances"
+    ],
+    "offers": [],
+    "sku": "ORAIMO-OHDW-010"
+  },
+  {
+    "id": "p_oraimo-ocf-201a",
+    "title": "Oraimo BrewDrip 1.5L Coffee Maker",
+    "shortDescription": "Programmable timer",
+    "description": "Programmable timer",
+    "price": 5750,
+    "discountedPrice": null,
+    "slug": "oraimo-brewdrip-1-5l-coffee-maker-ocf-201a",
+    "quantity": 4,
+    "updatedAt": "2026-12-22T07:15:19.753Z",
+    "reviews": 0,
+    "category": {
+      "title": "Home Appliances",
+      "slug": "appliances"
+    },
+    "productVariants": [
+      {
+        "color": "Default",
+        "image": "https://placehold.co/600x600/png?text=Oraimo%20BrewDrip%201.5L%20Coffee%20Maker",
+        "size": "Standard",
+        "isDefault": true
+      }
+    ],
+    "additionalInformation": [
+      {
+        "name": "Brand",
+        "description": "Oraimo"
+      },
+      {
+        "name": "Model",
+        "description": "OCF-201A"
+      }
+    ],
+    "customAttributes": [],
+    "body": "<p>Programmable timer</p>",
+    "tags": [
+      "Oraimo",
+      "Home Appliances"
+    ],
+    "offers": [],
+    "sku": "ORAIMO-OCF-201A"
+  },
+  {
+    "id": "p_itel-bl-5c",
+    "title": "Itel Battery BL-5C",
+    "shortDescription": "Itel Battery BL-5C",
+    "description": "Itel Battery BL-5C",
+    "price": 190,
+    "discountedPrice": null,
+    "slug": "itel-battery-bl-5c-bl-5c",
+    "quantity": 10,
+    "updatedAt": "2026-12-22T07:15:19.753Z",
+    "reviews": 0,
+    "category": {
+      "title": "Power & Charging",
+      "slug": "power"
+    },
+    "productVariants": [
+      {
+        "color": "Default",
+        "image": "https://placehold.co/600x600/png?text=Itel%20Battery%20BL-5C",
+        "size": "Standard",
+        "isDefault": true
+      }
+    ],
+    "additionalInformation": [
+      {
+        "name": "Brand",
+        "description": "Itel"
+      },
+      {
+        "name": "Model",
+        "description": "BL-5C"
+      }
+    ],
+    "customAttributes": [],
+    "body": "<p>Itel Battery BL-5C</p>",
+    "tags": [
+      "Itel",
+      "Power & Charging"
+    ],
+    "offers": [],
+    "sku": "ITEL-BL-5C"
+  },
+  {
+    "id": "p_itel-020",
+    "title": "Itel Smartwatch 020",
+    "shortDescription": "Itel Smartwatch 020",
+    "description": "Itel Smartwatch 020",
+    "price": 1690,
+    "discountedPrice": null,
+    "slug": "itel-smartwatch-020-020",
+    "quantity": 10,
+    "updatedAt": "2026-12-22T07:15:19.753Z",
+    "reviews": 0,
+    "category": {
+      "title": "Smartwatches",
+      "slug": "watches"
+    },
+    "productVariants": [
+      {
+        "color": "Default",
+        "image": "https://placehold.co/600x600/png?text=Itel%20Smartwatch%20020",
+        "size": "Standard",
+        "isDefault": true
+      }
+    ],
+    "additionalInformation": [
+      {
+        "name": "Brand",
+        "description": "Itel"
+      },
+      {
+        "name": "Model",
+        "description": "020"
+      }
+    ],
+    "customAttributes": [],
+    "body": "<p>Itel Smartwatch 020</p>",
+    "tags": [
+      "Itel",
+      "Smartwatches"
+    ],
+    "offers": [],
+    "sku": "ITEL-020"
+  },
+  {
+    "id": "p_itel-023",
+    "title": "Itel Smartwatch 023",
+    "shortDescription": "Itel Smartwatch 023",
+    "description": "Itel Smartwatch 023",
+    "price": 2130,
+    "discountedPrice": null,
+    "slug": "itel-smartwatch-023-023",
+    "quantity": 10,
+    "updatedAt": "2026-12-22T07:15:19.753Z",
+    "reviews": 0,
+    "category": {
+      "title": "Smartwatches",
+      "slug": "watches"
+    },
+    "productVariants": [
+      {
+        "color": "Default",
+        "image": "https://placehold.co/600x600/png?text=Itel%20Smartwatch%20023",
+        "size": "Standard",
+        "isDefault": true
+      }
+    ],
+    "additionalInformation": [
+      {
+        "name": "Brand",
+        "description": "Itel"
+      },
+      {
+        "name": "Model",
+        "description": "023"
+      }
+    ],
+    "customAttributes": [],
+    "body": "<p>Itel Smartwatch 023</p>",
+    "tags": [
+      "Itel",
+      "Smartwatches"
+    ],
+    "offers": [],
+    "sku": "ITEL-023"
+  },
+  {
+    "id": "p_itel-k9-pro",
+    "title": "Itel K9 Pro Earphones",
+    "shortDescription": "Itel K9 Pro Earphones",
+    "description": "Itel K9 Pro Earphones",
+    "price": 130,
+    "discountedPrice": null,
+    "slug": "itel-k9-pro-earphones-k9-pro",
+    "quantity": 10,
+    "updatedAt": "2026-12-22T07:15:19.753Z",
+    "reviews": 0,
+    "category": {
+      "title": "Audio",
+      "slug": "audio"
+    },
+    "productVariants": [
+      {
+        "color": "Default",
+        "image": "https://placehold.co/600x600/png?text=Itel%20K9%20Pro%20Earphones",
+        "size": "Standard",
+        "isDefault": true
+      }
+    ],
+    "additionalInformation": [
+      {
+        "name": "Brand",
+        "description": "Itel"
+      },
+      {
+        "name": "Model",
+        "description": "K9-PRO"
+      }
+    ],
+    "customAttributes": [],
+    "body": "<p>Itel K9 Pro Earphones</p>",
+    "tags": [
+      "Itel",
+      "Audio"
+    ],
+    "offers": [],
+    "sku": "ITEL-K9-PRO"
+  },
+  {
+    "id": "p_itel-fridge-guard",
+    "title": "Itel Fridge Guard",
+    "shortDescription": "Itel Fridge Guard",
+    "description": "Itel Fridge Guard",
+    "price": 630,
+    "discountedPrice": null,
+    "slug": "itel-fridge-guard-fridge-guard",
+    "quantity": 10,
+    "updatedAt": "2026-12-22T07:15:19.753Z",
+    "reviews": 0,
+    "category": {
+      "title": "Accessories",
+      "slug": "accessories"
+    },
+    "productVariants": [
+      {
+        "color": "Default",
+        "image": "https://placehold.co/600x600/png?text=Itel%20Fridge%20Guard",
+        "size": "Standard",
+        "isDefault": true
+      }
+    ],
+    "additionalInformation": [
+      {
+        "name": "Brand",
+        "description": "Itel"
+      },
+      {
+        "name": "Model",
+        "description": "FRIDGE-GUARD"
+      }
+    ],
+    "customAttributes": [],
+    "body": "<p>Itel Fridge Guard</p>",
+    "tags": [
+      "Itel",
+      "Accessories"
+    ],
+    "offers": [],
+    "sku": "ITEL-FRIDGE-GUARD"
+  },
+  {
+    "id": "p_itel-tv-guard",
+    "title": "Itel TV Guard",
+    "shortDescription": "Itel TV Guard",
+    "description": "Itel TV Guard",
+    "price": 630,
+    "discountedPrice": null,
+    "slug": "itel-tv-guard-tv-guard",
+    "quantity": 10,
+    "updatedAt": "2026-12-22T07:15:19.753Z",
+    "reviews": 0,
+    "category": {
+      "title": "Accessories",
+      "slug": "accessories"
+    },
+    "productVariants": [
+      {
+        "color": "Default",
+        "image": "https://placehold.co/600x600/png?text=Itel%20TV%20Guard",
+        "size": "Standard",
+        "isDefault": true
+      }
+    ],
+    "additionalInformation": [
+      {
+        "name": "Brand",
+        "description": "Itel"
+      },
+      {
+        "name": "Model",
+        "description": "TV-GUARD"
+      }
+    ],
+    "customAttributes": [],
+    "body": "<p>Itel TV Guard</p>",
+    "tags": [
+      "Itel",
+      "Accessories"
+    ],
+    "offers": [],
+    "sku": "ITEL-TV-GUARD"
+  },
+  {
+    "id": "p_itel-buds-go",
+    "title": "Itel Buds Go",
+    "shortDescription": "Itel Buds Go",
+    "description": "Itel Buds Go",
+    "price": 1070,
+    "discountedPrice": null,
+    "slug": "itel-buds-go-buds-go",
+    "quantity": 10,
+    "updatedAt": "2026-12-22T07:15:19.753Z",
+    "reviews": 0,
+    "category": {
+      "title": "Audio",
+      "slug": "audio"
+    },
+    "productVariants": [
+      {
+        "color": "Default",
+        "image": "https://placehold.co/600x600/png?text=Itel%20Buds%20Go",
+        "size": "Standard",
+        "isDefault": true
+      }
+    ],
+    "additionalInformation": [
+      {
+        "name": "Brand",
+        "description": "Itel"
+      },
+      {
+        "name": "Model",
+        "description": "BUDS-GO"
+      }
+    ],
+    "customAttributes": [],
+    "body": "<p>Itel Buds Go</p>",
+    "tags": [
+      "Itel",
+      "Audio"
+    ],
+    "offers": [],
+    "sku": "ITEL-BUDS-GO"
+  },
+  {
+    "id": "p_itel-m24",
+    "title": "Itel M24 Micro USB Cable",
+    "shortDescription": "Itel M24 Micro USB Cable",
+    "description": "Itel M24 Micro USB Cable",
+    "price": 100,
+    "discountedPrice": null,
+    "slug": "itel-m24-micro-usb-cable-m24",
+    "quantity": 10,
+    "updatedAt": "2026-12-22T07:15:19.753Z",
+    "reviews": 0,
+    "category": {
+      "title": "Accessories",
+      "slug": "accessories"
+    },
+    "productVariants": [
+      {
+        "color": "Default",
+        "image": "https://placehold.co/600x600/png?text=Itel%20M24%20Micro%20USB%20Cable",
+        "size": "Standard",
+        "isDefault": true
+      }
+    ],
+    "additionalInformation": [
+      {
+        "name": "Brand",
+        "description": "Itel"
+      },
+      {
+        "name": "Model",
+        "description": "M24"
+      }
+    ],
+    "customAttributes": [],
+    "body": "<p>Itel M24 Micro USB Cable</p>",
+    "tags": [
+      "Itel",
+      "Accessories"
+    ],
+    "offers": [],
+    "sku": "ITEL-M24"
+  },
+  {
+    "id": "p_itel-c24",
+    "title": "Itel C24 Type-C Cable",
+    "shortDescription": "Itel C24 Type-C Cable",
+    "description": "Itel C24 Type-C Cable",
+    "price": 140,
+    "discountedPrice": null,
+    "slug": "itel-c24-type-c-cable-c24",
+    "quantity": 10,
+    "updatedAt": "2026-12-22T07:15:19.753Z",
+    "reviews": 0,
+    "category": {
+      "title": "Accessories",
+      "slug": "accessories"
+    },
+    "productVariants": [
+      {
+        "color": "Default",
+        "image": "https://placehold.co/600x600/png?text=Itel%20C24%20Type-C%20Cable",
+        "size": "Standard",
+        "isDefault": true
+      }
+    ],
+    "additionalInformation": [
+      {
+        "name": "Brand",
+        "description": "Itel"
+      },
+      {
+        "name": "Model",
+        "description": "C24"
+      }
+    ],
+    "customAttributes": [],
+    "body": "<p>Itel C24 Type-C Cable</p>",
+    "tags": [
+      "Itel",
+      "Accessories"
+    ],
+    "offers": [],
+    "sku": "ITEL-C24"
+  },
+  {
+    "id": "p_itel-12w",
+    "title": "Itel 12W Charger",
+    "shortDescription": "Itel 12W Charger",
+    "description": "Itel 12W Charger",
+    "price": 320,
+    "discountedPrice": null,
+    "slug": "itel-12w-charger-12w",
+    "quantity": 10,
+    "updatedAt": "2026-12-22T07:15:19.753Z",
+    "reviews": 0,
+    "category": {
+      "title": "Power & Charging",
+      "slug": "power"
+    },
+    "productVariants": [
+      {
+        "color": "Default",
+        "image": "https://placehold.co/600x600/png?text=Itel%2012W%20Charger",
+        "size": "Standard",
+        "isDefault": true
+      }
+    ],
+    "additionalInformation": [
+      {
+        "name": "Brand",
+        "description": "Itel"
+      },
+      {
+        "name": "Model",
+        "description": "12W"
+      }
+    ],
+    "customAttributes": [],
+    "body": "<p>Itel 12W Charger</p>",
+    "tags": [
+      "Itel",
+      "Power & Charging"
+    ],
+    "offers": [],
+    "sku": "ITEL-12W"
+  },
+  {
+    "id": "p_itel-12wc",
+    "title": "Itel 12W Type-C Charger",
+    "shortDescription": "Itel 12W Type-C Charger",
+    "description": "Itel 12W Type-C Charger",
+    "price": 370,
+    "discountedPrice": null,
+    "slug": "itel-12w-type-c-charger-12wc",
+    "quantity": 10,
+    "updatedAt": "2026-12-22T07:15:19.753Z",
+    "reviews": 0,
+    "category": {
+      "title": "Power & Charging",
+      "slug": "power"
+    },
+    "productVariants": [
+      {
+        "color": "Default",
+        "image": "https://placehold.co/600x600/png?text=Itel%2012W%20Type-C%20Charger",
+        "size": "Standard",
+        "isDefault": true
+      }
+    ],
+    "additionalInformation": [
+      {
+        "name": "Brand",
+        "description": "Itel"
+      },
+      {
+        "name": "Model",
+        "description": "12WC"
+      }
+    ],
+    "customAttributes": [],
+    "body": "<p>Itel 12W Type-C Charger</p>",
+    "tags": [
+      "Itel",
+      "Power & Charging"
+    ],
+    "offers": [],
+    "sku": "ITEL-12WC"
+  },
+  {
+    "id": "p_itel-isu-6421w",
+    "title": "Itel 4-Way Extension ISU-6421W",
+    "shortDescription": "Itel 4-Way Extension ISU-6421W",
+    "description": "Itel 4-Way Extension ISU-6421W",
+    "price": 630,
+    "discountedPrice": null,
+    "slug": "itel-4-way-extension-isu-6421w-isu-6421w",
+    "quantity": 10,
+    "updatedAt": "2026-12-22T07:15:19.753Z",
+    "reviews": 0,
+    "category": {
+      "title": "Power & Charging",
+      "slug": "power"
+    },
+    "productVariants": [
+      {
+        "color": "Default",
+        "image": "https://placehold.co/600x600/png?text=Itel%204-Way%20Extension%20ISU-6421W",
+        "size": "Standard",
+        "isDefault": true
+      }
+    ],
+    "additionalInformation": [
+      {
+        "name": "Brand",
+        "description": "Itel"
+      },
+      {
+        "name": "Model",
+        "description": "ISU-6421W"
+      }
+    ],
+    "customAttributes": [],
+    "body": "<p>Itel 4-Way Extension ISU-6421W</p>",
+    "tags": [
+      "Itel",
+      "Power & Charging"
+    ],
+    "offers": [],
+    "sku": "ITEL-ISU-6421W"
+  },
+  {
+    "id": "p_itel-isu-6521w",
+    "title": "Itel 5-Way Extension ISU-6521W",
+    "shortDescription": "Itel 5-Way Extension ISU-6521W",
+    "description": "Itel 5-Way Extension ISU-6521W",
+    "price": 750,
+    "discountedPrice": null,
+    "slug": "itel-5-way-extension-isu-6521w-isu-6521w",
+    "quantity": 10,
+    "updatedAt": "2026-12-22T07:15:19.753Z",
+    "reviews": 0,
+    "category": {
+      "title": "Power & Charging",
+      "slug": "power"
+    },
+    "productVariants": [
+      {
+        "color": "Default",
+        "image": "https://placehold.co/600x600/png?text=Itel%205-Way%20Extension%20ISU-6521W",
+        "size": "Standard",
+        "isDefault": true
+      }
+    ],
+    "additionalInformation": [
+      {
+        "name": "Brand",
+        "description": "Itel"
+      },
+      {
+        "name": "Model",
+        "description": "ISU-6521W"
+      }
+    ],
+    "customAttributes": [],
+    "body": "<p>Itel 5-Way Extension ISU-6521W</p>",
+    "tags": [
+      "Itel",
+      "Power & Charging"
+    ],
+    "offers": [],
+    "sku": "ITEL-ISU-6521W"
+  },
+  {
+    "id": "p_itel-isu-1521wu",
+    "title": "Itel 5-Way Extension with USB ISU-1521WU",
+    "shortDescription": "Itel 5-Way Extension with USB ISU-1521WU",
+    "description": "Itel 5-Way Extension with USB ISU-1521WU",
+    "price": 1000,
+    "discountedPrice": null,
+    "slug": "itel-5-way-extension-with-usb-isu-1521wu-isu-1521wu",
+    "quantity": 10,
+    "updatedAt": "2026-12-22T07:15:19.753Z",
+    "reviews": 0,
+    "category": {
+      "title": "Power & Charging",
+      "slug": "power"
+    },
+    "productVariants": [
+      {
+        "color": "Default",
+        "image": "https://placehold.co/600x600/png?text=Itel%205-Way%20Extension%20with%20USB%20ISU-1521WU",
+        "size": "Standard",
+        "isDefault": true
+      }
+    ],
+    "additionalInformation": [
+      {
+        "name": "Brand",
+        "description": "Itel"
+      },
+      {
+        "name": "Model",
+        "description": "ISU-1521WU"
+      }
+    ],
+    "customAttributes": [],
+    "body": "<p>Itel 5-Way Extension with USB ISU-1521WU</p>",
+    "tags": [
+      "Itel",
+      "Power & Charging"
+    ],
+    "offers": [],
+    "sku": "ITEL-ISU-1521WU"
+  },
+  {
+    "id": "p_itel-ihc-36",
+    "title": "Itel Hair Clipper IHC 36",
+    "shortDescription": "Itel Hair Clipper IHC 36",
+    "description": "Itel Hair Clipper IHC 36",
+    "price": 2000,
+    "discountedPrice": null,
+    "slug": "itel-hair-clipper-ihc-36-ihc-36",
+    "quantity": 10,
+    "updatedAt": "2026-12-22T07:15:19.753Z",
+    "reviews": 0,
+    "category": {
+      "title": "Personal Care",
+      "slug": "care"
+    },
+    "productVariants": [
+      {
+        "color": "Default",
+        "image": "https://placehold.co/600x600/png?text=Itel%20Hair%20Clipper%20IHC%2036",
+        "size": "Standard",
+        "isDefault": true
+      }
+    ],
+    "additionalInformation": [
+      {
+        "name": "Brand",
+        "description": "Itel"
+      },
+      {
+        "name": "Model",
+        "description": "IHC-36"
+      }
+    ],
+    "customAttributes": [],
+    "body": "<p>Itel Hair Clipper IHC 36</p>",
+    "tags": [
+      "Itel",
+      "Personal Care"
+    ],
+    "offers": [],
+    "sku": "ITEL-IHC-36"
+  },
+  {
+    "id": "p_itel-ihc-35",
+    "title": "Itel Hair Clipper IHC 35",
+    "shortDescription": "Itel Hair Clipper IHC 35",
+    "description": "Itel Hair Clipper IHC 35",
+    "price": 2320,
+    "discountedPrice": null,
+    "slug": "itel-hair-clipper-ihc-35-ihc-35",
+    "quantity": 10,
+    "updatedAt": "2026-12-22T07:15:19.753Z",
+    "reviews": 0,
+    "category": {
+      "title": "Personal Care",
+      "slug": "care"
+    },
+    "productVariants": [
+      {
+        "color": "Default",
+        "image": "https://placehold.co/600x600/png?text=Itel%20Hair%20Clipper%20IHC%2035",
+        "size": "Standard",
+        "isDefault": true
+      }
+    ],
+    "additionalInformation": [
+      {
+        "name": "Brand",
+        "description": "Itel"
+      },
+      {
+        "name": "Model",
+        "description": "IHC-35"
+      }
+    ],
+    "customAttributes": [],
+    "body": "<p>Itel Hair Clipper IHC 35</p>",
+    "tags": [
+      "Itel",
+      "Personal Care"
+    ],
+    "offers": [],
+    "sku": "ITEL-IHC-35"
+  },
+  {
+    "id": "p_itel-itr-35",
+    "title": "Itel Hair Trimmer ITR 35",
+    "shortDescription": "Itel Hair Trimmer ITR 35",
+    "description": "Itel Hair Trimmer ITR 35",
+    "price": 1320,
+    "discountedPrice": null,
+    "slug": "itel-hair-trimmer-itr-35-itr-35",
+    "quantity": 10,
+    "updatedAt": "2026-12-22T07:15:19.753Z",
+    "reviews": 0,
+    "category": {
+      "title": "Personal Care",
+      "slug": "care"
+    },
+    "productVariants": [
+      {
+        "color": "Default",
+        "image": "https://placehold.co/600x600/png?text=Itel%20Hair%20Trimmer%20ITR%2035",
+        "size": "Standard",
+        "isDefault": true
+      }
+    ],
+    "additionalInformation": [
+      {
+        "name": "Brand",
+        "description": "Itel"
+      },
+      {
+        "name": "Model",
+        "description": "ITR-35"
+      }
+    ],
+    "customAttributes": [],
+    "body": "<p>Itel Hair Trimmer ITR 35</p>",
+    "tags": [
+      "Itel",
+      "Personal Care"
+    ],
+    "offers": [],
+    "sku": "ITEL-ITR-35"
+  },
+  {
+    "id": "p_itel-isl-002",
+    "title": "Itel Solar Light ISL-002",
+    "shortDescription": "Itel Solar Light ISL-002",
+    "description": "Itel Solar Light ISL-002",
+    "price": 1880,
+    "discountedPrice": null,
+    "slug": "itel-solar-light-isl-002-isl-002",
+    "quantity": 10,
+    "updatedAt": "2026-12-22T07:15:19.753Z",
+    "reviews": 0,
+    "category": {
+      "title": "Home Appliances",
+      "slug": "appliances"
+    },
+    "productVariants": [
+      {
+        "color": "Default",
+        "image": "https://placehold.co/600x600/png?text=Itel%20Solar%20Light%20ISL-002",
+        "size": "Standard",
+        "isDefault": true
+      }
+    ],
+    "additionalInformation": [
+      {
+        "name": "Brand",
+        "description": "Itel"
+      },
+      {
+        "name": "Model",
+        "description": "ISL-002"
+      }
+    ],
+    "customAttributes": [],
+    "body": "<p>Itel Solar Light ISL-002</p>",
+    "tags": [
+      "Itel",
+      "Home Appliances"
+    ],
+    "offers": [],
+    "sku": "ITEL-ISL-002"
+  },
+  {
+    "id": "p_itel-idc-xy100",
+    "title": "Itel Solar Charging Light IDC-XY100",
+    "shortDescription": "Itel Solar Charging Light IDC-XY100",
+    "description": "Itel Solar Charging Light IDC-XY100",
+    "price": 1880,
+    "discountedPrice": null,
+    "slug": "itel-solar-charging-light-idc-xy100-idc-xy100",
+    "quantity": 10,
+    "updatedAt": "2026-12-22T07:15:19.753Z",
+    "reviews": 0,
+    "category": {
+      "title": "Home Appliances",
+      "slug": "appliances"
+    },
+    "productVariants": [
+      {
+        "color": "Default",
+        "image": "https://placehold.co/600x600/png?text=Itel%20Solar%20Charging%20Light%20IDC-XY100",
+        "size": "Standard",
+        "isDefault": true
+      }
+    ],
+    "additionalInformation": [
+      {
+        "name": "Brand",
+        "description": "Itel"
+      },
+      {
+        "name": "Model",
+        "description": "IDC-XY100"
+      }
+    ],
+    "customAttributes": [],
+    "body": "<p>Itel Solar Charging Light IDC-XY100</p>",
+    "tags": [
+      "Itel",
+      "Home Appliances"
+    ],
+    "offers": [],
+    "sku": "ITEL-IDC-XY100"
+  },
+  {
+    "id": "p_itel-iex-g21-sys",
+    "title": "Itel Solar Light System IEX-G21",
+    "shortDescription": "Itel Solar Light System IEX-G21",
+    "description": "Itel Solar Light System IEX-G21",
+    "price": 2750,
+    "discountedPrice": null,
+    "slug": "itel-solar-light-system-iex-g21-iex-g21-sys",
+    "quantity": 10,
+    "updatedAt": "2026-12-22T07:15:19.753Z",
+    "reviews": 0,
+    "category": {
+      "title": "Home Appliances",
+      "slug": "appliances"
+    },
+    "productVariants": [
+      {
+        "color": "Default",
+        "image": "https://placehold.co/600x600/png?text=Itel%20Solar%20Light%20System%20IEX-G21",
+        "size": "Standard",
+        "isDefault": true
+      }
+    ],
+    "additionalInformation": [
+      {
+        "name": "Brand",
+        "description": "Itel"
+      },
+      {
+        "name": "Model",
+        "description": "IEX-G21-SYS"
+      }
+    ],
+    "customAttributes": [],
+    "body": "<p>Itel Solar Light System IEX-G21</p>",
+    "tags": [
+      "Itel",
+      "Home Appliances"
+    ],
+    "offers": [],
+    "sku": "ITEL-IEX-G21-SYS"
+  },
+  {
+    "id": "p_itel-iex-g21",
+    "title": "Itel Solar Light IEX-G21",
+    "shortDescription": "Itel Solar Light IEX-G21",
+    "description": "Itel Solar Light IEX-G21",
+    "price": 2880,
+    "discountedPrice": null,
+    "slug": "itel-solar-light-iex-g21-iex-g21",
+    "quantity": 10,
+    "updatedAt": "2026-12-22T07:15:19.753Z",
+    "reviews": 0,
+    "category": {
+      "title": "Home Appliances",
+      "slug": "appliances"
+    },
+    "productVariants": [
+      {
+        "color": "Default",
+        "image": "https://placehold.co/600x600/png?text=Itel%20Solar%20Light%20IEX-G21",
+        "size": "Standard",
+        "isDefault": true
+      }
+    ],
+    "additionalInformation": [
+      {
+        "name": "Brand",
+        "description": "Itel"
+      },
+      {
+        "name": "Model",
+        "description": "IEX-G21"
+      }
+    ],
+    "customAttributes": [],
+    "body": "<p>Itel Solar Light IEX-G21</p>",
+    "tags": [
+      "Itel",
+      "Home Appliances"
+    ],
+    "offers": [],
+    "sku": "ITEL-IEX-G21"
+  },
+  {
+    "id": "p_itel-iec-pf200",
+    "title": "Itel Solar Floodlight IEC-PF200",
+    "shortDescription": "Itel Solar Floodlight IEC-PF200",
+    "description": "Itel Solar Floodlight IEC-PF200",
+    "price": 4380,
+    "discountedPrice": null,
+    "slug": "itel-solar-floodlight-iec-pf200-iec-pf200",
+    "quantity": 10,
+    "updatedAt": "2026-12-22T07:15:19.753Z",
+    "reviews": 0,
+    "category": {
+      "title": "Home Appliances",
+      "slug": "appliances"
+    },
+    "productVariants": [
+      {
+        "color": "Default",
+        "image": "https://placehold.co/600x600/png?text=Itel%20Solar%20Floodlight%20IEC-PF200",
+        "size": "Standard",
+        "isDefault": true
+      }
+    ],
+    "additionalInformation": [
+      {
+        "name": "Brand",
+        "description": "Itel"
+      },
+      {
+        "name": "Model",
+        "description": "IEC-PF200"
+      }
+    ],
+    "customAttributes": [],
+    "body": "<p>Itel Solar Floodlight IEC-PF200</p>",
+    "tags": [
+      "Itel",
+      "Home Appliances"
+    ],
+    "offers": [],
+    "sku": "ITEL-IEC-PF200"
+  },
+  {
+    "id": "p_itel-blender",
+    "title": "Itel Blender (Offer)",
+    "shortDescription": "Itel Blender (Offer)",
+    "description": "Itel Blender (Offer)",
+    "price": 2130,
+    "discountedPrice": null,
+    "slug": "itel-blender-offer-blender",
+    "quantity": 10,
+    "updatedAt": "2026-12-22T07:15:19.753Z",
+    "reviews": 0,
+    "category": {
+      "title": "Home Appliances",
+      "slug": "appliances"
+    },
+    "productVariants": [
+      {
+        "color": "Default",
+        "image": "https://placehold.co/600x600/png?text=Itel%20Blender%20(Offer)",
+        "size": "Standard",
+        "isDefault": true
+      }
+    ],
+    "additionalInformation": [
+      {
+        "name": "Brand",
+        "description": "Itel"
+      },
+      {
+        "name": "Model",
+        "description": "BLENDER"
+      }
+    ],
+    "customAttributes": [],
+    "body": "<p>Itel Blender (Offer)</p>",
+    "tags": [
+      "Itel",
+      "Home Appliances"
+    ],
+    "offers": [],
+    "sku": "ITEL-BLENDER"
+  },
+  {
+    "id": "p_itel-kettle",
+    "title": "Itel Kettle",
+    "shortDescription": "Itel Kettle",
+    "description": "Itel Kettle",
+    "price": 2320,
+    "discountedPrice": null,
+    "slug": "itel-kettle-kettle",
+    "quantity": 10,
+    "updatedAt": "2026-12-22T07:15:19.753Z",
+    "reviews": 0,
+    "category": {
+      "title": "Home Appliances",
+      "slug": "appliances"
+    },
+    "productVariants": [
+      {
+        "color": "Default",
+        "image": "https://placehold.co/600x600/png?text=Itel%20Kettle",
+        "size": "Standard",
+        "isDefault": true
+      }
+    ],
+    "additionalInformation": [
+      {
+        "name": "Brand",
+        "description": "Itel"
+      },
+      {
+        "name": "Model",
+        "description": "KETTLE"
+      }
+    ],
+    "customAttributes": [],
+    "body": "<p>Itel Kettle</p>",
+    "tags": [
+      "Itel",
+      "Home Appliances"
+    ],
+    "offers": [],
+    "sku": "ITEL-KETTLE"
+  },
+  {
+    "id": "p_itel-airfryer-5l",
+    "title": "Itel Air Fryer 5L",
+    "shortDescription": "Itel Air Fryer 5L",
+    "description": "Itel Air Fryer 5L",
+    "price": 7500,
+    "discountedPrice": null,
+    "slug": "itel-air-fryer-5l-airfryer-5l",
+    "quantity": 10,
+    "updatedAt": "2026-12-22T07:15:19.753Z",
+    "reviews": 0,
+    "category": {
+      "title": "Home Appliances",
+      "slug": "appliances"
+    },
+    "productVariants": [
+      {
+        "color": "Default",
+        "image": "https://placehold.co/600x600/png?text=Itel%20Air%20Fryer%205L",
+        "size": "Standard",
+        "isDefault": true
+      }
+    ],
+    "additionalInformation": [
+      {
+        "name": "Brand",
+        "description": "Itel"
+      },
+      {
+        "name": "Model",
+        "description": "AIRFRYER-5L"
+      }
+    ],
+    "customAttributes": [],
+    "body": "<p>Itel Air Fryer 5L</p>",
+    "tags": [
+      "Itel",
+      "Home Appliances"
+    ],
+    "offers": [],
+    "sku": "ITEL-AIRFRYER-5L"
+  },
+  {
+    "id": "p_itel-nanny-cam",
+    "title": "Itel Nanny Camera",
+    "shortDescription": "Itel Nanny Camera",
+    "description": "Itel Nanny Camera",
+    "price": 3630,
+    "discountedPrice": null,
+    "slug": "itel-nanny-camera-nanny-cam",
+    "quantity": 10,
+    "updatedAt": "2026-12-22T07:15:19.753Z",
+    "reviews": 0,
+    "category": {
+      "title": "Accessories",
+      "slug": "accessories"
+    },
+    "productVariants": [
+      {
+        "color": "Default",
+        "image": "https://placehold.co/600x600/png?text=Itel%20Nanny%20Camera",
+        "size": "Standard",
+        "isDefault": true
+      }
+    ],
+    "additionalInformation": [
+      {
+        "name": "Brand",
+        "description": "Itel"
+      },
+      {
+        "name": "Model",
+        "description": "NANNY-CAM"
+      }
+    ],
+    "customAttributes": [],
+    "body": "<p>Itel Nanny Camera</p>",
+    "tags": [
+      "Itel",
+      "Accessories"
+    ],
+    "offers": [],
+    "sku": "ITEL-NANNY-CAM"
+  },
+  {
+    "id": "p_itel-fan",
+    "title": "Itel Fan",
+    "shortDescription": "Itel Fan",
+    "description": "Itel Fan",
+    "price": 3380,
+    "discountedPrice": null,
+    "slug": "itel-fan-fan",
+    "quantity": 10,
+    "updatedAt": "2026-12-22T07:15:19.753Z",
+    "reviews": 0,
+    "category": {
+      "title": "Home Appliances",
+      "slug": "appliances"
+    },
+    "productVariants": [
+      {
+        "color": "Default",
+        "image": "https://placehold.co/600x600/png?text=Itel%20Fan",
+        "size": "Standard",
+        "isDefault": true
+      }
+    ],
+    "additionalInformation": [
+      {
+        "name": "Brand",
+        "description": "Itel"
+      },
+      {
+        "name": "Model",
+        "description": "FAN"
+      }
+    ],
+    "customAttributes": [],
+    "body": "<p>Itel Fan</p>",
+    "tags": [
+      "Itel",
+      "Home Appliances"
+    ],
+    "offers": [],
+    "sku": "ITEL-FAN"
+  },
+  {
+    "id": "p_itel-led-mirror",
+    "title": "Itel LED Mirror",
+    "shortDescription": "Itel LED Mirror",
+    "description": "Itel LED Mirror",
+    "price": 1690,
+    "discountedPrice": null,
+    "slug": "itel-led-mirror-led-mirror",
+    "quantity": 10,
+    "updatedAt": "2026-12-22T07:15:19.753Z",
+    "reviews": 0,
+    "category": {
+      "title": "Personal Care",
+      "slug": "care"
+    },
+    "productVariants": [
+      {
+        "color": "Default",
+        "image": "https://placehold.co/600x600/png?text=Itel%20LED%20Mirror",
+        "size": "Standard",
+        "isDefault": true
+      }
+    ],
+    "additionalInformation": [
+      {
+        "name": "Brand",
+        "description": "Itel"
+      },
+      {
+        "name": "Model",
+        "description": "LED-MIRROR"
+      }
+    ],
+    "customAttributes": [],
+    "body": "<p>Itel LED Mirror</p>",
+    "tags": [
+      "Itel",
+      "Personal Care"
+    ],
+    "offers": [],
+    "sku": "ITEL-LED-MIRROR"
+  },
+  {
+    "id": "p_tecno-u60tka",
+    "title": "Tecno U60TKA 10W Micro Charger",
+    "shortDescription": "Tecno U60TKA 10W Micro Charger",
+    "description": "Tecno U60TKA 10W Micro Charger",
+    "price": 240,
+    "discountedPrice": null,
+    "slug": "tecno-u60tka-10w-micro-charger-u60tka",
+    "quantity": 10,
+    "updatedAt": "2026-12-22T07:15:19.753Z",
+    "reviews": 0,
+    "category": {
+      "title": "Power & Charging",
+      "slug": "power"
+    },
+    "productVariants": [
+      {
+        "color": "Default",
+        "image": "https://placehold.co/600x600/png?text=Tecno%20U60TKA%2010W%20Micro%20Charger",
+        "size": "Standard",
+        "isDefault": true
+      }
+    ],
+    "additionalInformation": [
+      {
+        "name": "Brand",
+        "description": "Tecno"
+      },
+      {
+        "name": "Model",
+        "description": "U60TKA"
+      }
+    ],
+    "customAttributes": [],
+    "body": "<p>Tecno U60TKA 10W Micro Charger</p>",
+    "tags": [
+      "Tecno",
+      "Power & Charging"
+    ],
+    "offers": [],
+    "sku": "TECNO-U60TKA"
+  },
+  {
+    "id": "p_tecno-u01s",
+    "title": "Tecno U01S 10W C-C Charger",
+    "shortDescription": "Tecno U01S 10W C-C Charger",
+    "description": "Tecno U01S 10W C-C Charger",
+    "price": 340,
+    "discountedPrice": null,
+    "slug": "tecno-u01s-10w-c-c-charger-u01s",
+    "quantity": 10,
+    "updatedAt": "2026-12-22T07:15:19.753Z",
+    "reviews": 0,
+    "category": {
+      "title": "Power & Charging",
+      "slug": "power"
+    },
+    "productVariants": [
+      {
+        "color": "Default",
+        "image": "https://placehold.co/600x600/png?text=Tecno%20U01S%2010W%20C-C%20Charger",
+        "size": "Standard",
+        "isDefault": true
+      }
+    ],
+    "additionalInformation": [
+      {
+        "name": "Brand",
+        "description": "Tecno"
+      },
+      {
+        "name": "Model",
+        "description": "U01S"
+      }
+    ],
+    "customAttributes": [],
+    "body": "<p>Tecno U01S 10W C-C Charger</p>",
+    "tags": [
+      "Tecno",
+      "Power & Charging"
+    ],
+    "offers": [],
+    "sku": "TECNO-U01S"
+  },
+  {
+    "id": "p_tecno-u180tkb",
+    "title": "Tecno U180TKB+C11 18W Type-C Charger",
+    "shortDescription": "Tecno U180TKB+C11 18W Type-C Charger",
+    "description": "Tecno U180TKB+C11 18W Type-C Charger",
+    "price": 470,
+    "discountedPrice": null,
+    "slug": "tecno-u180tkb-plus-c11-18w-type-c-charger-u180tkb",
+    "quantity": 10,
+    "updatedAt": "2026-12-22T07:15:19.753Z",
+    "reviews": 0,
+    "category": {
+      "title": "Power & Charging",
+      "slug": "power"
+    },
+    "productVariants": [
+      {
+        "color": "Default",
+        "image": "https://placehold.co/600x600/png?text=Tecno%20U180TKB%2BC11%2018W%20Type-C%20Charger",
+        "size": "Standard",
+        "isDefault": true
+      }
+    ],
+    "additionalInformation": [
+      {
+        "name": "Brand",
+        "description": "Tecno"
+      },
+      {
+        "name": "Model",
+        "description": "U180TKB"
+      }
+    ],
+    "customAttributes": [],
+    "body": "<p>Tecno U180TKB+C11 18W Type-C Charger</p>",
+    "tags": [
+      "Tecno",
+      "Power & Charging"
+    ],
+    "offers": [],
+    "sku": "TECNO-U180TKB"
+  },
+  {
+    "id": "p_tecno-u100tkb",
+    "title": "Tecno U100TKB+C11 10W Type-C Charger",
+    "shortDescription": "Tecno U100TKB+C11 10W Type-C Charger",
+    "description": "Tecno U100TKB+C11 10W Type-C Charger",
+    "price": 290,
+    "discountedPrice": null,
+    "slug": "tecno-u100tkb-plus-c11-10w-type-c-charger-u100tkb",
+    "quantity": 10,
+    "updatedAt": "2026-12-22T07:15:19.753Z",
+    "reviews": 0,
+    "category": {
+      "title": "Power & Charging",
+      "slug": "power"
+    },
+    "productVariants": [
+      {
+        "color": "Default",
+        "image": "https://placehold.co/600x600/png?text=Tecno%20U100TKB%2BC11%2010W%20Type-C%20Charger",
+        "size": "Standard",
+        "isDefault": true
+      }
+    ],
+    "additionalInformation": [
+      {
+        "name": "Brand",
+        "description": "Tecno"
+      },
+      {
+        "name": "Model",
+        "description": "U100TKB"
+      }
+    ],
+    "customAttributes": [],
+    "body": "<p>Tecno U100TKB+C11 10W Type-C Charger</p>",
+    "tags": [
+      "Tecno",
+      "Power & Charging"
+    ],
+    "offers": [],
+    "sku": "TECNO-U100TKB"
+  },
+  {
+    "id": "p_tecno-u330tkb",
+    "title": "Tecno U330TKB+C11 33W Type-C Charger",
+    "shortDescription": "Tecno U330TKB+C11 33W Type-C Charger",
+    "description": "Tecno U330TKB+C11 33W Type-C Charger",
+    "price": 800,
+    "discountedPrice": null,
+    "slug": "tecno-u330tkb-plus-c11-33w-type-c-charger-u330tkb",
+    "quantity": 10,
+    "updatedAt": "2026-12-22T07:15:19.753Z",
+    "reviews": 0,
+    "category": {
+      "title": "Power & Charging",
+      "slug": "power"
+    },
+    "productVariants": [
+      {
+        "color": "Default",
+        "image": "https://placehold.co/600x600/png?text=Tecno%20U330TKB%2BC11%2033W%20Type-C%20Charger",
+        "size": "Standard",
+        "isDefault": true
+      }
+    ],
+    "additionalInformation": [
+      {
+        "name": "Brand",
+        "description": "Tecno"
+      },
+      {
+        "name": "Model",
+        "description": "U330TKB"
+      }
+    ],
+    "customAttributes": [],
+    "body": "<p>Tecno U330TKB+C11 33W Type-C Charger</p>",
+    "tags": [
+      "Tecno",
+      "Power & Charging"
+    ],
+    "offers": [],
+    "sku": "TECNO-U330TKB"
+  },
+  {
+    "id": "p_tecno-u30d",
+    "title": "Tecno U30D+C11 33W C-C Charger",
+    "shortDescription": "Tecno U30D+C11 33W C-C Charger",
+    "description": "Tecno U30D+C11 33W C-C Charger",
+    "price": 1130,
+    "discountedPrice": null,
+    "slug": "tecno-u30d-plus-c11-33w-c-c-charger-u30d",
+    "quantity": 10,
+    "updatedAt": "2026-12-22T07:15:19.753Z",
+    "reviews": 0,
+    "category": {
+      "title": "Power & Charging",
+      "slug": "power"
+    },
+    "productVariants": [
+      {
+        "color": "Default",
+        "image": "https://placehold.co/600x600/png?text=Tecno%20U30D%2BC11%2033W%20C-C%20Charger",
+        "size": "Standard",
+        "isDefault": true
+      }
+    ],
+    "additionalInformation": [
+      {
+        "name": "Brand",
+        "description": "Tecno"
+      },
+      {
+        "name": "Model",
+        "description": "U30D"
+      }
+    ],
+    "customAttributes": [],
+    "body": "<p>Tecno U30D+C11 33W C-C Charger</p>",
+    "tags": [
+      "Tecno",
+      "Power & Charging"
+    ],
+    "offers": [],
+    "sku": "TECNO-U30D"
+  },
+  {
+    "id": "p_tecno-u60t",
+    "title": "Tecno U60T+C11 65W Laptop Charger",
+    "shortDescription": "Tecno U60T+C11 65W Laptop Charger",
+    "description": "Tecno U60T+C11 65W Laptop Charger",
+    "price": 2880,
+    "discountedPrice": null,
+    "slug": "tecno-u60t-plus-c11-65w-laptop-charger-u60t",
+    "quantity": 10,
+    "updatedAt": "2026-12-22T07:15:19.753Z",
+    "reviews": 0,
+    "category": {
+      "title": "Power & Charging",
+      "slug": "power"
+    },
+    "productVariants": [
+      {
+        "color": "Default",
+        "image": "https://placehold.co/600x600/png?text=Tecno%20U60T%2BC11%2065W%20Laptop%20Charger",
+        "size": "Standard",
+        "isDefault": true
+      }
+    ],
+    "additionalInformation": [
+      {
+        "name": "Brand",
+        "description": "Tecno"
+      },
+      {
+        "name": "Model",
+        "description": "U60T"
+      }
+    ],
+    "customAttributes": [],
+    "body": "<p>Tecno U60T+C11 65W Laptop Charger</p>",
+    "tags": [
+      "Tecno",
+      "Power & Charging"
+    ],
+    "offers": [],
+    "sku": "TECNO-U60T"
+  },
+  {
+    "id": "p_tecno-ew31c",
+    "title": "Tecno EW 31C Earphones",
+    "shortDescription": "Tecno EW 31C Earphones",
+    "description": "Tecno EW 31C Earphones",
+    "price": 150,
+    "discountedPrice": null,
+    "slug": "tecno-ew-31c-earphones-ew31c",
+    "quantity": 10,
+    "updatedAt": "2026-12-22T07:15:19.753Z",
+    "reviews": 0,
+    "category": {
+      "title": "Audio",
+      "slug": "audio"
+    },
+    "productVariants": [
+      {
+        "color": "Default",
+        "image": "https://placehold.co/600x600/png?text=Tecno%20EW%2031C%20Earphones",
+        "size": "Standard",
+        "isDefault": true
+      }
+    ],
+    "additionalInformation": [
+      {
+        "name": "Brand",
+        "description": "Tecno"
+      },
+      {
+        "name": "Model",
+        "description": "EW31C"
+      }
+    ],
+    "customAttributes": [],
+    "body": "<p>Tecno EW 31C Earphones</p>",
+    "tags": [
+      "Tecno",
+      "Audio"
+    ],
+    "offers": [],
+    "sku": "TECNO-EW31C"
+  },
+  {
+    "id": "p_tecno-ew31et",
+    "title": "Tecno EW 31ET Type-C Earphones",
+    "shortDescription": "Tecno EW 31ET Type-C Earphones",
+    "description": "Tecno EW 31ET Type-C Earphones",
+    "price": 230,
+    "discountedPrice": null,
+    "slug": "tecno-ew-31et-type-c-earphones-ew31et",
+    "quantity": 10,
+    "updatedAt": "2026-12-22T07:15:19.753Z",
+    "reviews": 0,
+    "category": {
+      "title": "Audio",
+      "slug": "audio"
+    },
+    "productVariants": [
+      {
+        "color": "Default",
+        "image": "https://placehold.co/600x600/png?text=Tecno%20EW%2031ET%20Type-C%20Earphones",
+        "size": "Standard",
+        "isDefault": true
+      }
+    ],
+    "additionalInformation": [
+      {
+        "name": "Brand",
+        "description": "Tecno"
+      },
+      {
+        "name": "Model",
+        "description": "EW31ET"
+      }
+    ],
+    "customAttributes": [],
+    "body": "<p>Tecno EW 31ET Type-C Earphones</p>",
+    "tags": [
+      "Tecno",
+      "Audio"
+    ],
+    "offers": [],
+    "sku": "TECNO-EW31ET"
+  },
+  {
+    "id": "p_tecno-buds4-air",
+    "title": "Tecno Buds 4 Air",
+    "shortDescription": "Tecno Buds 4 Air",
+    "description": "Tecno Buds 4 Air",
+    "price": 1190,
+    "discountedPrice": null,
+    "slug": "tecno-buds-4-air-buds4-air",
+    "quantity": 10,
+    "updatedAt": "2026-12-22T07:15:19.753Z",
+    "reviews": 0,
+    "category": {
+      "title": "Audio",
+      "slug": "audio"
+    },
+    "productVariants": [
+      {
+        "color": "Default",
+        "image": "https://placehold.co/600x600/png?text=Tecno%20Buds%204%20Air",
+        "size": "Standard",
+        "isDefault": true
+      }
+    ],
+    "additionalInformation": [
+      {
+        "name": "Brand",
+        "description": "Tecno"
+      },
+      {
+        "name": "Model",
+        "description": "BUDS4-AIR"
+      }
+    ],
+    "customAttributes": [],
+    "body": "<p>Tecno Buds 4 Air</p>",
+    "tags": [
+      "Tecno",
+      "Audio"
+    ],
+    "offers": [],
+    "sku": "TECNO-BUDS4-AIR"
+  },
+  {
+    "id": "p_tecno-buds4",
+    "title": "Tecno Buds 4",
+    "shortDescription": "Tecno Buds 4",
+    "description": "Tecno Buds 4",
+    "price": 1630,
+    "discountedPrice": null,
+    "slug": "tecno-buds-4-buds4",
+    "quantity": 10,
+    "updatedAt": "2026-12-22T07:15:19.753Z",
+    "reviews": 0,
+    "category": {
+      "title": "Audio",
+      "slug": "audio"
+    },
+    "productVariants": [
+      {
+        "color": "Default",
+        "image": "https://placehold.co/600x600/png?text=Tecno%20Buds%204",
+        "size": "Standard",
+        "isDefault": true
+      }
+    ],
+    "additionalInformation": [
+      {
+        "name": "Brand",
+        "description": "Tecno"
+      },
+      {
+        "name": "Model",
+        "description": "BUDS4"
+      }
+    ],
+    "customAttributes": [],
+    "body": "<p>Tecno Buds 4</p>",
+    "tags": [
+      "Tecno",
+      "Audio"
+    ],
+    "offers": [],
+    "sku": "TECNO-BUDS4"
+  },
+  {
+    "id": "p_tecno-buds3",
+    "title": "Tecno Buds 3",
+    "shortDescription": "Tecno Buds 3",
+    "description": "Tecno Buds 3",
+    "price": 1880,
+    "discountedPrice": null,
+    "slug": "tecno-buds-3-buds3",
+    "quantity": 10,
+    "updatedAt": "2026-12-22T07:15:19.753Z",
+    "reviews": 0,
+    "category": {
+      "title": "Audio",
+      "slug": "audio"
+    },
+    "productVariants": [
+      {
+        "color": "Default",
+        "image": "https://placehold.co/600x600/png?text=Tecno%20Buds%203",
+        "size": "Standard",
+        "isDefault": true
+      }
+    ],
+    "additionalInformation": [
+      {
+        "name": "Brand",
+        "description": "Tecno"
+      },
+      {
+        "name": "Model",
+        "description": "BUDS3"
+      }
+    ],
+    "customAttributes": [],
+    "body": "<p>Tecno Buds 3</p>",
+    "tags": [
+      "Tecno",
+      "Audio"
+    ],
+    "offers": [],
+    "sku": "TECNO-BUDS3"
+  },
+  {
+    "id": "p_tecno-tu01",
+    "title": "Tecno True 1 Air TU01",
+    "shortDescription": "Tecno True 1 Air TU01",
+    "description": "Tecno True 1 Air TU01",
+    "price": 4500,
+    "discountedPrice": null,
+    "slug": "tecno-true-1-air-tu01-tu01",
+    "quantity": 10,
+    "updatedAt": "2026-12-22T07:15:19.753Z",
+    "reviews": 0,
+    "category": {
+      "title": "Audio",
+      "slug": "audio"
+    },
+    "productVariants": [
+      {
+        "color": "Default",
+        "image": "https://placehold.co/600x600/png?text=Tecno%20True%201%20Air%20TU01",
+        "size": "Standard",
+        "isDefault": true
+      }
+    ],
+    "additionalInformation": [
+      {
+        "name": "Brand",
+        "description": "Tecno"
+      },
+      {
+        "name": "Model",
+        "description": "TU01"
+      }
+    ],
+    "customAttributes": [],
+    "body": "<p>Tecno True 1 Air TU01</p>",
+    "tags": [
+      "Tecno",
+      "Audio"
+    ],
+    "offers": [],
+    "sku": "TECNO-TU01"
+  },
+  {
+    "id": "p_tecno-sc01",
+    "title": "Tecno Sonic 1",
+    "shortDescription": "Tecno Sonic 1",
+    "description": "Tecno Sonic 1",
+    "price": 3000,
+    "discountedPrice": null,
+    "slug": "tecno-sonic-1-sc01",
+    "quantity": 10,
+    "updatedAt": "2026-12-22T07:15:19.753Z",
+    "reviews": 0,
+    "category": {
+      "title": "Audio",
+      "slug": "audio"
+    },
+    "productVariants": [
+      {
+        "color": "Default",
+        "image": "https://placehold.co/600x600/png?text=Tecno%20Sonic%201",
+        "size": "Standard",
+        "isDefault": true
+      }
+    ],
+    "additionalInformation": [
+      {
+        "name": "Brand",
+        "description": "Tecno"
+      },
+      {
+        "name": "Model",
+        "description": "SC01"
+      }
+    ],
+    "customAttributes": [],
+    "body": "<p>Tecno Sonic 1</p>",
+    "tags": [
+      "Tecno",
+      "Audio"
+    ],
+    "offers": [],
+    "sku": "TECNO-SC01"
+  },
+  {
+    "id": "p_tecno-sc02",
+    "title": "Tecno Sonic 2",
+    "shortDescription": "Tecno Sonic 2",
+    "description": "Tecno Sonic 2",
+    "price": 3630,
+    "discountedPrice": null,
+    "slug": "tecno-sonic-2-sc02",
+    "quantity": 10,
+    "updatedAt": "2026-12-22T07:15:19.753Z",
+    "reviews": 0,
+    "category": {
+      "title": "Audio",
+      "slug": "audio"
+    },
+    "productVariants": [
+      {
+        "color": "Default",
+        "image": "https://placehold.co/600x600/png?text=Tecno%20Sonic%202",
+        "size": "Standard",
+        "isDefault": true
+      }
+    ],
+    "additionalInformation": [
+      {
+        "name": "Brand",
+        "description": "Tecno"
+      },
+      {
+        "name": "Model",
+        "description": "SC02"
+      }
+    ],
+    "customAttributes": [],
+    "body": "<p>Tecno Sonic 2</p>",
+    "tags": [
+      "Tecno",
+      "Audio"
+    ],
+    "offers": [],
+    "sku": "TECNO-SC02"
+  },
+  {
+    "id": "p_tecno-ow01",
+    "title": "Tecno OW01 Clip Earbuds",
+    "shortDescription": "Tecno OW01 Clip Earbuds",
+    "description": "Tecno OW01 Clip Earbuds",
+    "price": 4320,
+    "discountedPrice": null,
+    "slug": "tecno-ow01-clip-earbuds-ow01",
+    "quantity": 10,
+    "updatedAt": "2026-12-22T07:15:19.753Z",
+    "reviews": 0,
+    "category": {
+      "title": "Audio",
+      "slug": "audio"
+    },
+    "productVariants": [
+      {
+        "color": "Default",
+        "image": "https://placehold.co/600x600/png?text=Tecno%20OW01%20Clip%20Earbuds",
+        "size": "Standard",
+        "isDefault": true
+      }
+    ],
+    "additionalInformation": [
+      {
+        "name": "Brand",
+        "description": "Tecno"
+      },
+      {
+        "name": "Model",
+        "description": "OW01"
+      }
+    ],
+    "customAttributes": [],
+    "body": "<p>Tecno OW01 Clip Earbuds</p>",
+    "tags": [
+      "Tecno",
+      "Audio"
+    ],
+    "offers": [],
+    "sku": "TECNO-OW01"
+  },
+  {
+    "id": "p_tecno-tcd-m13",
+    "title": "Tecno TCD M13 Micro Cable",
+    "shortDescription": "Tecno TCD M13 Micro Cable",
+    "description": "Tecno TCD M13 Micro Cable",
+    "price": 100,
+    "discountedPrice": null,
+    "slug": "tecno-tcd-m13-micro-cable-tcd-m13",
+    "quantity": 10,
+    "updatedAt": "2026-12-22T07:15:19.753Z",
+    "reviews": 0,
+    "category": {
+      "title": "Accessories",
+      "slug": "accessories"
+    },
+    "productVariants": [
+      {
+        "color": "Default",
+        "image": "https://placehold.co/600x600/png?text=Tecno%20TCD%20M13%20Micro%20Cable",
+        "size": "Standard",
+        "isDefault": true
+      }
+    ],
+    "additionalInformation": [
+      {
+        "name": "Brand",
+        "description": "Tecno"
+      },
+      {
+        "name": "Model",
+        "description": "TCD-M13"
+      }
+    ],
+    "customAttributes": [],
+    "body": "<p>Tecno TCD M13 Micro Cable</p>",
+    "tags": [
+      "Tecno",
+      "Accessories"
+    ],
+    "offers": [],
+    "sku": "TECNO-TCD-M13"
+  },
+  {
+    "id": "p_tecno-tcd-c12",
+    "title": "Tecno TCD C12 60W Type-C Cable",
+    "shortDescription": "Tecno TCD C12 60W Type-C Cable",
+    "description": "Tecno TCD C12 60W Type-C Cable",
+    "price": 180,
+    "discountedPrice": null,
+    "slug": "tecno-tcd-c12-60w-type-c-cable-tcd-c12",
+    "quantity": 10,
+    "updatedAt": "2026-12-22T07:15:19.753Z",
+    "reviews": 0,
+    "category": {
+      "title": "Accessories",
+      "slug": "accessories"
+    },
+    "productVariants": [
+      {
+        "color": "Default",
+        "image": "https://placehold.co/600x600/png?text=Tecno%20TCD%20C12%2060W%20Type-C%20Cable",
+        "size": "Standard",
+        "isDefault": true
+      }
+    ],
+    "additionalInformation": [
+      {
+        "name": "Brand",
+        "description": "Tecno"
+      },
+      {
+        "name": "Model",
+        "description": "TCD-C12"
+      }
+    ],
+    "customAttributes": [],
+    "body": "<p>Tecno TCD C12 60W Type-C Cable</p>",
+    "tags": [
+      "Tecno",
+      "Accessories"
+    ],
+    "offers": [],
+    "sku": "TECNO-TCD-C12"
+  },
+  {
+    "id": "p_tecno-tcd-cc01",
+    "title": "Tecno TCD CC01 65W C-C Cable",
+    "shortDescription": "Tecno TCD CC01 65W C-C Cable",
+    "description": "Tecno TCD CC01 65W C-C Cable",
+    "price": 220,
+    "discountedPrice": null,
+    "slug": "tecno-tcd-cc01-65w-c-c-cable-tcd-cc01",
+    "quantity": 10,
+    "updatedAt": "2026-12-22T07:15:19.753Z",
+    "reviews": 0,
+    "category": {
+      "title": "Accessories",
+      "slug": "accessories"
+    },
+    "productVariants": [
+      {
+        "color": "Default",
+        "image": "https://placehold.co/600x600/png?text=Tecno%20TCD%20CC01%2065W%20C-C%20Cable",
+        "size": "Standard",
+        "isDefault": true
+      }
+    ],
+    "additionalInformation": [
+      {
+        "name": "Brand",
+        "description": "Tecno"
+      },
+      {
+        "name": "Model",
+        "description": "TCD-CC01"
+      }
+    ],
+    "customAttributes": [],
+    "body": "<p>Tecno TCD CC01 65W C-C Cable</p>",
+    "tags": [
+      "Tecno",
+      "Accessories"
+    ],
+    "offers": [],
+    "sku": "TECNO-TCD-CC01"
+  },
+  {
+    "id": "p_tecno-tr109c",
+    "title": "Tecno TR109C MiFi (All SIM Cards)",
+    "shortDescription": "Tecno TR109C MiFi (All SIM Cards)",
+    "description": "Tecno TR109C MiFi (All SIM Cards)",
+    "price": 4130,
+    "discountedPrice": null,
+    "slug": "tecno-tr109c-mifi-all-sim-cards-tr109c",
+    "quantity": 10,
+    "updatedAt": "2026-12-22T07:15:19.753Z",
+    "reviews": 0,
+    "category": {
+      "title": "Accessories",
+      "slug": "accessories"
+    },
+    "productVariants": [
+      {
+        "color": "Default",
+        "image": "https://placehold.co/600x600/png?text=Tecno%20TR109C%20MiFi%20(All%20SIM%20Cards)",
+        "size": "Standard",
+        "isDefault": true
+      }
+    ],
+    "additionalInformation": [
+      {
+        "name": "Brand",
+        "description": "Tecno"
+      },
+      {
+        "name": "Model",
+        "description": "TR109C"
+      }
+    ],
+    "customAttributes": [],
+    "body": "<p>Tecno TR109C MiFi (All SIM Cards)</p>",
+    "tags": [
+      "Tecno",
+      "Accessories"
+    ],
+    "offers": [],
+    "sku": "TECNO-TR109C"
+  },
+  {
+    "id": "p_tecno-w03a",
+    "title": "Tecno Watch W03A with SIM",
+    "shortDescription": "Tecno Watch W03A with SIM",
+    "description": "Tecno Watch W03A with SIM",
+    "price": 1940,
+    "discountedPrice": null,
+    "slug": "tecno-watch-w03a-with-sim-w03a",
+    "quantity": 10,
+    "updatedAt": "2026-12-22T07:15:19.753Z",
+    "reviews": 0,
+    "category": {
+      "title": "Smartwatches",
+      "slug": "watches"
+    },
+    "productVariants": [
+      {
+        "color": "Default",
+        "image": "https://placehold.co/600x600/png?text=Tecno%20Watch%20W03A%20with%20SIM",
+        "size": "Standard",
+        "isDefault": true
+      }
+    ],
+    "additionalInformation": [
+      {
+        "name": "Brand",
+        "description": "Tecno"
+      },
+      {
+        "name": "Model",
+        "description": "W03A"
+      }
+    ],
+    "customAttributes": [],
+    "body": "<p>Tecno Watch W03A with SIM</p>",
+    "tags": [
+      "Tecno",
+      "Smartwatches"
+    ],
+    "offers": [],
+    "sku": "TECNO-W03A"
+  },
+  {
+    "id": "p_tecno-w03",
+    "title": "Tecno Watch TSP W03",
+    "shortDescription": "Tecno Watch TSP W03",
+    "description": "Tecno Watch TSP W03",
+    "price": 2880,
+    "discountedPrice": null,
+    "slug": "tecno-watch-tsp-w03-w03",
+    "quantity": 10,
+    "updatedAt": "2026-12-22T07:15:19.753Z",
+    "reviews": 0,
+    "category": {
+      "title": "Smartwatches",
+      "slug": "watches"
+    },
+    "productVariants": [
+      {
+        "color": "Default",
+        "image": "https://placehold.co/600x600/png?text=Tecno%20Watch%20TSP%20W03",
+        "size": "Standard",
+        "isDefault": true
+      }
+    ],
+    "additionalInformation": [
+      {
+        "name": "Brand",
+        "description": "Tecno"
+      },
+      {
+        "name": "Model",
+        "description": "W03"
+      }
+    ],
+    "customAttributes": [],
+    "body": "<p>Tecno Watch TSP W03</p>",
+    "tags": [
+      "Tecno",
+      "Smartwatches"
+    ],
+    "offers": [],
+    "sku": "TECNO-W03"
+  },
+  {
+    "id": "p_tecno-wp02",
+    "title": "Tecno Watch TSP WP02",
+    "shortDescription": "Tecno Watch TSP WP02",
+    "description": "Tecno Watch TSP WP02",
+    "price": 4500,
+    "discountedPrice": null,
+    "slug": "tecno-watch-tsp-wp02-wp02",
+    "quantity": 10,
+    "updatedAt": "2026-12-22T07:15:19.753Z",
+    "reviews": 0,
+    "category": {
+      "title": "Smartwatches",
+      "slug": "watches"
+    },
+    "productVariants": [
+      {
+        "color": "Default",
+        "image": "https://placehold.co/600x600/png?text=Tecno%20Watch%20TSP%20WP02",
+        "size": "Standard",
+        "isDefault": true
+      }
+    ],
+    "additionalInformation": [
+      {
+        "name": "Brand",
+        "description": "Tecno"
+      },
+      {
+        "name": "Model",
+        "description": "WP02"
+      }
+    ],
+    "customAttributes": [],
+    "body": "<p>Tecno Watch TSP WP02</p>",
+    "tags": [
+      "Tecno",
+      "Smartwatches"
+    ],
+    "offers": [],
+    "sku": "TECNO-WP02"
+  },
+  {
+    "id": "p_tecno-wp03",
+    "title": "Tecno Watch TSP WP03",
+    "shortDescription": "Tecno Watch TSP WP03",
+    "description": "Tecno Watch TSP WP03",
+    "price": 4500,
+    "discountedPrice": null,
+    "slug": "tecno-watch-tsp-wp03-wp03",
+    "quantity": 10,
+    "updatedAt": "2026-12-22T07:15:19.753Z",
+    "reviews": 0,
+    "category": {
+      "title": "Smartwatches",
+      "slug": "watches"
+    },
+    "productVariants": [
+      {
+        "color": "Default",
+        "image": "https://placehold.co/600x600/png?text=Tecno%20Watch%20TSP%20WP03",
+        "size": "Standard",
+        "isDefault": true
+      }
+    ],
+    "additionalInformation": [
+      {
+        "name": "Brand",
+        "description": "Tecno"
+      },
+      {
+        "name": "Model",
+        "description": "WP03"
+      }
+    ],
+    "customAttributes": [],
+    "body": "<p>Tecno Watch TSP WP03</p>",
+    "tags": [
+      "Tecno",
+      "Smartwatches"
+    ],
+    "offers": [],
+    "sku": "TECNO-WP03"
+  },
+  {
+    "id": "p_tecno-s6",
+    "title": "Tecno S6 Speaker",
+    "shortDescription": "Tecno S6 Speaker",
+    "description": "Tecno S6 Speaker",
+    "price": 6690,
+    "discountedPrice": null,
+    "slug": "tecno-s6-speaker-s6",
+    "quantity": 10,
+    "updatedAt": "2026-12-22T07:15:19.753Z",
+    "reviews": 0,
+    "category": {
+      "title": "Audio",
+      "slug": "audio"
+    },
+    "productVariants": [
+      {
+        "color": "Default",
+        "image": "https://placehold.co/600x600/png?text=Tecno%20S6%20Speaker",
+        "size": "Standard",
+        "isDefault": true
+      }
+    ],
+    "additionalInformation": [
+      {
+        "name": "Brand",
+        "description": "Tecno"
+      },
+      {
+        "name": "Model",
+        "description": "S6"
+      }
+    ],
+    "customAttributes": [],
+    "body": "<p>Tecno S6 Speaker</p>",
+    "tags": [
+      "Tecno",
+      "Audio"
+    ],
+    "offers": [],
+    "sku": "TECNO-S6"
+  },
+  {
+    "id": "p_tecno-p103",
+    "title": "Tecno Power Bank P103 10000mAh 13.5W",
+    "shortDescription": "Tecno Power Bank P103 10000mAh 13.5W",
+    "description": "Tecno Power Bank P103 10000mAh 13.5W",
+    "price": 1250,
+    "discountedPrice": null,
+    "slug": "tecno-power-bank-p103-10000mah-13-5w-p103",
+    "quantity": 10,
+    "updatedAt": "2026-12-22T07:15:19.753Z",
+    "reviews": 0,
+    "category": {
+      "title": "Power & Charging",
+      "slug": "power"
+    },
+    "productVariants": [
+      {
+        "color": "Default",
+        "image": "https://placehold.co/600x600/png?text=Tecno%20Power%20Bank%20P103%2010000mAh%2013.5W",
+        "size": "Standard",
+        "isDefault": true
+      }
+    ],
+    "additionalInformation": [
+      {
+        "name": "Brand",
+        "description": "Tecno"
+      },
+      {
+        "name": "Model",
+        "description": "P103"
+      }
+    ],
+    "customAttributes": [],
+    "body": "<p>Tecno Power Bank P103 10000mAh 13.5W</p>",
+    "tags": [
+      "Tecno",
+      "Power & Charging"
+    ],
+    "offers": [],
+    "sku": "TECNO-P103"
+  },
+  {
+    "id": "p_tecno-p202",
+    "title": "Tecno Power Bank P202 20000mAh 17.5W",
+    "shortDescription": "Tecno Power Bank P202 20000mAh 17.5W",
+    "description": "Tecno Power Bank P202 20000mAh 17.5W",
+    "price": 1440,
+    "discountedPrice": null,
+    "slug": "tecno-power-bank-p202-20000mah-17-5w-p202",
+    "quantity": 10,
+    "updatedAt": "2026-12-22T07:15:19.753Z",
+    "reviews": 0,
+    "category": {
+      "title": "Power & Charging",
+      "slug": "power"
+    },
+    "productVariants": [
+      {
+        "color": "Default",
+        "image": "https://placehold.co/600x600/png?text=Tecno%20Power%20Bank%20P202%2020000mAh%2017.5W",
+        "size": "Standard",
+        "isDefault": true
+      }
+    ],
+    "additionalInformation": [
+      {
+        "name": "Brand",
+        "description": "Tecno"
+      },
+      {
+        "name": "Model",
+        "description": "P202"
+      }
+    ],
+    "customAttributes": [],
+    "body": "<p>Tecno Power Bank P202 20000mAh 17.5W</p>",
+    "tags": [
+      "Tecno",
+      "Power & Charging"
+    ],
+    "offers": [],
+    "sku": "TECNO-P202"
+  },
+  {
+    "id": "p_tecno-s101q",
+    "title": "Tecno Pocket Bank S101Q 10000mAh",
+    "shortDescription": "Tecno Pocket Bank S101Q 10000mAh",
+    "description": "Tecno Pocket Bank S101Q 10000mAh",
+    "price": 1570,
+    "discountedPrice": null,
+    "slug": "tecno-pocket-bank-s101q-10000mah-s101q",
+    "quantity": 10,
+    "updatedAt": "2026-12-22T07:15:19.753Z",
+    "reviews": 0,
+    "category": {
+      "title": "Power & Charging",
+      "slug": "power"
+    },
+    "productVariants": [
+      {
+        "color": "Default",
+        "image": "https://placehold.co/600x600/png?text=Tecno%20Pocket%20Bank%20S101Q%2010000mAh",
+        "size": "Standard",
+        "isDefault": true
+      }
+    ],
+    "additionalInformation": [
+      {
+        "name": "Brand",
+        "description": "Tecno"
+      },
+      {
+        "name": "Model",
+        "description": "S101Q"
+      }
+    ],
+    "customAttributes": [],
+    "body": "<p>Tecno Pocket Bank S101Q 10000mAh</p>",
+    "tags": [
+      "Tecno",
+      "Power & Charging"
+    ],
+    "offers": [],
+    "sku": "TECNO-S101Q"
+  },
+  {
+    "id": "p_tecno-s201",
+    "title": "Tecno Power Bank S201 20000mAh 4 Cables",
+    "shortDescription": "Tecno Power Bank S201 20000mAh 4 Cables",
+    "description": "Tecno Power Bank S201 20000mAh 4 Cables",
+    "price": 2070,
+    "discountedPrice": null,
+    "slug": "tecno-power-bank-s201-20000mah-4-cables-s201",
+    "quantity": 10,
+    "updatedAt": "2026-12-22T07:15:19.753Z",
+    "reviews": 0,
+    "category": {
+      "title": "Power & Charging",
+      "slug": "power"
+    },
+    "productVariants": [
+      {
+        "color": "Default",
+        "image": "https://placehold.co/600x600/png?text=Tecno%20Power%20Bank%20S201%2020000mAh%204%20Cables",
+        "size": "Standard",
+        "isDefault": true
+      }
+    ],
+    "additionalInformation": [
+      {
+        "name": "Brand",
+        "description": "Tecno"
+      },
+      {
+        "name": "Model",
+        "description": "S201"
+      }
+    ],
+    "customAttributes": [],
+    "body": "<p>Tecno Power Bank S201 20000mAh 4 Cables</p>",
+    "tags": [
+      "Tecno",
+      "Power & Charging"
+    ],
+    "offers": [],
+    "sku": "TECNO-S201"
+  },
+  {
+    "id": "p_tecno-p204q",
+    "title": "Tecno Power Bank P204Q 20000mAh 22.5W",
+    "shortDescription": "Tecno Power Bank P204Q 20000mAh 22.5W",
+    "description": "Tecno Power Bank P204Q 20000mAh 22.5W",
+    "price": 1880,
+    "discountedPrice": null,
+    "slug": "tecno-power-bank-p204q-20000mah-22-5w-p204q",
+    "quantity": 10,
+    "updatedAt": "2026-12-22T07:15:19.753Z",
+    "reviews": 0,
+    "category": {
+      "title": "Power & Charging",
+      "slug": "power"
+    },
+    "productVariants": [
+      {
+        "color": "Default",
+        "image": "https://placehold.co/600x600/png?text=Tecno%20Power%20Bank%20P204Q%2020000mAh%2022.5W",
+        "size": "Standard",
+        "isDefault": true
+      }
+    ],
+    "additionalInformation": [
+      {
+        "name": "Brand",
+        "description": "Tecno"
+      },
+      {
+        "name": "Model",
+        "description": "P204Q"
+      }
+    ],
+    "customAttributes": [],
+    "body": "<p>Tecno Power Bank P204Q 20000mAh 22.5W</p>",
+    "tags": [
+      "Tecno",
+      "Power & Charging"
+    ],
+    "offers": [],
+    "sku": "TECNO-P204Q"
+  },
+  {
+    "id": "p_tecno-p301",
+    "title": "Tecno Power Bank P301 30000mAh 12.5W",
+    "shortDescription": "Tecno Power Bank P301 30000mAh 12.5W",
+    "description": "Tecno Power Bank P301 30000mAh 12.5W",
+    "price": 3130,
+    "discountedPrice": null,
+    "slug": "tecno-power-bank-p301-30000mah-12-5w-p301",
+    "quantity": 10,
+    "updatedAt": "2026-12-22T07:15:19.753Z",
+    "reviews": 0,
+    "category": {
+      "title": "Power & Charging",
+      "slug": "power"
+    },
+    "productVariants": [
+      {
+        "color": "Default",
+        "image": "https://placehold.co/600x600/png?text=Tecno%20Power%20Bank%20P301%2030000mAh%2012.5W",
+        "size": "Standard",
+        "isDefault": true
+      }
+    ],
+    "additionalInformation": [
+      {
+        "name": "Brand",
+        "description": "Tecno"
+      },
+      {
+        "name": "Model",
+        "description": "P301"
+      }
+    ],
+    "customAttributes": [],
+    "body": "<p>Tecno Power Bank P301 30000mAh 12.5W</p>",
+    "tags": [
+      "Tecno",
+      "Power & Charging"
+    ],
+    "offers": [],
+    "sku": "TECNO-P301"
   }
 ]

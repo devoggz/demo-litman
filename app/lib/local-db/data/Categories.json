@@ -5,7 +5,7 @@
     "image": "/images/categories/categories-02.png",
     "slug": "laptops",
     "description": "Description Goes here",
-    "productCount": 5,
+    "productCount": 2,
     "postCount": 4
   },
   {
@@ -14,7 +14,7 @@
     "image": "/images/categories/categories-08.png",
     "slug": "accessories",
     "description": "Description Goes here",
-    "productCount": 5,
+    "productCount": 26,
     "postCount": 4
   },
   {
@@ -23,7 +23,7 @@
     "image": "/images/categories/categories-01.png",
     "slug": "televisions",
     "description": "Description Goes here",
-    "productCount": 5,
+    "productCount": 0,
     "postCount": 4
   },
   {
@@ -32,7 +32,7 @@
     "image": "/images/categories/categories-03.png",
     "slug": "mobile",
     "description": "Description Goes here",
-    "productCount": 5,
+    "productCount": 2,
     "postCount": 4
   },
   {
@@ -41,7 +41,7 @@
     "image": "/images/categories/categories-04.png",
     "slug": "games",
     "description": "Description Goes here",
-    "productCount": 5,
+    "productCount": 1,
     "postCount": 4
   },
   {
@@ -50,7 +50,43 @@
     "image": "/images/categories/categories-05.png",
     "slug": "appliances",
     "description": "Description Goes here",
-    "productCount": 5,
+    "productCount": 20,
     "postCount": 4
+  },
+  {
+    "id": 7,
+    "title": "Power & Charging",
+    "image": "https://cdn-img.oraimo.com/BD/product/2025/11/24/OCW-1112UC.png",
+    "slug": "power",
+    "description": "Shop power & charging",
+    "productCount": 35,
+    "postCount": 0
+  },
+  {
+    "id": 8,
+    "title": "Audio",
+    "image": "https://cdn-img.oraimo.com/KE/product/2025/02/12/OEP-320S-BLACK.png",
+    "slug": "audio",
+    "description": "Shop audio",
+    "productCount": 27,
+    "postCount": 0
+  },
+  {
+    "id": 9,
+    "title": "Smartwatches",
+    "image": "/images/products/product-5-bg-1.png",
+    "slug": "watches",
+    "description": "Shop smartwatches",
+    "productCount": 14,
+    "postCount": 0
+  },
+  {
+    "id": 10,
+    "title": "Personal Care",
+    "image": "https://cdn-img.oraimo.com/GH/product/2025/02/19/smarttrimmer-otr-210.png",
+    "slug": "care",
+    "description": "Shop personal care",
+    "productCount": 10,
+    "postCount": 0
   }
 ]
