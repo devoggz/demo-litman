@@ -2,315 +2,157 @@
 import { useState } from "react";
 
 import { Category } from "@/types/category";
+import { Product } from "@/types/product";
 
-type Props = {
-  categories: Category[];
-  totalProducts: number;
-  onFilterChange: (filters: FilterState) => void;
-};
+export const BRANDS = ["Oraimo", "Itel", "Tecno"];
+export const brandOf = (p: Product) => p.title.split(" ")[0].toLowerCase();
 
 export type FilterState = {
   selectedCategory: string | null;
-  priceRange: [number, number];
-  selectedSizes: string[];
-  selectedColors: string[];
-  sortBy: "default" | "price-asc" | "price-desc";
+  selectedBrands: string[];
+  maxPrice: number;
 };
 
-export default function ShopSidebar({ categories, onFilterChange }: Props) {
-  const [selectedCategory, setSelectedCategory] = useState<string | null>(null);
-  const [priceRange, setPriceRange] = useState<[number, number]>([0, 10000]);
-  const [selectedSizes, setSelectedSizes] = useState<string[]>([]);
-  const [selectedColors, setSelectedColors] = useState<string[]>([]);
-  const [expandedSections, setExpandedSections] = useState({
-    category: true,
-    size: true,
-    colors: true,
-    price: true,
-  });
+type Props = {
+  categories: Category[];
+  products: Product[];
+  filters: FilterState;
+  priceLimit: number;
+  onFilterChange: (filters: FilterState) => void;
+};
 
-  const toggleSection = (section: keyof typeof expandedSections) => {
-    setExpandedSections((prev) => ({
-      ...prev,
-      [section]: !prev[section],
-    }));
-  };
+function BrandLogo({ name }: { name: string }) {
+  const [failed, setFailed] = useState(false);
 
-  const handleCategoryClick = (categorySlug: string) => {
-    const newCategory = selectedCategory === categorySlug ? null : categorySlug;
-
-    setSelectedCategory(newCategory);
-    onFilterChange({
-      selectedCategory: newCategory,
-      priceRange,
-      selectedSizes,
-      selectedColors,
-      sortBy: "default",
-    });
-  };
-
-  const handlePriceChange = (newMax: number) => {
-    const newRange: [number, number] = [priceRange[0], newMax];
-
-    setPriceRange(newRange);
-    onFilterChange({
-      selectedCategory,
-      priceRange: newRange,
-      selectedSizes,
-      selectedColors,
-      sortBy: "default",
-    });
-  };
-
-  const handleSizeToggle = (size: string) => {
-    const newSizes = selectedSizes.includes(size)
-      ? selectedSizes.filter((s) => s !== size)
-      : [...selectedSizes, size];
-
-    setSelectedSizes(newSizes);
-    onFilterChange({
-      selectedCategory,
-      priceRange,
-      selectedSizes: newSizes,
-      selectedColors,
-      sortBy: "default",
-    });
-  };
-
-  const handleColorToggle = (colorName: string) => {
-    const newColors = selectedColors.includes(colorName)
-      ? selectedColors.filter((c) => c !== colorName)
-      : [...selectedColors, colorName];
-
-    setSelectedColors(newColors);
-    onFilterChange({
-      selectedCategory,
-      priceRange,
-      selectedSizes,
-      selectedColors: newColors,
-      sortBy: "default",
-    });
-  };
-
-  const handleClearAll = () => {
-    setSelectedCategory(null);
-    setPriceRange([0, 10000]);
-    setSelectedSizes([]);
-    setSelectedColors([]);
-    onFilterChange({
-      selectedCategory: null,
-      priceRange: [0, 10000],
-      selectedSizes: [],
-      selectedColors: [],
-      sortBy: "default",
-    });
-  };
-
-  const colors = [
-    { name: "Gray", hex: "#808080" },
-    { name: "Pink", hex: "#FFC0CB" },
-    { name: "Black", hex: "#000000" },
-    { name: "Green", hex: "#008000" },
-    { name: "Cyan", hex: "#00FFFF" },
-    { name: "White", hex: "#FFFFFF", border: true },
-    { name: "Red", hex: "#FF0000" },
-  ];
-
-  const sizes = ["XL", "XXL"];
+  if (failed) return <span className="text-base font-bold text-dark">{name}</span>;
 
   return (
-    <div className="space-y-6">
-      {/* Filters Header */}
+    // eslint-disable-next-line @next/next/no-img-element
+    <img
+      alt={name}
+      className="h-6 w-auto max-w-24 object-contain"
+      src={`/images/brands/${name.toLowerCase()}.svg`}
+      ref={(el) => {
+        if (el?.complete && !el.naturalWidth) setFailed(true);
+      }}
+      onError={() => setFailed(true)}
+    />
+  );
+}
+
+const card = "rounded-xl border border-gray-3 bg-white p-4";
+const heading = "mb-3 text-sm font-bold uppercase tracking-wide text-dark";
+
+export default function ShopSidebar({
+  categories,
+  products,
+  filters,
+  priceLimit,
+  onFilterChange,
+}: Props) {
+  const update = (change: Partial<FilterState>) =>
+    onFilterChange({ ...filters, ...change });
+
+  const toggleBrand = (brand: string) =>
+    update({
+      selectedBrands: filters.selectedBrands.includes(brand)
+        ? filters.selectedBrands.filter((b) => b !== brand)
+        : [...filters.selectedBrands, brand],
+    });
+
+  return (
+    <div className="space-y-4">
       <div className="flex items-center justify-between">
-        <h3 className="text-lg font-semibold text-dark-6">Filters:</h3>
+        <h3 className="text-lg font-bold text-dark">Filters</h3>
         <button
-          className="text-sm text-green-bright hover:underline"
-          onClick={handleClearAll}
+          className="rounded-lg border border-dark px-3 py-1.5 text-sm font-semibold text-dark hover:bg-dark hover:text-white"
+          type="button"
+          onClick={() =>
+            onFilterChange({ selectedCategory: null, selectedBrands: [], maxPrice: priceLimit })
+          }
         >
-          Clean All
+          Clear all
         </button>
       </div>
 
-      {/* Category Filter */}
-      <div className="border-t border-gray-3 pt-6">
-        <button
-          className="flex items-center justify-between w-full mb-4"
-          onClick={() => toggleSection("category")}
-        >
-          <h4 className="text-base font-semibold text-dark-6">Category</h4>
-          <svg
-            className={`w-5 h-5 transition-transform ${
-              expandedSections.category ? "rotate-180" : ""
-            }`}
-            fill="none"
-            stroke="currentColor"
-            viewBox="0 0 24 24"
-          >
-            <path
-              d="M19 9l-7 7-7-7"
-              strokeLinecap="round"
-              strokeLinejoin="round"
-              strokeWidth={2}
-            />
-          </svg>
-        </button>
+      <section className={card}>
+        <h4 className={heading}>Brand</h4>
+        <div className="space-y-2">
+          {BRANDS.map((name) => {
+            const slug = name.toLowerCase();
+            const active = filters.selectedBrands.includes(slug);
+            const count = products.filter((p) => brandOf(p) === slug).length;
 
-        {expandedSections.category && (
-          <ul className="space-y-6">
-            {categories.map((category) => {
-              const categorySlug = String(category.slug);
-
-              return (
-                <li key={category.id}>
-                  <button
-                    className={`flex items-center justify-between text-sm w-full text-left transition ${
-                      selectedCategory === categorySlug
-                        ? "text-green-bright font-semibold"
-                        : "text-dark-4 hover:text-green-bright"
-                    }`}
-                    onClick={() => handleCategoryClick(categorySlug)}
-                  >
-                    <span>{category.title}</span>
-                  </button>
-                </li>
-              );
-            })}
-          </ul>
-        )}
-      </div>
-
-      {/* Size Filter */}
-      <div className="border-t border-gray-3 pt-6">
-        <button
-          className="flex items-center justify-between w-full mb-4"
-          onClick={() => toggleSection("size")}
-        >
-          <h4 className="text-base font-semibold text-dark-6">Size</h4>
-          <svg
-            className={`w-5 h-5 transition-transform ${
-              expandedSections.size ? "rotate-180" : ""
-            }`}
-            fill="none"
-            stroke="currentColor"
-            viewBox="0 0 24 24"
-          >
-            <path
-              d="M19 9l-7 7-7-7"
-              strokeLinecap="round"
-              strokeLinejoin="round"
-              strokeWidth={2}
-            />
-          </svg>
-        </button>
-
-        {expandedSections.size && (
-          <div className="flex gap-2">
-            {sizes.map((size) => (
+            return (
               <button
-                key={size}
-                className={`px-4 py-2 text-sm border rounded-lg transition ${
-                  selectedSizes.includes(size)
-                    ? "border-blue text-blue bg-blue/5"
-                    : "border-gray-3 hover:border-blue hover:text-blue"
+                key={slug}
+                aria-pressed={active}
+                className={`flex w-full items-center justify-between rounded-lg border-2 bg-white px-3 py-3 transition ${
+                  active ? "border-dark shadow-md" : "border-gray-3 hover:border-dark-3"
                 }`}
-                onClick={() => handleSizeToggle(size)}
+                type="button"
+                onClick={() => toggleBrand(slug)}
               >
-                {size}
+                <BrandLogo name={name} />
+                <span
+                  className={`rounded-full px-2 py-0.5 text-xs font-bold ${
+                    active ? "bg-dark text-white" : "bg-gray-3 text-dark"
+                  }`}
+                >
+                  {active ? "✓ " : ""}
+                  {count}
+                </span>
               </button>
-            ))}
-          </div>
-        )}
-      </div>
+            );
+          })}
+        </div>
+      </section>
 
-      {/* Colors Filter */}
-      <div className="border-t border-gray-3 pt-6">
-        <button
-          className="flex items-center justify-between w-full mb-4"
-          onClick={() => toggleSection("colors")}
-        >
-          <h4 className="text-base font-semibold text-dark">Colors</h4>
-          <svg
-            className={`w-5 h-5 transition-transform ${
-              expandedSections.colors ? "rotate-180" : ""
-            }`}
-            fill="none"
-            stroke="currentColor"
-            viewBox="0 0 24 24"
-          >
-            <path
-              d="M19 9l-7 7-7-7"
-              strokeLinecap="round"
-              strokeLinejoin="round"
-              strokeWidth={2}
-            />
-          </svg>
-        </button>
+      <section className={card}>
+        <h4 className={heading}>Category</h4>
+        <ul className="space-y-1">
+          {categories.map((category) => {
+            const slug = String(category.slug);
+            const active = filters.selectedCategory === slug;
+            const count = products.filter((p) => String(p.category?.slug) === slug).length;
 
-        {expandedSections.colors && (
-          <div className="flex flex-wrap gap-2">
-            {colors.map((color) => (
-              <button
-                key={color.name}
-                className={`w-7 h-7 rounded-full border-2 transition ${
-                  selectedColors.includes(color.name)
-                    ? "border-green-bright ring-2 ring-green-bright ring-offset-2"
-                    : color.border
-                      ? "border-gray-3 hover:border-green-bright"
-                      : "border-transparent hover:border-green-bright"
-                }`}
-                style={{ backgroundColor: color.hex }}
-                title={color.name}
-                onClick={() => handleColorToggle(color.name)}
-              />
-            ))}
-          </div>
-        )}
-      </div>
+            if (!count && !active) return null;
 
-      {/* Price Range Filter */}
-      <div className="border-t border-gray-3 pt-6">
-        <button
-          className="flex items-center justify-between w-full mb-4"
-          onClick={() => toggleSection("price")}
-        >
-          <h4 className="text-base font-semibold text-dark">Price</h4>
-          <svg
-            className={`w-5 h-5 transition-transform ${
-              expandedSections.price ? "rotate-180" : ""
-            }`}
-            fill="none"
-            stroke="currentColor"
-            viewBox="0 0 24 24"
-          >
-            <path
-              d="M19 9l-7 7-7-7"
-              strokeLinecap="round"
-              strokeLinejoin="round"
-              strokeWidth={2}
-            />
-          </svg>
-        </button>
+            return (
+              <li key={category.id}>
+                <button
+                  aria-pressed={active}
+                  className={`flex w-full items-center justify-between rounded-lg px-3 py-2 text-left text-sm font-medium transition ${
+                    active ? "bg-dark text-white" : "text-dark hover:bg-gray-3"
+                  }`}
+                  type="button"
+                  onClick={() => update({ selectedCategory: active ? null : slug })}
+                >
+                  <span>{category.title}</span>
+                  <span className={active ? "text-white" : "text-dark-3"}>{count}</span>
+                </button>
+              </li>
+            );
+          })}
+        </ul>
+      </section>
 
-        {expandedSections.price && (
-          <div>
-            <div className="flex items-center justify-between mb-4">
-              <span className="text-sm text-dark-4">{priceRange[0]}</span>
-              <span className="text-sm text-dark-4">{priceRange[1]}</span>
-            </div>
-
-            <div className="relative">
-              <input
-                className="w-full h-2 bg-gray-3 rounded-lg appearance-none cursor-pointer accent-green-bright"
-                max="10000"
-                min="0"
-                type="range"
-                value={priceRange[1]}
-                onChange={(e) => handlePriceChange(parseInt(e.target.value))}
-              />
-            </div>
-          </div>
-        )}
-      </div>
+      <section className={card}>
+        <h4 className={heading}>Max price</h4>
+        <p className="mb-3 text-base font-bold text-dark">
+          KES {filters.maxPrice.toLocaleString("en-US")}
+        </p>
+        <input
+          aria-label="Maximum price"
+          className="w-full cursor-pointer accent-dark"
+          max={priceLimit}
+          min={0}
+          step={50}
+          type="range"
+          value={filters.maxPrice}
+          onChange={(e) => update({ maxPrice: Number(e.target.value) })}
+        />
+      </section>
     </div>
   );
 }

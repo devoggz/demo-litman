@@ -2,13 +2,14 @@
 import { useState } from "react";
 
 import ProductItem from "@/components/Common/ProductItem";
-import ShopSidebar, { FilterState } from "@/components/Shop/ShopSidebar";
+import ShopSidebar, { brandOf, FilterState } from "@/components/Shop/ShopSidebar";
 import { Product } from "@/types/product";
 import { Category } from "@/types/category";
 
 type Props = {
   initialProducts: Product[];
   categories: Category[];
+  initialCategory?: string | null;
 };
 
 const PRODUCTS_PER_PAGE = 9;
@@ -16,66 +17,32 @@ const PRODUCTS_PER_PAGE = 9;
 export default function ShopWithSidebarClient({
   initialProducts,
   categories,
+  initialCategory = null,
 }: Props) {
+  const priceLimit =
+    Math.ceil(Math.max(500, ...initialProducts.map((p) => p.price)) / 500) * 500;
   const [currentPage, setCurrentPage] = useState(1);
-  const [filteredProducts, setFilteredProducts] = useState<Product[]>(
-    // Sort by price (highest to lowest) by default
-    [...initialProducts].sort((a, b) => b.price - a.price),
-  );
-  const [sortBy] = useState<"default" | "price-asc" | "price-desc">(
-    "price-desc",
-  );
+  const [filters, setFilters] = useState<FilterState>({
+    selectedCategory: initialCategory,
+    selectedBrands: [],
+    maxPrice: priceLimit,
+  });
 
-  const handleFilterChange = (filters: FilterState) => {
-    let filtered = [...initialProducts];
+  // Highest price first
+  const filteredProducts = initialProducts
+    .filter(
+      (p) =>
+        (!filters.selectedCategory ||
+          String(p.category?.slug) === filters.selectedCategory) &&
+        (!filters.selectedBrands.length ||
+          filters.selectedBrands.includes(brandOf(p))) &&
+        p.price <= filters.maxPrice,
+    )
+    .sort((a, b) => b.price - a.price);
 
-    // Filter by category
-    if (filters.selectedCategory) {
-      filtered = filtered.filter((product) => {
-        const productSlug = product.category?.slug
-          ? String(product.category.slug)
-          : "";
-
-        return productSlug === filters.selectedCategory;
-      });
-    }
-
-    // Filter by price range
-    filtered = filtered.filter(
-      (product) =>
-        product.price >= filters.priceRange[0] &&
-        product.price <= filters.priceRange[1],
-    );
-
-    // Filter by sizes (if your products have size data)
-    if (filters.selectedSizes.length > 0) {
-      filtered = filtered.filter((product) =>
-        product.productVariants?.some((variant) =>
-          filters.selectedSizes.includes(variant.size || ""),
-        ),
-      );
-    }
-
-    // Filter by colors (if your products have color data)
-    if (filters.selectedColors.length > 0) {
-      filtered = filtered.filter((product) =>
-        product.productVariants?.some((variant) =>
-          filters.selectedColors.some(
-            (color) => variant.color?.toLowerCase() === color.toLowerCase(),
-          ),
-        ),
-      );
-    }
-
-    // Apply current sorting
-    if (sortBy === "price-asc") {
-      filtered.sort((a, b) => a.price - b.price);
-    } else if (sortBy === "price-desc") {
-      filtered.sort((a, b) => b.price - a.price);
-    }
-
-    setFilteredProducts(filtered);
-    setCurrentPage(1); // Reset to first page when filters change
+  const handleFilterChange = (next: FilterState) => {
+    setFilters(next);
+    setCurrentPage(1);
   };
 
   // Calculate pagination
@@ -133,7 +100,9 @@ export default function ShopWithSidebarClient({
       <aside className="lg:col-span-3">
         <ShopSidebar
           categories={categories}
-          totalProducts={initialProducts.length}
+          products={initialProducts}
+          filters={filters}
+          priceLimit={priceLimit}
           onFilterChange={handleFilterChange}
         />
       </aside>
