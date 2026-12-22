@@ -48,13 +48,13 @@
   --color-gray-7: #374151;
   --color-gray: #f3f5f6;
 
-  --color-blue: #3c50e0;
-  --color-blue-dark: #1c3fb7;
-  --color-blue-light: #5475e5;
-  --color-blue-light-2: #8099ec;
-  --color-blue-light-3: #adbcf2;
-  --color-blue-light-4: #c3cef6;
-  --color-blue-light-5: #e1e8ff;
+  --color-blue: #0df205;
+  --color-blue-dark: #0df205;
+  --color-blue-light: #0df205;
+  --color-blue-light-2: #0df205;
+  --color-blue-light-3: #0df205;
+  --color-blue-light-4: #0df205;
+  --color-blue-light-5: #0df205;
 
   --color-red-50: #fef3f2;
   --color-red-500: #d92d20;
@@ -71,15 +71,15 @@
 
   --color-success-50: #ecfdf3;
   --color-success-500: #039855;
-  --color-green: #22ad5c;
-  --color-green-bright: #12d807;
-  --color-green-dark: #1a8245;
-  --color-green-light: #2cd673;
-  --color-green-light-2: #57de8f;
-  --color-green-light-3: #82e6ac;
-  --color-green-light-4: #acefc8;
-  --color-green-light-5: #c2f3d6;
-  --color-green-light-6: #daf8e6;
+  --color-green: #0df205;
+  --color-green-bright: #0df205;
+  --color-green-dark: #0df205;
+  --color-green-light: #0df205;
+  --color-green-light-2: #0df205;
+  --color-green-light-3: #0df205;
+  --color-green-light-4: #0df205;
+  --color-green-light-5: #0df205;
+  --color-green-light-6: #0df205;
 
   --color-yellow-50: #fffaeb;
   --color-yellow-500: #dc6803;
@@ -91,8 +91,8 @@
   --color-yellow-light-2: #fef3c7;
   --color-yellow-light-4: #fffbeb;
 
-  --color-teal: #02aaa4;
-  --color-teal-dark: #06a09b;
+  --color-teal: #0df205;
+  --color-teal-dark: #0df205;
 
   --color-orange: #f27430;
   --color-orange-dark: #e1580e;
@@ -572,23 +572,52 @@ input[type="search"]::-webkit-search-results-decoration {
 }
 
 /* dark mode */
-.dark { color-scheme: dark; }
-.dark body { background: #0a0f0c; color: #c9d3cc; }
-.dark .bg-white { background-color: #121a15; }
-.dark .bg-gray, .dark .bg-gray-1, .dark .bg-gray-2, .dark .bg-gray-3, .dark .bg-meta { background-color: #1a241d; }
-.dark .bg-dark { background-color: #26382c; }
-.dark .text-dark, .dark .text-brand-black:not(.bg-brand-neon) { color: #eef4f0; }
-.dark .text-dark-2, .dark .text-dark-3, .dark .text-dark-4, .dark .text-body, .dark .text-gray-6, .dark .text-gray-7 { color: #a9b6ad; }
-.dark .hover\:text-brand-neon:hover:not(.bg-brand-neon) { color: #0df205; }
-.dark .hover\:bg-gray-3:hover { background-color: #26382c; }
-.dark .border-gray-3, .dark .border-gray-4 { border-color: #2b3a30; }
-.dark .border-dark { border-color: #0df205; }
-.dark input, .dark select, .dark textarea { background-color: #121a15; color: #eef4f0; }
-.dark header form input { background-color: transparent; }
-.dark header img[alt="Logo"] { background: #fff; border-radius: 8px; padding: 4px; }
-
+/* Brand only: neon, black, white (neutrals are black/white mixes) */
+:root {
+  --color-page: #ffffff;
+  --color-card: color-mix(in srgb, #040d08 4%, #ffffff);
+  --color-soft: color-mix(in srgb, #040d08 8%, #ffffff);
+  --color-line: color-mix(in srgb, #040d08 14%, #ffffff);
+  --color-ink: #040d08;
+  --color-muted: color-mix(in srgb, #040d08 68%, #ffffff);
+  --color-accent: #040d08; /* neon text is unreadable on white */
+}
+.dark {
+  color-scheme: dark;
+  --color-page: #040d08;
+  --color-card: color-mix(in srgb, #ffffff 6%, #040d08);
+  --color-soft: color-mix(in srgb, #ffffff 11%, #040d08);
+  --color-line: color-mix(in srgb, #ffffff 14%, #040d08);
+  --color-ink: #ffffff;
+  --color-muted: color-mix(in srgb, #ffffff 72%, #040d08);
+  --color-accent: #0df205;
+}
+/* legacy tokens now follow the theme */
+:root, .dark {
+  --color-dark: var(--color-ink);
+  --color-darkLight: var(--color-ink);
+  --color-dark-2: var(--color-muted);
+  --color-dark-3: var(--color-muted);
+  --color-dark-4: var(--color-muted);
+  --color-body: var(--color-muted);
+  --color-gray: var(--color-card);
+  --color-meta: var(--color-card);
+  --color-gray-1: var(--color-card);
+  --color-gray-2: var(--color-soft);
+  --color-gray-3: var(--color-line);
+  --color-gray-4: var(--color-line);
+  --color-gray-5: var(--color-muted);
+  --color-gray-6: var(--color-muted);
+  --color-gray-7: var(--color-muted);
+}
+body { background: var(--color-page); color: var(--color-ink); }
+.bg-white { background-color: var(--color-page); }
+.text-dark-6, .text-brand-black:not(.bg-brand-neon):not(.bg-green-bright) { color: var(--color-ink); }
+.fill-dark-6 { fill: var(--color-accent); }
+.bg-dark, .bg-dark.text-white, .hover\:bg-dark:hover, .hover\:bg-dark-6:hover { background-color: #0df205; color: #040d08; }
+input, select, textarea { background-color: var(--color-card); color: var(--color-ink); }
+header form input, header form select { background-color: transparent; }
+option { background-color: var(--color-page); color: var(--color-ink); }
 .header-search input:focus, .header-search select:focus { outline: none; box-shadow: none; }
 .header-search select:focus-visible { text-decoration: underline; }
-.dark .header-search select { background-color: transparent; }
-.dark .header-search:focus-within { border-color: #0df205; }
-.dark .header-search option { background-color: #121a15; color: #eef4f0; }
+.header-search:focus-within { border-color: #0df205; }

@@ -34,7 +34,7 @@ export default function FooterSocials() {
       {socials.map((social) => (
         <Link
           key={social.id}
-          className="flex ease-out duration-200 hover:text-blue"
+          className="flex ease-out duration-200 hover:text-accent"
           href={social.href}
         >
           <span className="sr-only">{social.name} link</span>

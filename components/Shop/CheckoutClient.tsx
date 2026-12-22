@@ -64,7 +64,7 @@ export default function CheckoutClient() {
             Add some items to your cart to checkout
           </p>
           <button
-            className="px-6 py-3 bg-blue text-white rounded-lg hover:bg-blue-dark transition"
+            className="px-6 py-3 bg-brand-neon text-brand-black rounded-lg hover:bg-brand-neon transition"
             onClick={() => router.push("/shop-with-sidebar")}
           >
             Continue Shopping
@@ -146,7 +146,7 @@ export default function CheckoutClient() {
               <button
                 className={`w-full text-left mb-4 p-4 border-2 rounded-lg transition ${
                   paymentMethod === "mpesa"
-                    ? "border-blue bg-blue/5"
+                    ? "border-brand-neon bg-brand-neon/5"
                     : "border-gray-3 hover:border-gray-4"
                 }`}
                 type="button"
@@ -184,7 +184,7 @@ export default function CheckoutClient() {
               <button
                 className={`w-full text-left p-4 border-2 rounded-lg transition ${
                   paymentMethod === "card"
-                    ? "border-blue bg-blue/5"
+                    ? "border-brand-neon bg-brand-neon/5"
                     : "border-gray-3 hover:border-gray-4"
                 }`}
                 type="button"
@@ -237,7 +237,7 @@ export default function CheckoutClient() {
             </div>
 
             <button
-              className="w-full py-4 bg-blue text-white font-semibold rounded-lg disabled:opacity-50"
+              className="w-full py-4 bg-brand-neon text-brand-black font-semibold rounded-lg disabled:opacity-50"
               disabled={isProcessing}
               type="submit"
             >

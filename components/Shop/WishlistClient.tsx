@@ -85,12 +85,12 @@ export default function WishlistClient() {
 
               <div className="flex-1">
                 <Link href={`/product/${item.slug}`}>
-                  <h3 className="font-semibold text-dark line-clamp-2 hover:text-blue transition">
+                  <h3 className="font-semibold text-dark line-clamp-2 hover:text-accent transition">
                     {item.title}
                   </h3>
                 </Link>
 
-                <p className="text-blue font-bold mt-2">
+                <p className="text-accent font-bold mt-2">
                   {formatPrice(item.price)}
                 </p>
               </div>

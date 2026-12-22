@@ -103,7 +103,7 @@ export default function ShopSidebar({
                 </span>
                 <span
                   className={`rounded-full px-2 py-0.5 text-xs font-bold ${
-                    active ? "bg-dark text-white" : "bg-gray-3 text-dark"
+                    active ? "bg-brand-neon text-brand-black" : "bg-gray-3 text-dark"
                   }`}
                 >
                   {active ? "✓ " : ""}
@@ -130,13 +130,13 @@ export default function ShopSidebar({
                 <button
                   aria-pressed={active}
                   className={`flex w-full items-center justify-between rounded-lg px-3 py-2 text-left text-sm font-medium transition ${
-                    active ? "bg-dark text-white" : "text-dark hover:bg-gray-3"
+                    active ? "bg-brand-neon text-brand-black" : "text-dark hover:bg-gray-3"
                   }`}
                   type="button"
                   onClick={() => update({ selectedCategory: active ? null : slug })}
                 >
                   <span>{category.title}</span>
-                  <span className={active ? "text-white" : "text-dark-3"}>{count}</span>
+                  <span className={active ? "text-brand-black" : "text-dark-3"}>{count}</span>
                 </button>
               </li>
             );
@@ -151,7 +151,7 @@ export default function ShopSidebar({
         </p>
         <input
           aria-label="Maximum price"
-          className="w-full cursor-pointer accent-dark"
+          className="w-full cursor-pointer accent-brand-neon"
           max={priceLimit}
           min={0}
           step={50}

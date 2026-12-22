@@ -26,7 +26,7 @@ export default function SmallPromoBanner({
 }: SmallPromoBannerProps) {
   return (
     <div
-      className={`relative z-1 overflow-hidden rounded-2xl bg-dark-6 py-10 xl:py-16 px-4 sm:px-7.5 xl:px-10`}
+      className={`relative z-1 overflow-hidden rounded-2xl bg-card py-10 xl:py-16 px-4 sm:px-7.5 xl:px-10`}
       style={{
         backgroundBlendMode: "soft-light",
         backgroundImage: `url('/images/hero/pattern.svg')`,
@@ -34,23 +34,23 @@ export default function SmallPromoBanner({
       }}
     >
       <div className={`${rightAlign ? "text-right" : ""}`}>
-        <span className="block text-lg text-meta-4 mb-1.5">{subtitle}</span>
-        <h2 className="font-bold text-xl lg:text-heading-4 text-green-bright mb-2.5">
+        <span className="block text-lg text-muted mb-1.5">{subtitle}</span>
+        <h2 className="font-bold text-xl lg:text-heading-4 text-accent mb-2.5">
           {title}
         </h2>
         {description ? (
           <p
-            className={`max-w-[285px] text-meta-4 text-custom-sm mb-2.5 ${
+            className={`max-w-[285px] text-muted text-custom-sm mb-2.5 ${
               rightAlign ? "ml-auto" : ""
             }`}
           >
             {description}
           </p>
         ) : (
-          <p className="text-lg font-medium text-green-bright">{discount}</p>
+          <p className="text-lg font-medium text-accent">{discount}</p>
         )}
         <Link
-          className={`inline-flex font-medium text-custom-sm text-white bg-green-bright hover:bg-green-bright/80 py-3 px-7 rounded-lg ease-out duration-200 mt-7.5`}
+          className={`inline-flex font-medium text-custom-sm text-brand-black bg-green-bright hover:bg-brand-neon py-3 px-7 rounded-lg ease-out duration-200 mt-7.5`}
           href={link}
         >
           {buttonText}

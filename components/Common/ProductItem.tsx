@@ -120,7 +120,7 @@ const ProductItem = ({ item, bgClr = "[#F6F7FB]" }: Props) => {
                 Out of Stock
               </span>
             ) : item?.discountedPrice && item?.discountedPrice > 0 ? (
-              <span className="rounded-full bg-green-bright px-2 py-1 text-xs font-medium text-white">
+              <span className="rounded-full bg-green-bright px-2 py-1 text-xs font-medium text-brand-black">
                 {calculateDiscountPercentage(item.discountedPrice, item.price)}%
                 OFF
               </span>

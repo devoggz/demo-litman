@@ -28,7 +28,7 @@ export default function FooterBottom() {
   const year = new Date().getFullYear();
 
   return (
-    <div className="py-5 xl:py-7.5 border-t border-gray-5">
+    <div className="py-5 xl:py-7.5 border-t border-line bg-card">
       <div className="px-4 mx-auto max-w-7xl sm:px-8 xl:px-0">
         <div className="flex flex-wrap items-center justify-between gap-5">
           <p className="text-sm font-normal text-dark-6">

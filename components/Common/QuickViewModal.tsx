@@ -207,7 +207,7 @@ const QuickViewModal = () => {
                 <div className="max-w-[445px] w-full">
                   {product.discountedPrice &&
                     product.discountedPrice < product.price && (
-                      <span className="inline-block text-custom-xs uppercase rounded-full font-medium text-white py-1 px-3 bg-green-bright mb-6.5">
+                      <span className="inline-block text-custom-xs uppercase rounded-full font-medium text-brand-black py-1 px-3 bg-green-bright mb-6.5">
                         sale{" "}
                         {Math.round(
                           ((product.price - product.discountedPrice) /
@@ -309,7 +309,7 @@ const QuickViewModal = () => {
 
                   <div className="flex flex-wrap items-center gap-4">
                     <button
-                      className="inline-flex py-3 font-medium text-white duration-200 ease-out rounded-lg bg-green-bright px-7 hover:bg-green-bright/80"
+                      className="inline-flex py-3 font-medium text-brand-black duration-200 ease-out rounded-lg bg-green-bright px-7 hover:bg-green-bright/80"
                       disabled={quantity < 1 || product.quantity < 1}
                       onClick={handleAddToCart}
                     >

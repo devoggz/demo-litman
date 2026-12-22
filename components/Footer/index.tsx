@@ -14,7 +14,7 @@ import { CallIcon, EmailIcon, MapIcon } from "@/app/assets/icons";
 
 const Footer = () => {
   return (
-    <footer className="overflow-hidden border-t border-gray-3">
+    <footer className="overflow-hidden bg-card">
       <div className="px-4 mx-auto max-w-7xl sm:px-8 xl:px-0">
         {/* <!-- footer menu start --> */}
         <div className="flex flex-wrap xl:flex-nowrap gap-10 xl:gap-19 xl:justify-between pt-17.5 xl:pt-22.5 pb-10 xl:pb-20">

@@ -89,7 +89,7 @@ const SingleItem = ({ item }: { item: Product }) => {
   return (
     <div className="group">
       <div
-        className="relative overflow-hidden rounded-xl bg-[#F6F7FB] min-h-[403px]"
+        className="relative overflow-hidden rounded-xl bg-card min-h-[403px]"
         style={{
           backgroundBlendMode: "multiply",
           backgroundImage: `url('/images/hero/pattern.svg')`,

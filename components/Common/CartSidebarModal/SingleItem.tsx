@@ -26,7 +26,7 @@ const SingleItem = ({ item }: any) => {
         </div>
 
         <div>
-          <h3 className="mb-1 text-base font-medium duration-200 ease-out text-dark hover:text-blue">
+          <h3 className="mb-1 text-base font-medium duration-200 ease-out text-dark hover:text-accent">
             <button className="text-start" onClick={handleProductClick}>
               {item.name} ({item.quantity})
             </button>

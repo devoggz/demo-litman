@@ -20,7 +20,7 @@ export default function LargePromoBanner({
 }: LargePromoBannerProps) {
   return (
     <div
-      className="relative hidden lg:block  z-1 overflow-hidden rounded-2xl bg-dark-6 py-12.5 lg:py-17.5 xl:py-22.5 px-4 sm:px-7.5 lg:px-14 xl:px-19 mb-7.5"
+      className="relative hidden lg:block  z-1 overflow-hidden rounded-2xl bg-card py-12.5 lg:py-17.5 xl:py-22.5 px-4 sm:px-7.5 lg:px-14 xl:px-19 mb-7.5"
       style={{
         backgroundBlendMode: "soft-light",
         backgroundImage: `url('/images/hero/pattern.svg')`,
@@ -28,15 +28,15 @@ export default function LargePromoBanner({
       }}
     >
       <div className="max-w-[550px] w-full">
-        <span className="block mb-3 text-xl font-medium text-meta-4">
+        <span className="block mb-3 text-xl font-medium text-muted">
           {subtitle}
         </span>
-        <h2 className="mb-5 text-xl font-semibold lg:text-heading-4 xl:text-heading-3 text-green-bright">
+        <h2 className="mb-5 text-xl font-semibold lg:text-heading-4 xl:text-heading-3 text-accent">
           {title}
         </h2>
-        <p className="text-meta-4">{description}</p>
+        <p className="text-muted">{description}</p>
         <Link
-          className="inline-flex font-medium text-custom-sm text-white bg-green-bright py-3 px-7 rounded-lg  ease-out duration-200 hover:bg-green-bright/80 mt-7.5"
+          className="inline-flex font-medium text-custom-sm text-brand-black bg-green-bright py-3 px-7 rounded-lg  ease-out duration-200 hover:bg-brand-neon mt-7.5"
           href={`/products/${link}`}
         >
           {buttonText}

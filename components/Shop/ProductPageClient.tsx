@@ -156,7 +156,7 @@ export default function ProductPageClient({ product }: ProductPageClientProps) {
               />
 
               {product.discountedPrice && (
-                <span className="absolute top-4 right-4 px-3 py-1.5 text-sm font-medium text-white rounded-full bg-green-bright">
+                <span className="absolute top-4 right-4 px-3 py-1.5 text-sm font-medium text-brand-black rounded-full bg-green-bright">
                   {calculateDiscountPercentage(
                     product.discountedPrice,
                     product.price,
@@ -261,7 +261,7 @@ export default function ProductPageClient({ product }: ProductPageClientProps) {
                         aria-label={`Select ${variant.color} color`}
                         className={`w-8 h-8 rounded-full border-2 ${
                           selectedVariant.color === variant.color
-                            ? "border-blue ring-2 ring-blue ring-offset-2"
+                            ? "border-brand-neon ring-2 ring-brand-neon ring-offset-2"
                             : "border-gray-3"
                         }`}
                         style={{

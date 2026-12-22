@@ -36,7 +36,7 @@ const DesktopMenu = ({ menuData, stickyMenu }: DesktopMenuProps) => {
             {menuItem.submenu ? (
               <>
                 <button
-                  className={`flex items-center gap-1 hover:text-blue font-medium ${stickyMenu ? "py-4" : "py-6"} relative text-sm font-medium ${menuItem.submenu?.some((subItem) => pathname === subItem.path) ? "text-blue" : "text-dark"}`}
+                  className={`flex items-center gap-1 hover:text-accent font-medium ${stickyMenu ? "py-4" : "py-6"} relative text-sm font-medium ${menuItem.submenu?.some((subItem) => pathname === subItem.path) ? "text-accent" : "text-dark"}`}
                 >
                   {menuItem.title}
                   <svg
@@ -68,7 +68,7 @@ const DesktopMenu = ({ menuData, stickyMenu }: DesktopMenuProps) => {
                   {menuItem.submenu.map((subItem, j) => (
                     <Link
                       key={j}
-                      className={`block px-4 py-2 text-sm font-medium rounded-lg hover:text-blue hover:bg-gray-2 ${subItem.path && pathname.split("?")[0] === subItem.path.split("?")[0] ? "text-blue" : "text-dark"}`}
+                      className={`block px-4 py-2 text-sm font-medium rounded-lg hover:text-accent hover:bg-gray-2 ${subItem.path && pathname.split("?")[0] === subItem.path.split("?")[0] ? "text-accent" : "text-dark"}`}
                       href={subItem.path || "#"}
                     >
                       {subItem.title}

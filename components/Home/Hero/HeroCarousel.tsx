@@ -33,7 +33,7 @@ const HeroCarousel = ({ sliders }: { sliders: IHeroSlider[] }) => {
       {sliders?.map((slider: IHeroSlider, key: number) => (
         <SwiperSlide key={key} className="h-full">
           <div
-            className="flex flex-col-reverse items-center justify-center bg-dark-6 h-full sm:flex-row"
+            className="flex flex-col-reverse items-center justify-center bg-card h-full sm:flex-row"
             style={{
               backgroundBlendMode: "soft-light",
               backgroundImage: `url('/images/hero/pattern.svg')`,
@@ -42,23 +42,23 @@ const HeroCarousel = ({ sliders }: { sliders: IHeroSlider[] }) => {
           >
             <div className="max-w-[396px] py-10 sm:py-8 lg:py-24.5 pl-4 z-10 sm:pl-7.5 lg:pl-8">
               <div className="flex items-center gap-4 mb-5">
-                <span className="block font-bold text-heading-3 sm:text-[58px] text-green-bright">
+                <span className="block font-bold text-heading-3 sm:text-[58px] text-accent">
                   {slider?.discountRate}%
                 </span>
-                <span className="block text-sm uppercase text-meta-4 sm:text-xl sm:leading-6">
+                <span className="block text-sm uppercase text-muted sm:text-xl sm:leading-6">
                   Sale
                   <br />
                   Off
                 </span>
               </div>
-              <h1 className="mb-3 text-xl font-semibold text-meta-5 sm:text-3xl">
+              <h1 className="mb-3 text-xl font-semibold text-muted sm:text-3xl">
                 <Link href="/shop-with-sidebar">{slider?.product?.title}</Link>
               </h1>
-              <p className="text-base text-meta-5">
+              <p className="text-base text-muted">
                 {slider?.product?.shortDescription?.slice(0, 100)}
               </p>
               <Link
-                className="inline-flex py-3 mt-10 font-medium text-white duration-200 ease-out rounded-lg text-custom-sm bg-green-bright/80 px-9 hover:bg-green-bright/50"
+                className="inline-flex py-3 mt-10 font-medium text-brand-black duration-200 ease-out rounded-lg text-custom-sm bg-brand-neon px-9 hover:bg-green-bright/50"
                 href="/shop-with-sidebar"
               >
                 Shop Now

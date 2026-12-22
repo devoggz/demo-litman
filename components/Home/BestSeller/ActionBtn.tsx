@@ -32,7 +32,7 @@ const ActionBtn = ({
           aria-label="button for quick view"
           className={`relative flex items-center justify-center w-[38px] h-[38px] border border-gray-3 rounded-lg ease-out duration-200 z-10 ${
             icon === "check-out"
-              ? "bg-green-bright text-white"
+              ? "bg-green-bright text-brand-black"
               : "text-dark-6 bg-white hover:text-white hover:bg-green-bright"
           } ${isDisabled ? "cursor-not-allowed" : ""}`}
           disabled={isDisabled}

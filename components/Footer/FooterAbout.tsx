@@ -31,7 +31,7 @@ export default function FooterAbout() {
         {aboutData.map((item) => (
           <li key={item.id} className="flex gap-4.5">
             <span className="shrink-0">
-              <item.icon className="fill-blue" height={24} width={24} />
+              <item.icon className="fill-accent" height={24} width={24} />
             </span>
             {item.text}
           </li>

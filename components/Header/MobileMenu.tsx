@@ -116,7 +116,7 @@ const MobileMenu = ({
                     {menuItem.submenu ? (
                       <div>
                         <button
-                          className="flex items-center justify-between w-full px-4 py-3 text-sm text-gray-800 rounded-lg hover:text-blue text-dark hover:bg-gray-2"
+                          className="flex items-center justify-between w-full px-4 py-3 text-sm text-gray-800 rounded-lg hover:text-accent text-dark hover:bg-gray-2"
                           type="button"
                           onClick={() => toggleSubmenu(i)}
                         >
@@ -149,7 +149,7 @@ const MobileMenu = ({
                             {menuItem.submenu.map((subItem, j) => (
                               <Link
                                 key={j}
-                                className="block px-4 py-3 text-sm rounded-lg hover:bg-gray-2 text-dark border-gray-3 hover:text-blue"
+                                className="block px-4 py-3 text-sm rounded-lg hover:bg-gray-2 text-dark border-gray-3 hover:text-accent"
                                 href={subItem.path || "#"}
                                 onClick={onClose}
                               >
@@ -161,7 +161,7 @@ const MobileMenu = ({
                       </div>
                     ) : (
                       <Link
-                        className="block px-4 py-3 text-sm font-medium rounded-lg hover:text-blue text-dark hover:bg-gray-2"
+                        className="block px-4 py-3 text-sm font-medium rounded-lg hover:text-accent text-dark hover:bg-gray-2"
                         href={menuItem.path || "#"}
                         onClick={onClose}
                       >
@@ -178,14 +178,14 @@ const MobileMenu = ({
           <div className="p-4 border-t border-gray-3">
             <div className="flex items-center gap-3">
               <Link
-                className="flex items-center text-sm font-medium text-blue-600 hover:text-blue-800"
+                className="flex items-center text-sm font-medium text-accent hover:text-accent"
                 href="/"
                 onClick={onClose}
               >
                 Sign In
               </Link>
               <Link
-                className="flex items-center text-sm font-medium text-blue-600 hover:text-blue-800"
+                className="flex items-center text-sm font-medium text-accent hover:text-accent"
                 href="/"
                 onClick={onClose}
               >

@@ -49,14 +49,14 @@ const Breadcrumb = ({
                       {isLast ? (
                         <span
                           aria-current="page"
-                          className="font-medium text-custom-sm text-blue"
+                          className="font-medium text-custom-sm text-accent"
                         >
                           {item.label}
                         </span>
                       ) : (
                         <>
                           <Link
-                            className="text-gray-600 transition-colors text-custom-sm hover:text-blue"
+                            className="text-gray-600 transition-colors text-custom-sm hover:text-accent"
                             href={item.href}
                           >
                             {item.label}
@@ -115,14 +115,14 @@ export const AdminBreadcrumb = ({
                       {isLast ? (
                         <span
                           aria-current="page"
-                          className="font-medium text-custom-sm text-blue"
+                          className="font-medium text-custom-sm text-accent"
                         >
                           {item.label}
                         </span>
                       ) : (
                         <>
                           <Link
-                            className="text-gray-600 transition-colors text-custom-sm hover:text-blue"
+                            className="text-gray-600 transition-colors text-custom-sm hover:text-accent"
                             href={item.href}
                           >
                             {item.label}

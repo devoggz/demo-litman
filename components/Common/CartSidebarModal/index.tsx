@@ -103,7 +103,7 @@ const CartSidebarModal = () => {
             </Link>
 
             <button
-              className="flex justify-center w-full px-6 py-3 text-base font-medium text-white duration-200 ease-out rounded-lg bg-green-bright hover:bg-green-dark"
+              className="flex justify-center w-full px-6 py-3 text-base font-medium text-brand-black duration-200 ease-out rounded-lg bg-green-bright hover:bg-green-dark"
               onClick={() => handleCheckout()}
             >
               Checkout

@@ -134,7 +134,7 @@ export default function ShopWithSidebarClient({
         {/*                e.target.value as "default" | "price-asc" | "price-desc"*/}
         {/*            )*/}
         {/*        }*/}
-        {/*        className="px-4 py-2 border border-gray-3 rounded-lg text-sm focus:outline-none focus:border-blue"*/}
+        {/*        className="px-4 py-2 border border-gray-3 rounded-lg text-sm focus:outline-none focus:border-brand-neon"*/}
         {/*    >*/}
         {/*        <option value="price-desc">Price: High to Low</option>*/}
         {/*        <option value="price-asc">Price: Low to High</option>*/}
@@ -184,7 +184,7 @@ export default function ShopWithSidebarClient({
                   key={page}
                   className={`px-4 py-2 rounded-lg transition ${
                     currentPage === page
-                      ? "bg-blue text-white"
+                      ? "bg-brand-neon text-brand-black"
                       : "border border-gray-3 hover:bg-gray-1"
                   }`}
                   onClick={() => handlePageChange(page as number)}
