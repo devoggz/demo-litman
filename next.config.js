@@ -6,6 +6,8 @@ const nextConfig = {
   },
   images: {
     remotePatterns: [
+      { protocol: "https", hostname: "upload.wikimedia.org" },
+      { protocol: "https", hostname: "fdn2.gsmarena.com" },
       { protocol: "https", hostname: "cdn-img.oraimo.com" },
       { protocol: "https", hostname: "placehold.co" },
       {
