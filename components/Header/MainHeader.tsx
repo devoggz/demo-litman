@@ -159,7 +159,7 @@ const MainHeader = ({ headerData }: { headerData?: HeaderSetting | null }) => {
     <>
       <header className="fixed left-0 top-0 z-50 w-full bg-card shadow-sm">
         <div className="hidden bg-brand-black text-white lg:block">
-          <div className="mx-auto flex h-8 max-w-7xl items-center justify-between px-4 text-xs font-medium sm:px-8 xl:px-1">
+          <div className="flex h-8 w-full items-center justify-between px-4 text-xs font-medium sm:px-6">
             <p>{headerData?.headerText || "Free delivery around Kakamega"}</p>
             <a
               className="text-brand-neon hover:underline"
@@ -170,7 +170,7 @@ const MainHeader = ({ headerData }: { headerData?: HeaderSetting | null }) => {
           </div>
         </div>
 
-        <div className="mx-auto flex h-14 max-w-7xl items-center gap-2 px-4 sm:px-8 lg:h-16 lg:gap-10 xl:px-0">
+        <div className="flex h-14 w-full items-center gap-2 px-4 sm:px-6 lg:h-16 lg:gap-10">
           <button
             aria-expanded={open}
             aria-label="Open menu"
@@ -226,7 +226,7 @@ const MainHeader = ({ headerData }: { headerData?: HeaderSetting | null }) => {
           </div>
         </div>
 
-        <div className="px-4 pb-2 sm:px-8 lg:hidden">
+        <div className="px-4 pb-2 sm:px-6 lg:hidden">
           <Search />
         </div>
       </header>
