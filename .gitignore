@@ -47,3 +47,15 @@ node_modules/
 .env*
 
 .photo-backup-*
+
+photos-inbox/
+
+.photo-search.json
+
+.photo-used.json
+
+.photo-bad.json
+
+reject.txt
+
+photo-review.html
