@@ -1,62 +1,56 @@
 import { formatPrice } from "./formatePrice";
 
-export const openWhatsAppOrder = (
-  productTitle: string,
-  productPrice: number,
-  productSlug: string,
-  quantity: number = 1,
-  selectedColor?: string,
-  selectedSize?: string,
-  sku?: string,
-  phoneNumber: string = "254747896429",
-) => {
-  const productUrl = `${window.location.origin}/products/${productSlug}`;
-  const totalPrice = productPrice * quantity;
+export const WHATSAPP_NUMBER = "254747896429";
 
-  // Clean, modern WhatsApp order message
+export type OrderLine = {
+  id: string | number;
+  title: string;
+  slug?: string;
+  price: number;
+  quantity: number;
+  options?: string;
+};
+
+// Records the order for the admin page, then opens the WhatsApp chat
+export const sendWhatsAppOrder = (lines: OrderLine[]) => {
+  const reference = `LT-${Array.from(
+    crypto.getRandomValues(new Uint8Array(8)),
+    (n) => "ABCDEFGHJKLMNPQRSTUVWXYZ23456789"[n % 32],
+  ).join("")}`;
+  const total = lines.reduce((sum, l) => sum + l.price * l.quantity, 0);
+  const one = lines.length === 1;
+
   let message = `*LITMAN TECHNOLOGIES*\n`;
+
   message += `_NEW ORDER ENQUIRY_\n\n`;
-
   message += `Hello! 👋\n\n`;
-  message += `I'd like to place an order for the following product:\n\n`;
+  message += `I'd like to place an order for the following ${one ? "product" : "products"}:\n\n`;
 
-  // Product information
-  message += `*${productTitle}*\n\n`;
-
-  // Order details
-  message += `*ORDER DETAILS*\n`;
-
-  if (sku) {
-    message += `SKU: ${sku}\n`;
+  for (const line of lines) {
+    message += `*${line.title}*\n`;
+    if (line.options) message += `Options: ${line.options}\n`;
+    message += `Quantity: ${line.quantity}\n`;
+    message += `Unit price: ${formatPrice(line.price)}\n`;
+    if (line.slug)
+      message += `${window.location.origin}/products/${line.slug}\n`;
+    message += `\n`;
   }
 
-  if (selectedColor) {
-    message += `Color: ${selectedColor}\n`;
-  }
-
-  if (selectedSize) {
-    message += `Size: ${selectedSize}\n`;
-  }
-
-  message += `Quantity: ${quantity}\n\n`;
-
-  // Order summary
-  message += `*ORDER SUMMARY*\n`;
-  message += `Unit price: ${formatPrice(productPrice)}\n\n`;
-  message += `*TOTAL: ${formatPrice(totalPrice)}*\n\n`;
-
-  // Product link
-  message += `*PRODUCT LINK*\n`;
-  message += `${productUrl}\n\n`;
-
-  // Closing message
+  message += `*TOTAL: ${formatPrice(total)}*\n`;
+  message += `Order ref: ${reference}\n\n`;
   message += `Thank you! 😊\n`;
   message += `Please confirm availability and guide me through the next steps to complete my order.`;
 
-  // Encode message for WhatsApp
-  const encodedMessage = encodeURIComponent(message);
-  const whatsappUrl = `https://wa.me/${phoneNumber}?text=${encodedMessage}`;
+  // keepalive lets the request finish even if the page is left
+  fetch("/api/orders", {
+    method: "POST",
+    keepalive: true,
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ reference, items: lines }),
+  }).catch(() => {});
 
-  // Open WhatsApp
-  window.open(whatsappUrl, "_blank");
+  const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
+
+  // If the browser blocks the new tab, use this one
+  if (!window.open(url, "_blank")) window.location.href = url;
 };
