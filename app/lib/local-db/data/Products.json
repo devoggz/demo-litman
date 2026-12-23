@@ -568,12 +568,6 @@
         "image": "/images/products/product-8-bg-1.png",
         "size": "Standard",
         "isDefault": true
-      },
-      {
-        "color": "Black",
-        "image": "/images/products/product-8-bg-2.png",
-        "size": "Standard",
-        "isDefault": false
       }
     ],
     "additionalInformation": [
@@ -6064,7 +6058,7 @@
         "color": "Default",
         "size": "Standard",
         "isDefault": true,
-        "image": "https://placehold.co/600x600/png?text=HP%20ZBook%20Firefly%2014%20G8%20i7%2032%2F512%2011th%20Gen%204GB%20Graphics"
+        "image": "/images/products-local/HP-ZBOOK-FIREFLY-14-G8-I7-32-512-11TH-GEN-4GB-GRAPHICS.png"
       }
     ],
     "additionalInformation": [
@@ -6520,7 +6514,7 @@
         "color": "Default",
         "size": "Standard",
         "isDefault": true,
-        "image": "https://placehold.co/600x600/png?text=HP%20ProBook%20640%20G5%20i7%208%2F256%208th%20Gen"
+        "image": "/images/products-local/HP-PROBOOK-640-G5-I7-8-256-8TH-GEN.png"
       }
     ],
     "additionalInformation": [
@@ -6558,7 +6552,7 @@
         "color": "Default",
         "size": "Standard",
         "isDefault": true,
-        "image": "https://placehold.co/600x600/png?text=HP%20ProBook%20640%20G5%20i5%208%2F256"
+        "image": "/images/products-local/HP-PROBOOK-640-G5-I5-8-256.png"
       }
     ],
     "additionalInformation": [
