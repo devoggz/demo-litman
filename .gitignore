@@ -37,4 +37,7 @@ next-env.d.ts
 pnpm-lock.yaml
 yarn.lock
 package-lock.json
-bun.lockb
+bun.lockb.env
+generated/
+.backup-*/
+.env

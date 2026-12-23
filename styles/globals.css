@@ -624,3 +624,10 @@ option { background-color: var(--color-card); color: var(--color-ink); }
 .header-search input:focus, .header-search select:focus { outline: none; box-shadow: none; }
 .header-search select:focus-visible { text-decoration: underline; }
 .header-search:focus-within { border-color: #0df205; }
+
+/* full-width footer */
+body { overflow-x: clip; }
+footer { width: 100vw; margin-inline: calc(50% - 50vw); background: #fff; }
+.dark footer { background: #0d110e; }
+.dark footer a, .dark footer li { color: #e8efea; }
+.dark footer .fill-dark-6 { fill: #e8efea; }

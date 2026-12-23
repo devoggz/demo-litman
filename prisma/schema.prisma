@@ -1,0 +1,131 @@
+generator client {
+  provider = "prisma-client"
+  output   = "../generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+model Category {
+  id          Int       @id @default(autoincrement())
+  title       String
+  slug        String    @unique
+  image       String    @default("")
+  description String    @default("")
+  productCount Int      @default(0)
+  postCount   Int       @default(0)
+  products    Product[]
+}
+
+model Product {
+  id                    String    @id @default(cuid())
+  title                 String
+  shortDescription      String    @default("")
+  description           String?
+  price                 Int
+  discountedPrice       Int?
+  slug                  String    @unique
+  sku                   String?   @unique
+  quantity              Int       @default(0)
+  body                  String?
+  tags                  String[]
+  offers                String[]
+  productVariants       Json      @default("[]")
+  additionalInformation Json      @default("[]")
+  customAttributes      Json      @default("[]")
+  categoryId            Int?
+  category              Category? @relation(fields: [categoryId], references: [id], onDelete: SetNull)
+  createdAt             DateTime  @default(now())
+  updatedAt             DateTime  @updatedAt
+
+  reviews       Review[]
+  heroBanners   HeroBanner[]
+  heroSliders   HeroSlider[]
+  cartItems     CartItem[]
+  wishlistItems WishlistItem[]
+
+  @@index([categoryId])
+  @@index([updatedAt])
+}
+
+model Review {
+  id          String   @id @default(cuid())
+  productSlug String
+  product     Product  @relation(fields: [productSlug], references: [slug], onDelete: Cascade, onUpdate: Cascade)
+  userName    String
+  userEmail   String
+  rating      Int
+  comment     String
+  isApproved  Boolean  @default(false)
+  createdAt   DateTime @default(now())
+}
+
+model HeroBanner {
+  id          Int      @id @default(autoincrement())
+  bannerName  String
+  bannerImage String
+  slug        String   @unique
+  subtitle    String   @default("")
+  productId   String
+  product     Product  @relation(fields: [productId], references: [id], onDelete: Cascade)
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+}
+
+model HeroSlider {
+  id           Int      @id @default(autoincrement())
+  sliderName   String
+  sliderImage  String
+  discountRate Int      @default(0)
+  slug         String   @unique
+  productId    String
+  product      Product  @relation(fields: [productId], references: [id], onDelete: Cascade)
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+}
+
+model HeaderSetting {
+  id         Int    @id @default(autoincrement())
+  headerLogo String
+  emailLogo  String
+  headerText String
+}
+
+// Accounts, carts and wishlists: tables are ready for when sign-in is built
+enum Role {
+  CUSTOMER
+  ADMIN
+}
+
+model User {
+  id           String         @id @default(cuid())
+  email        String         @unique
+  name         String?
+  phone        String?
+  passwordHash String?
+  role         Role           @default(CUSTOMER)
+  createdAt    DateTime       @default(now())
+  cartItems    CartItem[]
+  wishlist     WishlistItem[]
+}
+
+model CartItem {
+  id        String  @id @default(cuid())
+  userId    String
+  productId String
+  quantity  Int     @default(1)
+  user      User    @relation(fields: [userId], references: [id], onDelete: Cascade)
+  product   Product @relation(fields: [productId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, productId])
+}
+
+model WishlistItem {
+  userId    String
+  productId String
+  user      User    @relation(fields: [userId], references: [id], onDelete: Cascade)
+  product   Product @relation(fields: [productId], references: [id], onDelete: Cascade)
+
+  @@id([userId, productId])
+}
