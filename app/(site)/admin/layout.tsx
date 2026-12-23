@@ -13,9 +13,9 @@ export default async function AdminLayout({
   const newOrders = await prisma.order.count({ where: { status: "NEW" } });
 
   return (
-    <div className="mx-auto grid max-w-7xl gap-6 px-4 pb-28 pt-35 text-dark lg:grid-cols-[220px_1fr] lg:pb-20 lg:pt-28">
+    <div data-admin className="min-h-screen pb-24 pt-35 text-dark lg:pb-10 lg:pl-56 lg:pt-24">
       <AdminNav newOrders={newOrders} />
-      <div className="min-w-0">{children}</div>
+      <div className="mx-auto min-w-0 max-w-6xl px-4 sm:px-6 lg:px-8 lg:pt-6">{children}</div>
     </div>
   );
 }

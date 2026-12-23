@@ -2,6 +2,7 @@
 
 import Image from "next/image";
 import Link from "next/link";
+import { Moon, Sun } from "lucide-react";
 import { usePathname, useRouter } from "next/navigation";
 import { FormEvent, useEffect, useState } from "react";
 
@@ -121,12 +122,8 @@ function ThemeToggle() {
       type="button"
       onClick={toggle}
     >
-      <span aria-hidden className="text-xl dark:hidden">
-        ☾
-      </span>
-      <span aria-hidden className="hidden text-xl dark:inline">
-        ☀
-      </span>
+      <Moon aria-hidden className="h-5 w-5 dark:hidden" strokeWidth={1.5} />
+      <Sun aria-hidden className="hidden h-5 w-5 dark:block" strokeWidth={1.5} />
     </button>
   );
 }

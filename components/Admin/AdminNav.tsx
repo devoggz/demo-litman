@@ -16,7 +16,7 @@ export default function AdminNav({ newOrders }: { newOrders: number }) {
   return (
     <nav
       aria-label="Admin"
-      className="fixed inset-x-0 bottom-0 z-40 flex gap-1 bg-brand-black p-2 pb-[calc(0.5rem+env(safe-area-inset-bottom))] lg:sticky lg:top-28 lg:flex-col lg:self-start lg:rounded-2xl lg:pb-2"
+      className="fixed inset-x-0 bottom-0 z-40 flex gap-1 bg-brand-black p-2 pb-[calc(0.5rem+env(safe-area-inset-bottom))] lg:right-auto lg:top-24 lg:w-56 lg:flex-col lg:p-3"
     >
       {links.map(({ href, label, Icon, active, badge }) => (
         <Link
