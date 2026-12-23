@@ -14,6 +14,9 @@ export async function POST(req: NextRequest) {
 
     return NextResponse.json({ review }, { status: 200 });
   } catch {
-    return NextResponse.json({ error: "Internal Server Error" }, { status: 500 });
+    return NextResponse.json(
+      { error: "Internal Server Error" },
+      { status: 500 },
+    );
   }
 }

@@ -2,7 +2,10 @@
 import { useState } from "react";
 
 import ProductItem from "@/components/Common/ProductItem";
-import ShopSidebar, { brandOf, FilterState } from "@/components/Shop/ShopSidebar";
+import ShopSidebar, {
+  brandOf,
+  FilterState,
+} from "@/components/Shop/ShopSidebar";
 import { Product } from "@/types/product";
 import { Category } from "@/types/category";
 
@@ -24,7 +27,8 @@ export default function ShopWithSidebarClient({
   query = "",
 }: Props) {
   const priceLimit =
-    Math.ceil(Math.max(500, ...initialProducts.map((p) => p.price)) / 500) * 500;
+    Math.ceil(Math.max(500, ...initialProducts.map((p) => p.price)) / 500) *
+    500;
   const [currentPage, setCurrentPage] = useState(1);
   const [filters, setFilters] = useState<FilterState>({
     selectedCategory: initialCategory,
@@ -112,9 +116,9 @@ export default function ShopWithSidebarClient({
       <aside className="lg:col-span-3">
         <ShopSidebar
           categories={categories}
-          products={initialProducts}
           filters={filters}
           priceLimit={priceLimit}
+          products={initialProducts}
           onFilterChange={handleFilterChange}
         />
       </aside>

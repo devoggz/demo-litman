@@ -4,7 +4,35 @@ import { useState } from "react";
 import { Category } from "@/types/category";
 import { Product } from "@/types/product";
 
-export const BRANDS = ["Oraimo", "Itel", "Tecno", "HP", "Lenovo", "Dell", "Apple", "Samsung", "Infinix", "Oppo", "Vivo", "Redmi", "Atel", "Saffron", "Vifone", "Luxus", "Q-Seven", "X.Oda", "Corn", "F+", "Calus", "Oking", "KGTel", "Winro", "Gerd", "Ugbad", "Damal"];
+export const BRANDS = [
+  "Oraimo",
+  "Itel",
+  "Tecno",
+  "HP",
+  "Lenovo",
+  "Dell",
+  "Apple",
+  "Samsung",
+  "Infinix",
+  "Oppo",
+  "Vivo",
+  "Redmi",
+  "Atel",
+  "Saffron",
+  "Vifone",
+  "Luxus",
+  "Q-Seven",
+  "X.Oda",
+  "Corn",
+  "F+",
+  "Calus",
+  "Oking",
+  "KGTel",
+  "Winro",
+  "Gerd",
+  "Ugbad",
+  "Damal",
+];
 export const brandOf = (p: Product) => p.title.split(" ")[0].toLowerCase();
 
 export type FilterState = {
@@ -26,17 +54,20 @@ const LIMIT = { categories: 6, brands: 9 };
 function BrandLogo({ name }: { name: string }) {
   const [failed, setFailed] = useState(false);
 
-  if (failed) return <span className="truncate text-xs font-bold text-[#040d08]">{name}</span>;
+  if (failed)
+    return (
+      <span className="truncate text-xs font-bold text-[#040d08]">{name}</span>
+    );
 
   return (
     // eslint-disable-next-line @next/next/no-img-element
     <img
-      alt={name}
-      className="h-6 min-w-0 max-w-full object-contain"
-      src={`/images/brands/${name.toLowerCase()}.svg`}
       ref={(el) => {
         if (el?.complete && !el.naturalWidth) setFailed(true);
       }}
+      alt={name}
+      className="h-6 min-w-0 max-w-full object-contain"
+      src={`/images/brands/${name.toLowerCase()}.svg`}
       onError={() => setFailed(true)}
     />
   );
@@ -45,9 +76,22 @@ function BrandLogo({ name }: { name: string }) {
 const card = "rounded-xl bg-white p-4";
 const heading = "mb-3 text-sm font-semibold text-dark";
 
-function More({ open, hidden, onClick }: { open: boolean; hidden: number; onClick: () => void }) {
+function More({
+  open,
+  hidden,
+  onClick,
+}: {
+  open: boolean;
+  hidden: number;
+  onClick: () => void;
+}) {
   return (
-    <button aria-expanded={open} className="mt-3 w-full rounded-lg bg-page py-2 text-xs font-semibold text-dark" type="button" onClick={onClick}>
+    <button
+      aria-expanded={open}
+      className="mt-3 w-full rounded-lg bg-page py-2 text-xs font-semibold text-dark"
+      type="button"
+      onClick={onClick}
+    >
       {open ? "Show less" : `Show ${hidden} more`}
     </button>
   );
@@ -99,8 +143,12 @@ export default function ShopSidebar({
   }).filter((b) => b.count || b.active);
 
   // selected items stay visible when the list is collapsed
-  const shownCategories = categoryList.filter((c, i) => allCategories || i < LIMIT.categories || c.active);
-  const shownBrands = brandList.filter((b, i) => allBrands || i < LIMIT.brands || b.active);
+  const shownCategories = categoryList.filter(
+    (c, i) => allCategories || i < LIMIT.categories || c.active,
+  );
+  const shownBrands = brandList.filter(
+    (b, i) => allBrands || i < LIMIT.brands || b.active,
+  );
 
   return (
     <div className="space-y-4">
@@ -111,12 +159,21 @@ export default function ShopSidebar({
             className="text-sm font-semibold text-dark underline underline-offset-4"
             type="button"
             onClick={() =>
-              onFilterChange({ selectedCategory: null, selectedBrands: [], maxPrice: priceLimit })
+              onFilterChange({
+                selectedCategory: null,
+                selectedBrands: [],
+                maxPrice: priceLimit,
+              })
             }
           >
             Clear all
           </button>
-          <button aria-expanded={mobileOpen} className="rounded-lg bg-brand-neon px-3 py-1.5 text-sm font-semibold text-brand-black lg:hidden" type="button" onClick={() => setMobileOpen(!mobileOpen)}>
+          <button
+            aria-expanded={mobileOpen}
+            className="rounded-lg bg-brand-neon px-3 py-1.5 text-sm font-semibold text-brand-black lg:hidden"
+            type="button"
+            onClick={() => setMobileOpen(!mobileOpen)}
+          >
             {mobileOpen ? "Hide" : "Show"}
           </button>
         </div>
@@ -131,18 +188,30 @@ export default function ShopSidebar({
                 key={c.slug}
                 aria-pressed={c.active}
                 className={`flex min-h-16 flex-col justify-between gap-1 rounded-lg p-2.5 text-left transition ${
-                  c.active ? "bg-brand-neon text-brand-black" : "bg-page text-dark hover:ring-1 hover:ring-brand-neon"
+                  c.active
+                    ? "bg-brand-neon text-brand-black"
+                    : "bg-page text-dark hover:ring-1 hover:ring-brand-neon"
                 }`}
                 type="button"
-                onClick={() => update({ selectedCategory: c.active ? null : c.slug })}
+                onClick={() =>
+                  update({ selectedCategory: c.active ? null : c.slug })
+                }
               >
-                <span className="text-xs font-semibold leading-4">{c.title}</span>
-                <span className="text-[11px] opacity-70">{c.count} {c.count === 1 ? "item" : "items"}</span>
+                <span className="text-xs font-semibold leading-4">
+                  {c.title}
+                </span>
+                <span className="text-[11px] opacity-70">
+                  {c.count} {c.count === 1 ? "item" : "items"}
+                </span>
               </button>
             ))}
           </div>
           {categoryList.length > LIMIT.categories && (
-            <More hidden={categoryList.length - shownCategories.length} open={allCategories} onClick={() => setAllCategories(!allCategories)} />
+            <More
+              hidden={categoryList.length - shownCategories.length}
+              open={allCategories}
+              onClick={() => setAllCategories(!allCategories)}
+            />
           )}
         </section>
 
@@ -155,19 +224,29 @@ export default function ShopSidebar({
                 aria-label={`${b.name}, ${b.count} products`}
                 aria-pressed={b.active}
                 className={`flex h-12 items-center justify-center gap-1 rounded-lg bg-[#fff] px-2 ring-inset transition ${
-                  b.active ? "ring-2 ring-brand-neon" : "ring-1 ring-line hover:ring-brand-neon"
+                  b.active
+                    ? "ring-2 ring-brand-neon"
+                    : "ring-1 ring-line hover:ring-brand-neon"
                 }`}
                 title={`${b.name} (${b.count})`}
                 type="button"
                 onClick={() => toggleBrand(b.slug)}
               >
                 <BrandLogo name={b.name} />
-                {b.name === "Tecno" && <span className="text-xs font-bold text-[#040d08]">Tecno</span>}
+                {b.name === "Tecno" && (
+                  <span className="text-xs font-bold text-[#040d08]">
+                    Tecno
+                  </span>
+                )}
               </button>
             ))}
           </div>
           {brandList.length > LIMIT.brands && (
-            <More hidden={brandList.length - shownBrands.length} open={allBrands} onClick={() => setAllBrands(!allBrands)} />
+            <More
+              hidden={brandList.length - shownBrands.length}
+              open={allBrands}
+              onClick={() => setAllBrands(!allBrands)}
+            />
           )}
         </section>
 

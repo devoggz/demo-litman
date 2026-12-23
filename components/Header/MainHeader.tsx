@@ -6,7 +6,14 @@ import { usePathname, useRouter } from "next/navigation";
 import { FormEvent, useEffect, useState } from "react";
 
 import { brandLinks, categoryLinks, mainLinks, PHONE } from "./menuData";
-import { CartIcon, CloseIcon, HeartIcon, MenuIcon, SearchIcon } from "./icons";
+import {
+  CartIcon,
+  CloseIcon,
+  HeartIcon,
+  MenuIcon,
+  SearchIcon,
+  UserIcon,
+} from "./icons";
 
 import { useCart } from "@/hooks/useCart";
 import { HeaderSetting } from "@/types/header-setting";
@@ -188,8 +195,14 @@ const MainHeader = ({ headerData }: { headerData?: HeaderSetting | null }) => {
               alt="Logo"
               className="dark:hidden h-10 w-auto lg:h-12"
               height={48}
-              src={logo} onError={(e) => { const fallbackLogo = "/images/logo/logo.svg"; if (!e.currentTarget.src.endsWith(fallbackLogo)) e.currentTarget.src = fallbackLogo; }}
+              src={logo}
               width={120}
+              onError={(e) => {
+                const fallbackLogo = "/images/logo/logo.svg";
+
+                if (!e.currentTarget.src.endsWith(fallbackLogo))
+                  e.currentTarget.src = fallbackLogo;
+              }}
             />
             <Image
               priority
@@ -205,6 +218,9 @@ const MainHeader = ({ headerData }: { headerData?: HeaderSetting | null }) => {
           </div>
           <div className="ml-auto flex items-center gap-1 lg:ml-0">
             <ThemeToggle />
+            <Link aria-label="Account" className={iconButton} href="/account">
+              <UserIcon />
+            </Link>
             <Link aria-label="Wishlist" className={iconButton} href="/wishlist">
               <HeartIcon />
               <span className={badge}>{wishlistCount || 0}</span>
@@ -240,8 +256,14 @@ const MainHeader = ({ headerData }: { headerData?: HeaderSetting | null }) => {
                 alt="Logo"
                 className="dark:hidden h-10 w-auto"
                 height={40}
-                src={logo} onError={(e) => { const fallbackLogo = "/images/logo/logo.svg"; if (!e.currentTarget.src.endsWith(fallbackLogo)) e.currentTarget.src = fallbackLogo; }}
+                src={logo}
                 width={100}
+                onError={(e) => {
+                  const fallbackLogo = "/images/logo/logo.svg";
+
+                  if (!e.currentTarget.src.endsWith(fallbackLogo))
+                    e.currentTarget.src = fallbackLogo;
+                }}
               />
               <Image
                 alt="Logo"

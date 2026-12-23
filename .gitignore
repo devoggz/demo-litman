@@ -41,3 +41,7 @@ bun.lockb.env
 generated/
 .backup-*/
 .env
+node_modules/
+.next/
+.vercel/
+.env*

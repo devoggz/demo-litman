@@ -10,9 +10,7 @@ const PreLoader = () => {
 
   return (
     loading && (
-      <div
-        className="fixed left-0 top-0 z-999999 flex flex-col gap-4 h-screen w-screen  items-center justify-center bg-dark-6"
-      >
+      <div className="fixed left-0 top-0 z-999999 flex flex-col gap-4 h-screen w-screen  items-center justify-center bg-dark-6">
         <div className="h-16 w-16 animate-spin rounded-full border-4 border-solid border-green-bright border-t-transparent" />
         <p className="text-green-bright">Turning on the lights...</p>
       </div>

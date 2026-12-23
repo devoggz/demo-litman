@@ -31,6 +31,7 @@ export default defineConfig([
     "public/*",
     "tests/*",
     "scripts/*",
+    "generated/**",
     "**/*.config.js",
     "**/.DS_Store",
     "**/node_modules",

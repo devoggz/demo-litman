@@ -129,3 +129,10 @@ model WishlistItem {
 
   @@id([userId, productId])
 }
+
+model ProductImage {
+  id        String   @id @default(cuid())
+  type      String
+  data      Bytes
+  createdAt DateTime @default(now())
+}

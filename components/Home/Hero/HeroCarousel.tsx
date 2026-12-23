@@ -32,9 +32,7 @@ const HeroCarousel = ({ sliders }: { sliders: IHeroSlider[] }) => {
     >
       {sliders?.map((slider: IHeroSlider, key: number) => (
         <SwiperSlide key={key} className="h-full">
-          <div
-            className="flex flex-col-reverse items-center justify-center bg-card h-full sm:flex-row"
-          >
+          <div className="flex flex-col-reverse items-center justify-center bg-card h-full sm:flex-row">
             <div className="max-w-[396px] py-10 sm:py-8 lg:py-24.5 pl-4 z-10 sm:pl-7.5 lg:pl-8">
               <div className="flex items-center gap-4 mb-5">
                 <span className="block font-bold text-heading-3 sm:text-[58px] text-accent">

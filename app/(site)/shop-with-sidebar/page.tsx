@@ -19,14 +19,16 @@ export default async function ShopWithSidebarPage({
         {q && (
           <p className="mb-6 text-dark">
             Results for <strong>{q}</strong>.{" "}
-            <Link className="underline" href="/shop-with-sidebar">Clear search</Link>
+            <Link className="underline" href="/shop-with-sidebar">
+              Clear search
+            </Link>
           </p>
         )}
         <ShopWithSidebarClient
           key={`${q}|${brand}|${category}`}
           categories={categories}
-          initialCategory={category || null}
           initialBrands={brand ? [brand] : []}
+          initialCategory={category || null}
           initialProducts={products}
           query={q}
         />

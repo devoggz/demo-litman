@@ -15,6 +15,7 @@ export const openWhatsAppOrder = (
 
   // Clean, professional message format
   let message = `Hello! 👋\n\n`;
+
   message += `I'm interested in ordering the following item:\n\n`;
 
   message += `━━━━━━━━━━━━━━━━━━━\n`;

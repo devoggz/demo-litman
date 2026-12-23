@@ -21,11 +21,11 @@ import { formatPrice } from "@/utils/formatePrice";
 import { calculateDiscountPercentage } from "@/utils/calculateDiscountPercentage";
 
 type Props = {
-  bgClr?: string;
+  // bgClr?: string;
   item: Product;
 };
 
-const ProductItem = ({ item, bgClr = "[#F6F7FB]" }: Props) => {
+const ProductItem = ({ item }: Props) => {
   const defaultVariant = item?.productVariants.find(
     (variant) => variant.isDefault,
   );
