@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 
+import Link from "next/link";
 import { notFound } from "next/navigation";
 
 import { requireAdmin } from "@/app/lib/auth";
@@ -28,7 +29,10 @@ export default async function EditProductPage({
   });
 
   return (
-    <div className="mx-auto max-w-2xl px-4 pb-20 pt-35 lg:pt-28">
+    <div className="max-w-2xl">
+      <Link className="text-sm font-semibold underline" href="/admin">
+        Back to products
+      </Link>
       <h1 className="mb-4 text-2xl font-bold text-dark">
         {product ? "Edit product" : "Add product"}
       </h1>
