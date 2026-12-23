@@ -890,7 +890,7 @@
     "productVariants": [
       {
         "color": "Default",
-        "image": "https://placehold.co/600x600/png?text=Oraimo%20PowerGaN%20701%2070W%20Dual%20Port%20Charger",
+        "image": "/images/products-cards/ORAIMO-OCW-7701U.svg",
         "size": "Standard",
         "isDefault": true
       }
@@ -974,7 +974,7 @@
     "productVariants": [
       {
         "color": "Default",
-        "image": "https://placehold.co/600x600/png?text=Oraimo%20Highway%20Car%20Charger%20with%202-in-1%20Cable",
+        "image": "/images/products-cards/ORAIMO-OCC-21D-plus-D61.svg",
         "size": "Standard",
         "isDefault": true
       }
@@ -1058,7 +1058,7 @@
     "productVariants": [
       {
         "color": "Default",
-        "image": "https://placehold.co/600x600/png?text=Oraimo%20Bullet48%2048W%20Car%20Charger",
+        "image": "/images/products-cards/ORAIMO-OCC-73D.svg",
         "size": "Standard",
         "isDefault": true
       }
@@ -1100,7 +1100,7 @@
     "productVariants": [
       {
         "color": "Default",
-        "image": "https://placehold.co/600x600/png?text=Oraimo%20Boulevard%20Modulator%2018W%20Car%20Charger",
+        "image": "/images/products-cards/ORAIMO-OCC-32D.svg",
         "size": "Standard",
         "isDefault": true
       }
@@ -1142,7 +1142,7 @@
     "productVariants": [
       {
         "color": "Default",
-        "image": "https://placehold.co/600x600/png?text=Oraimo%20Hydra%204%20Car%20Mount",
+        "image": "/images/products-cards/ORAIMO-OCM-13.svg",
         "size": "Standard",
         "isDefault": true
       }
@@ -1310,7 +1310,7 @@
     "productVariants": [
       {
         "color": "Default",
-        "image": "https://placehold.co/600x600/png?text=Oraimo%20RobustLine%202A%20Type-C%20Cable%201m",
+        "image": "/images/products-cards/ORAIMO-OCD-114C.svg",
         "size": "Standard",
         "isDefault": true
       }
@@ -1604,7 +1604,7 @@
     "productVariants": [
       {
         "color": "Default",
-        "image": "https://placehold.co/600x600/png?text=Oraimo%20Conch%202C%20Type-C%20Earphones",
+        "image": "/images/products-cards/ORAIMO-OEP-320C.svg",
         "size": "Standard",
         "isDefault": true
       }
@@ -1688,7 +1688,7 @@
     "productVariants": [
       {
         "color": "Default",
-        "image": "https://placehold.co/600x600/png?text=Oraimo%20SpaceBuds%20Lite%202%2B%20ANC",
+        "image": "/images/products-cards/ORAIMO-OTW-325P.svg",
         "size": "Standard",
         "isDefault": true
       }
@@ -2192,7 +2192,7 @@
     "productVariants": [
       {
         "color": "Default",
-        "image": "https://placehold.co/600x600/png?text=Oraimo%20PowerFlow%20L1%2010000mAh%2015W",
+        "image": "/images/products-cards/ORAIMO-OPB-1103.svg",
         "size": "Standard",
         "isDefault": true
       }
@@ -2360,7 +2360,7 @@
     "productVariants": [
       {
         "color": "Default",
-        "image": "https://placehold.co/600x600/png?text=Oraimo%20PowerNova%20B31%2030000mAh%2015W",
+        "image": "/images/products-cards/ORAIMO-OPB-1302.svg",
         "size": "Standard",
         "isDefault": true
       }
@@ -2402,7 +2402,7 @@
     "productVariants": [
       {
         "color": "Default",
-        "image": "https://placehold.co/600x600/png?text=Oraimo%20PowerNova%20Q31%2030000mAh%2022.5W",
+        "image": "/images/products-cards/ORAIMO-OPB-7300Q.svg",
         "size": "Standard",
         "isDefault": true
       }
@@ -2444,7 +2444,7 @@
     "productVariants": [
       {
         "color": "Default",
-        "image": "https://placehold.co/600x600/png?text=Oraimo%20PowerNova%20Q41%2040000mAh%2035W",
+        "image": "/images/products-cards/ORAIMO-OPB-7401Q.svg",
         "size": "Standard",
         "isDefault": true
       }
@@ -2486,7 +2486,7 @@
     "productVariants": [
       {
         "color": "Default",
-        "image": "https://placehold.co/600x600/png?text=Oraimo%20PowerJet%20501%2050000mAh%2085W",
+        "image": "/images/products-cards/ORAIMO-OPB-750SQ.svg",
         "size": "Standard",
         "isDefault": true
       }
@@ -2696,7 +2696,7 @@
     "productVariants": [
       {
         "color": "Default",
-        "image": "https://placehold.co/600x600/png?text=Oraimo%20Watch%20Nova%202%20Lite%20AMOLED",
+        "image": "/images/products-cards/ORAIMO-OSW-814L.svg",
         "size": "Standard",
         "isDefault": true
       }
@@ -2738,7 +2738,7 @@
     "productVariants": [
       {
         "color": "Default",
-        "image": "https://placehold.co/600x600/png?text=Oraimo%20Watch%20Nova%202R%20Lite%20AMOLED",
+        "image": "/images/products-cards/ORAIMO-OSW-824.svg",
         "size": "Standard",
         "isDefault": true
       }
@@ -2780,7 +2780,7 @@
     "productVariants": [
       {
         "color": "Default",
-        "image": "https://placehold.co/600x600/png?text=Oraimo%20Watch%20Nova%202%20AMOLED",
+        "image": "/images/products-cards/ORAIMO-OSW-814.svg",
         "size": "Standard",
         "isDefault": true
       }
@@ -2906,7 +2906,7 @@
     "productVariants": [
       {
         "color": "Default",
-        "image": "https://placehold.co/600x600/png?text=Oraimo%20Smart%20Trimmer%202%20All-in-One",
+        "image": "/images/products-cards/ORAIMO-OPC-TR12.svg",
         "size": "Standard",
         "isDefault": true
       }
@@ -2990,7 +2990,7 @@
     "productVariants": [
       {
         "color": "Default",
-        "image": "https://placehold.co/600x600/png?text=Oraimo%20SmartClipper%202C",
+        "image": "/images/products-cards/ORAIMO-OPC-CL30C.svg",
         "size": "Standard",
         "isDefault": true
       }
@@ -3116,7 +3116,7 @@
     "productVariants": [
       {
         "color": "Default",
-        "image": "https://placehold.co/600x600/png?text=Oraimo%20InstaCooker%202100W%20Induction%20Cooker",
+        "image": "/images/products-cards/ORAIMO-OIC-201A.svg",
         "size": "Standard",
         "isDefault": true
       }
@@ -3158,7 +3158,7 @@
     "productVariants": [
       {
         "color": "Default",
-        "image": "https://placehold.co/600x600/png?text=Oraimo%20SmartCooker%203L%20Electric%20Cooker",
+        "image": "/images/products-cards/ORAIMO-OHP-201A.svg",
         "size": "Standard",
         "isDefault": true
       }
@@ -3326,7 +3326,7 @@
     "productVariants": [
       {
         "color": "Default",
-        "image": "https://placehold.co/600x600/png?text=Oraimo%20PicBuddy%20Kids%20Camera",
+        "image": "/images/products-cards/ORAIMO-OBC-293A.svg",
         "size": "Standard",
         "isDefault": true
       }
@@ -3368,7 +3368,7 @@
     "productVariants": [
       {
         "color": "Default",
-        "image": "https://placehold.co/600x600/png?text=Oraimo%20ColorPad%20Kids%20Drawing%20Board",
+        "image": "/images/products-cards/ORAIMO-OBC-294A.svg",
         "size": "Standard",
         "isDefault": true
       }
@@ -3410,7 +3410,7 @@
     "productVariants": [
       {
         "color": "Default",
-        "image": "https://placehold.co/600x600/png?text=Oraimo%20PureJuice%20Baby%20Juicer",
+        "image": "/images/products-cards/ORAIMO-OBF-521A.svg",
         "size": "Standard",
         "isDefault": true
       }
@@ -3494,7 +3494,7 @@
     "productVariants": [
       {
         "color": "Default",
-        "image": "https://placehold.co/600x600/png?text=Oraimo%20ClickSip%201200ml%20Water%20Bottle",
+        "image": "/images/products-cards/ORAIMO-OHDW-010.svg",
         "size": "Standard",
         "isDefault": true
       }
@@ -3536,7 +3536,7 @@
     "productVariants": [
       {
         "color": "Default",
-        "image": "https://placehold.co/600x600/png?text=Oraimo%20BrewDrip%201.5L%20Coffee%20Maker",
+        "image": "/images/products-cards/ORAIMO-OCF-201A.svg",
         "size": "Standard",
         "isDefault": true
       }
@@ -3578,7 +3578,7 @@
     "productVariants": [
       {
         "color": "Default",
-        "image": "https://placehold.co/600x600/png?text=Itel%20Battery%20BL-5C",
+        "image": "/images/products-cards/ITEL-BL-5C.svg",
         "size": "Standard",
         "isDefault": true
       }
@@ -3620,7 +3620,7 @@
     "productVariants": [
       {
         "color": "Default",
-        "image": "https://placehold.co/600x600/png?text=Itel%20Smartwatch%20020",
+        "image": "/images/products-cards/ITEL-020.svg",
         "size": "Standard",
         "isDefault": true
       }
@@ -3662,7 +3662,7 @@
     "productVariants": [
       {
         "color": "Default",
-        "image": "https://placehold.co/600x600/png?text=Itel%20Smartwatch%20023",
+        "image": "/images/products-cards/ITEL-023.svg",
         "size": "Standard",
         "isDefault": true
       }
@@ -3704,7 +3704,7 @@
     "productVariants": [
       {
         "color": "Default",
-        "image": "https://placehold.co/600x600/png?text=Itel%20K9%20Pro%20Earphones",
+        "image": "/images/products-cards/ITEL-K9-PRO.svg",
         "size": "Standard",
         "isDefault": true
       }
@@ -3746,7 +3746,7 @@
     "productVariants": [
       {
         "color": "Default",
-        "image": "https://placehold.co/600x600/png?text=Itel%20Fridge%20Guard",
+        "image": "/images/products-cards/ITEL-FRIDGE-GUARD.svg",
         "size": "Standard",
         "isDefault": true
       }
@@ -3788,7 +3788,7 @@
     "productVariants": [
       {
         "color": "Default",
-        "image": "https://placehold.co/600x600/png?text=Itel%20TV%20Guard",
+        "image": "/images/products-cards/ITEL-TV-GUARD.svg",
         "size": "Standard",
         "isDefault": true
       }
@@ -3830,7 +3830,7 @@
     "productVariants": [
       {
         "color": "Default",
-        "image": "https://placehold.co/600x600/png?text=Itel%20Buds%20Go",
+        "image": "/images/products-cards/ITEL-BUDS-GO.svg",
         "size": "Standard",
         "isDefault": true
       }
@@ -3872,7 +3872,7 @@
     "productVariants": [
       {
         "color": "Default",
-        "image": "https://placehold.co/600x600/png?text=Itel%20M24%20Micro%20USB%20Cable",
+        "image": "/images/products-cards/ITEL-M24.svg",
         "size": "Standard",
         "isDefault": true
       }
@@ -3914,7 +3914,7 @@
     "productVariants": [
       {
         "color": "Default",
-        "image": "https://placehold.co/600x600/png?text=Itel%20C24%20Type-C%20Cable",
+        "image": "/images/products-cards/ITEL-C24.svg",
         "size": "Standard",
         "isDefault": true
       }
@@ -3956,7 +3956,7 @@
     "productVariants": [
       {
         "color": "Default",
-        "image": "https://placehold.co/600x600/png?text=Itel%2012W%20Charger",
+        "image": "/images/products-cards/ITEL-12W.svg",
         "size": "Standard",
         "isDefault": true
       }
@@ -3998,7 +3998,7 @@
     "productVariants": [
       {
         "color": "Default",
-        "image": "https://placehold.co/600x600/png?text=Itel%2012W%20Type-C%20Charger",
+        "image": "/images/products-cards/ITEL-12WC.svg",
         "size": "Standard",
         "isDefault": true
       }
@@ -4040,7 +4040,7 @@
     "productVariants": [
       {
         "color": "Default",
-        "image": "https://placehold.co/600x600/png?text=Itel%204-Way%20Extension%20ISU-6421W",
+        "image": "/images/products-cards/ITEL-ISU-6421W.svg",
         "size": "Standard",
         "isDefault": true
       }
@@ -4082,7 +4082,7 @@
     "productVariants": [
       {
         "color": "Default",
-        "image": "https://placehold.co/600x600/png?text=Itel%205-Way%20Extension%20ISU-6521W",
+        "image": "/images/products-cards/ITEL-ISU-6521W.svg",
         "size": "Standard",
         "isDefault": true
       }
@@ -4124,7 +4124,7 @@
     "productVariants": [
       {
         "color": "Default",
-        "image": "https://placehold.co/600x600/png?text=Itel%205-Way%20Extension%20with%20USB%20ISU-1521WU",
+        "image": "/images/products-cards/ITEL-ISU-1521WU.svg",
         "size": "Standard",
         "isDefault": true
       }
@@ -4166,7 +4166,7 @@
     "productVariants": [
       {
         "color": "Default",
-        "image": "https://placehold.co/600x600/png?text=Itel%20Hair%20Clipper%20IHC%2036",
+        "image": "/images/products-cards/ITEL-IHC-36.svg",
         "size": "Standard",
         "isDefault": true
       }
@@ -4208,7 +4208,7 @@
     "productVariants": [
       {
         "color": "Default",
-        "image": "https://placehold.co/600x600/png?text=Itel%20Hair%20Clipper%20IHC%2035",
+        "image": "/images/products-cards/ITEL-IHC-35.svg",
         "size": "Standard",
         "isDefault": true
       }
@@ -4250,7 +4250,7 @@
     "productVariants": [
       {
         "color": "Default",
-        "image": "https://placehold.co/600x600/png?text=Itel%20Hair%20Trimmer%20ITR%2035",
+        "image": "/images/products-cards/ITEL-ITR-35.svg",
         "size": "Standard",
         "isDefault": true
       }
@@ -4292,7 +4292,7 @@
     "productVariants": [
       {
         "color": "Default",
-        "image": "https://placehold.co/600x600/png?text=Itel%20Solar%20Light%20ISL-002",
+        "image": "/images/products-cards/ITEL-ISL-002.svg",
         "size": "Standard",
         "isDefault": true
       }
@@ -4334,7 +4334,7 @@
     "productVariants": [
       {
         "color": "Default",
-        "image": "https://placehold.co/600x600/png?text=Itel%20Solar%20Charging%20Light%20IDC-XY100",
+        "image": "/images/products-cards/ITEL-IDC-XY100.svg",
         "size": "Standard",
         "isDefault": true
       }
@@ -4376,7 +4376,7 @@
     "productVariants": [
       {
         "color": "Default",
-        "image": "https://placehold.co/600x600/png?text=Itel%20Solar%20Light%20System%20IEX-G21",
+        "image": "/images/products-cards/ITEL-IEX-G21-SYS.svg",
         "size": "Standard",
         "isDefault": true
       }
@@ -4418,7 +4418,7 @@
     "productVariants": [
       {
         "color": "Default",
-        "image": "https://placehold.co/600x600/png?text=Itel%20Solar%20Light%20IEX-G21",
+        "image": "/images/products-cards/ITEL-IEX-G21.svg",
         "size": "Standard",
         "isDefault": true
       }
@@ -4460,7 +4460,7 @@
     "productVariants": [
       {
         "color": "Default",
-        "image": "https://placehold.co/600x600/png?text=Itel%20Solar%20Floodlight%20IEC-PF200",
+        "image": "/images/products-cards/ITEL-IEC-PF200.svg",
         "size": "Standard",
         "isDefault": true
       }
@@ -4502,7 +4502,7 @@
     "productVariants": [
       {
         "color": "Default",
-        "image": "https://placehold.co/600x600/png?text=Itel%20Blender%20(Offer)",
+        "image": "/images/products-cards/ITEL-BLENDER.svg",
         "size": "Standard",
         "isDefault": true
       }
@@ -4544,7 +4544,7 @@
     "productVariants": [
       {
         "color": "Default",
-        "image": "https://placehold.co/600x600/png?text=Itel%20Kettle",
+        "image": "/images/products-cards/ITEL-KETTLE.svg",
         "size": "Standard",
         "isDefault": true
       }
@@ -4586,7 +4586,7 @@
     "productVariants": [
       {
         "color": "Default",
-        "image": "https://placehold.co/600x600/png?text=Itel%20Air%20Fryer%205L",
+        "image": "/images/products-cards/ITEL-AIRFRYER-5L.svg",
         "size": "Standard",
         "isDefault": true
       }
@@ -4628,7 +4628,7 @@
     "productVariants": [
       {
         "color": "Default",
-        "image": "https://placehold.co/600x600/png?text=Itel%20Nanny%20Camera",
+        "image": "/images/products-cards/ITEL-NANNY-CAM.svg",
         "size": "Standard",
         "isDefault": true
       }
@@ -4670,7 +4670,7 @@
     "productVariants": [
       {
         "color": "Default",
-        "image": "https://placehold.co/600x600/png?text=Itel%20Fan",
+        "image": "/images/products-cards/ITEL-FAN.svg",
         "size": "Standard",
         "isDefault": true
       }
@@ -4712,7 +4712,7 @@
     "productVariants": [
       {
         "color": "Default",
-        "image": "https://placehold.co/600x600/png?text=Itel%20LED%20Mirror",
+        "image": "/images/products-cards/ITEL-LED-MIRROR.svg",
         "size": "Standard",
         "isDefault": true
       }
@@ -4754,7 +4754,7 @@
     "productVariants": [
       {
         "color": "Default",
-        "image": "https://placehold.co/600x600/png?text=Tecno%20U60TKA%2010W%20Micro%20Charger",
+        "image": "/images/products-cards/TECNO-U60TKA.svg",
         "size": "Standard",
         "isDefault": true
       }
@@ -4796,7 +4796,7 @@
     "productVariants": [
       {
         "color": "Default",
-        "image": "https://placehold.co/600x600/png?text=Tecno%20U01S%2010W%20C-C%20Charger",
+        "image": "/images/products-cards/TECNO-U01S.svg",
         "size": "Standard",
         "isDefault": true
       }
@@ -4838,7 +4838,7 @@
     "productVariants": [
       {
         "color": "Default",
-        "image": "https://placehold.co/600x600/png?text=Tecno%20U180TKB%2BC11%2018W%20Type-C%20Charger",
+        "image": "/images/products-cards/TECNO-U180TKB.svg",
         "size": "Standard",
         "isDefault": true
       }
@@ -4880,7 +4880,7 @@
     "productVariants": [
       {
         "color": "Default",
-        "image": "https://placehold.co/600x600/png?text=Tecno%20U100TKB%2BC11%2010W%20Type-C%20Charger",
+        "image": "/images/products-cards/TECNO-U100TKB.svg",
         "size": "Standard",
         "isDefault": true
       }
@@ -4922,7 +4922,7 @@
     "productVariants": [
       {
         "color": "Default",
-        "image": "https://placehold.co/600x600/png?text=Tecno%20U330TKB%2BC11%2033W%20Type-C%20Charger",
+        "image": "/images/products-cards/TECNO-U330TKB.svg",
         "size": "Standard",
         "isDefault": true
       }
@@ -4964,7 +4964,7 @@
     "productVariants": [
       {
         "color": "Default",
-        "image": "https://placehold.co/600x600/png?text=Tecno%20U30D%2BC11%2033W%20C-C%20Charger",
+        "image": "/images/products-cards/TECNO-U30D.svg",
         "size": "Standard",
         "isDefault": true
       }
@@ -5006,7 +5006,7 @@
     "productVariants": [
       {
         "color": "Default",
-        "image": "https://placehold.co/600x600/png?text=Tecno%20U60T%2BC11%2065W%20Laptop%20Charger",
+        "image": "/images/products-cards/TECNO-U60T.svg",
         "size": "Standard",
         "isDefault": true
       }
@@ -5048,7 +5048,7 @@
     "productVariants": [
       {
         "color": "Default",
-        "image": "https://placehold.co/600x600/png?text=Tecno%20EW%2031C%20Earphones",
+        "image": "/images/products-cards/TECNO-EW31C.svg",
         "size": "Standard",
         "isDefault": true
       }
@@ -5090,7 +5090,7 @@
     "productVariants": [
       {
         "color": "Default",
-        "image": "https://placehold.co/600x600/png?text=Tecno%20EW%2031ET%20Type-C%20Earphones",
+        "image": "/images/products-cards/TECNO-EW31ET.svg",
         "size": "Standard",
         "isDefault": true
       }
@@ -5258,7 +5258,7 @@
     "productVariants": [
       {
         "color": "Default",
-        "image": "https://placehold.co/600x600/png?text=Tecno%20True%201%20Air%20TU01",
+        "image": "/images/products-cards/TECNO-TU01.svg",
         "size": "Standard",
         "isDefault": true
       }
@@ -5342,7 +5342,7 @@
     "productVariants": [
       {
         "color": "Default",
-        "image": "https://placehold.co/600x600/png?text=Tecno%20Sonic%202",
+        "image": "/images/products-cards/TECNO-SC02.svg",
         "size": "Standard",
         "isDefault": true
       }
@@ -5384,7 +5384,7 @@
     "productVariants": [
       {
         "color": "Default",
-        "image": "https://placehold.co/600x600/png?text=Tecno%20OW01%20Clip%20Earbuds",
+        "image": "/images/products-cards/TECNO-OW01.svg",
         "size": "Standard",
         "isDefault": true
       }
@@ -5426,7 +5426,7 @@
     "productVariants": [
       {
         "color": "Default",
-        "image": "https://placehold.co/600x600/png?text=Tecno%20TCD%20M13%20Micro%20Cable",
+        "image": "/images/products-cards/TECNO-TCD-M13.svg",
         "size": "Standard",
         "isDefault": true
       }
@@ -5468,7 +5468,7 @@
     "productVariants": [
       {
         "color": "Default",
-        "image": "https://placehold.co/600x600/png?text=Tecno%20TCD%20C12%2060W%20Type-C%20Cable",
+        "image": "/images/products-cards/TECNO-TCD-C12.svg",
         "size": "Standard",
         "isDefault": true
       }
@@ -5510,7 +5510,7 @@
     "productVariants": [
       {
         "color": "Default",
-        "image": "https://placehold.co/600x600/png?text=Tecno%20TCD%20CC01%2065W%20C-C%20Cable",
+        "image": "/images/products-cards/TECNO-TCD-CC01.svg",
         "size": "Standard",
         "isDefault": true
       }
@@ -5552,7 +5552,7 @@
     "productVariants": [
       {
         "color": "Default",
-        "image": "https://placehold.co/600x600/png?text=Tecno%20TR109C%20MiFi%20(All%20SIM%20Cards)",
+        "image": "/images/products-cards/TECNO-TR109C.svg",
         "size": "Standard",
         "isDefault": true
       }
@@ -5594,7 +5594,7 @@
     "productVariants": [
       {
         "color": "Default",
-        "image": "https://placehold.co/600x600/png?text=Tecno%20Watch%20W03A%20with%20SIM",
+        "image": "/images/products-cards/TECNO-W03A.svg",
         "size": "Standard",
         "isDefault": true
       }
@@ -5636,7 +5636,7 @@
     "productVariants": [
       {
         "color": "Default",
-        "image": "https://placehold.co/600x600/png?text=Tecno%20Watch%20TSP%20W03",
+        "image": "/images/products-cards/TECNO-W03.svg",
         "size": "Standard",
         "isDefault": true
       }
@@ -5678,7 +5678,7 @@
     "productVariants": [
       {
         "color": "Default",
-        "image": "https://placehold.co/600x600/png?text=Tecno%20Watch%20TSP%20WP02",
+        "image": "/images/products-cards/TECNO-WP02.svg",
         "size": "Standard",
         "isDefault": true
       }
@@ -5720,7 +5720,7 @@
     "productVariants": [
       {
         "color": "Default",
-        "image": "https://placehold.co/600x600/png?text=Tecno%20Watch%20TSP%20WP03",
+        "image": "/images/products-cards/TECNO-WP03.svg",
         "size": "Standard",
         "isDefault": true
       }
@@ -5762,7 +5762,7 @@
     "productVariants": [
       {
         "color": "Default",
-        "image": "https://placehold.co/600x600/png?text=Tecno%20S6%20Speaker",
+        "image": "/images/products-cards/TECNO-S6.svg",
         "size": "Standard",
         "isDefault": true
       }
@@ -5804,7 +5804,7 @@
     "productVariants": [
       {
         "color": "Default",
-        "image": "https://placehold.co/600x600/png?text=Tecno%20Power%20Bank%20P103%2010000mAh%2013.5W",
+        "image": "/images/products-cards/TECNO-P103.svg",
         "size": "Standard",
         "isDefault": true
       }
@@ -5846,7 +5846,7 @@
     "productVariants": [
       {
         "color": "Default",
-        "image": "https://placehold.co/600x600/png?text=Tecno%20Power%20Bank%20P202%2020000mAh%2017.5W",
+        "image": "/images/products-cards/TECNO-P202.svg",
         "size": "Standard",
         "isDefault": true
       }
@@ -5888,7 +5888,7 @@
     "productVariants": [
       {
         "color": "Default",
-        "image": "https://placehold.co/600x600/png?text=Tecno%20Pocket%20Bank%20S101Q%2010000mAh",
+        "image": "/images/products-cards/TECNO-S101Q.svg",
         "size": "Standard",
         "isDefault": true
       }
@@ -5930,7 +5930,7 @@
     "productVariants": [
       {
         "color": "Default",
-        "image": "https://placehold.co/600x600/png?text=Tecno%20Power%20Bank%20S201%2020000mAh%204%20Cables",
+        "image": "/images/products-cards/TECNO-S201.svg",
         "size": "Standard",
         "isDefault": true
       }
@@ -5972,7 +5972,7 @@
     "productVariants": [
       {
         "color": "Default",
-        "image": "https://placehold.co/600x600/png?text=Tecno%20Power%20Bank%20P204Q%2020000mAh%2022.5W",
+        "image": "/images/products-cards/TECNO-P204Q.svg",
         "size": "Standard",
         "isDefault": true
       }
@@ -6014,7 +6014,7 @@
     "productVariants": [
       {
         "color": "Default",
-        "image": "https://placehold.co/600x600/png?text=Tecno%20Power%20Bank%20P301%2030000mAh%2012.5W",
+        "image": "/images/products-cards/TECNO-P301.svg",
         "size": "Standard",
         "isDefault": true
       }
@@ -6096,7 +6096,7 @@
         "color": "Default",
         "size": "Standard",
         "isDefault": true,
-        "image": "https://placehold.co/600x600/png?text=HP%20840%20G7%20i5%208%2F256%2010th%20Gen%20Touch"
+        "image": "/images/products-cards/HP-840-G7-I5-8-256-10TH-GEN-TOUCH.svg"
       }
     ],
     "additionalInformation": [
@@ -6134,7 +6134,7 @@
         "color": "Default",
         "size": "Standard",
         "isDefault": true,
-        "image": "https://placehold.co/600x600/png?text=HP%201030%20G3%20i5%208%2F256%20Touch%20x360"
+        "image": "/images/products-cards/HP-1030-G3-I5-8-256-TOUCH-X360.svg"
       }
     ],
     "additionalInformation": [
@@ -6172,7 +6172,7 @@
         "color": "Default",
         "size": "Standard",
         "isDefault": true,
-        "image": "https://placehold.co/600x600/png?text=HP%201030%20G2%20i5%2016%2F256%20Touch%20x360"
+        "image": "/images/products-cards/HP-1030-G2-I5-16-256-TOUCH-X360.svg"
       }
     ],
     "additionalInformation": [
@@ -6210,7 +6210,7 @@
         "color": "Default",
         "size": "Standard",
         "isDefault": true,
-        "image": "https://placehold.co/600x600/png?text=HP%201030%20G2%20i5%208%2F256%20Touch%20x360"
+        "image": "/images/products-cards/HP-1030-G2-I5-8-256-TOUCH-X360.svg"
       }
     ],
     "additionalInformation": [
@@ -6248,7 +6248,7 @@
         "color": "Default",
         "size": "Standard",
         "isDefault": true,
-        "image": "https://placehold.co/600x600/png?text=HP%20845%20G8%20Ryzen%205%20Pro%208%2F256"
+        "image": "/images/products-cards/HP-845-G8-RYZEN-5-PRO-8-256.svg"
       }
     ],
     "additionalInformation": [
@@ -6286,7 +6286,7 @@
         "color": "Default",
         "size": "Standard",
         "isDefault": true,
-        "image": "https://placehold.co/600x600/png?text=HP%20EliteBook%20830%20G7%20i5%208%2F256"
+        "image": "/images/products-cards/HP-ELITEBOOK-830-G7-I5-8-256.svg"
       }
     ],
     "additionalInformation": [
@@ -6324,7 +6324,7 @@
         "color": "Default",
         "size": "Standard",
         "isDefault": true,
-        "image": "https://placehold.co/600x600/png?text=HP%20840%20G5%20i5%208%2F256"
+        "image": "/images/products-cards/HP-840-G5-I5-8-256.svg"
       }
     ],
     "additionalInformation": [
@@ -6362,7 +6362,7 @@
         "color": "Default",
         "size": "Standard",
         "isDefault": true,
-        "image": "https://placehold.co/600x600/png?text=HP%20830%20G5%20i5%208%2F256%208th%20Gen"
+        "image": "/images/products-cards/HP-830-G5-I5-8-256-8TH-GEN.svg"
       }
     ],
     "additionalInformation": [
@@ -6400,7 +6400,7 @@
         "color": "Default",
         "size": "Standard",
         "isDefault": true,
-        "image": "https://placehold.co/600x600/png?text=HP%20EliteBook%20745%20G6%20Ryzen%205%20Pro%208%2F256%20Touch%202GB%20Graphics"
+        "image": "/images/products-cards/HP-ELITEBOOK-745-G6-RYZEN-5-PRO-8-256-TOUCH-2GB-GRAPHICS.svg"
       }
     ],
     "additionalInformation": [
@@ -6438,7 +6438,7 @@
         "color": "Default",
         "size": "Standard",
         "isDefault": true,
-        "image": "https://placehold.co/600x600/png?text=HP%20735%20G5%20Ryzen%205%208%2F256"
+        "image": "/images/products-cards/HP-735-G5-RYZEN-5-8-256.svg"
       }
     ],
     "additionalInformation": [
@@ -6476,7 +6476,7 @@
         "color": "Default",
         "size": "Standard",
         "isDefault": true,
-        "image": "https://placehold.co/600x600/png?text=HP%20EliteBook%20735%20Ryzen%203%208%2F256"
+        "image": "/images/products-cards/HP-ELITEBOOK-735-RYZEN-3-8-256.svg"
       }
     ],
     "additionalInformation": [
@@ -6590,7 +6590,7 @@
         "color": "Default",
         "size": "Standard",
         "isDefault": true,
-        "image": "https://placehold.co/600x600/png?text=HP%20640%20G4%20i5%208%2F256"
+        "image": "/images/products-cards/HP-640-G4-I5-8-256.svg"
       }
     ],
     "additionalInformation": [
@@ -6628,7 +6628,7 @@
         "color": "Default",
         "size": "Standard",
         "isDefault": true,
-        "image": "https://placehold.co/600x600/png?text=HP%20640%20G3%20i5%208%2F256%207th%20Gen"
+        "image": "/images/products-cards/HP-640-G3-I5-8-256-7TH-GEN.svg"
       }
     ],
     "additionalInformation": [
@@ -6666,7 +6666,7 @@
         "color": "Default",
         "size": "Standard",
         "isDefault": true,
-        "image": "https://placehold.co/600x600/png?text=HP%20840%20G3%20i5%208%2F256"
+        "image": "/images/products-cards/HP-840-G3-I5-8-256.svg"
       }
     ],
     "additionalInformation": [
@@ -6704,7 +6704,7 @@
         "color": "Default",
         "size": "Standard",
         "isDefault": true,
-        "image": "https://placehold.co/600x600/png?text=HP%20840%20G1%20i5%208%2F500"
+        "image": "/images/products-cards/HP-840-G1-I5-8-500.svg"
       }
     ],
     "additionalInformation": [
@@ -6742,7 +6742,7 @@
         "color": "Default",
         "size": "Standard",
         "isDefault": true,
-        "image": "https://placehold.co/600x600/png?text=HP%20ProBook%2011%20G1%20Pentium%204%2F128%20Touch%20x360"
+        "image": "/images/products-cards/HP-PROBOOK-11-G1-PENTIUM-4-128-TOUCH-X360.svg"
       }
     ],
     "additionalInformation": [
@@ -6780,7 +6780,7 @@
         "color": "Default",
         "size": "Standard",
         "isDefault": true,
-        "image": "https://placehold.co/600x600/png?text=Lenovo%20X1%20Carbon%20i7%2016%2F512%2011th%20Gen"
+        "image": "/images/products-cards/LENOVO-X1-CARBON-I7-16-512-11TH-GEN.svg"
       }
     ],
     "additionalInformation": [
@@ -6818,7 +6818,7 @@
         "color": "Default",
         "size": "Standard",
         "isDefault": true,
-        "image": "https://placehold.co/600x600/png?text=Lenovo%20T14s%20i7%2016%2F512%2010th%20Gen%2014in"
+        "image": "/images/products-cards/LENOVO-T14S-I7-16-512-10TH-GEN-14IN.svg"
       }
     ],
     "additionalInformation": [
@@ -6856,7 +6856,7 @@
         "color": "Default",
         "size": "Standard",
         "isDefault": true,
-        "image": "https://placehold.co/600x600/png?text=Lenovo%20T480s%20i5%208%2F256"
+        "image": "/images/products-cards/LENOVO-T480S-I5-8-256.svg"
       }
     ],
     "additionalInformation": [
@@ -6894,7 +6894,7 @@
         "color": "Default",
         "size": "Standard",
         "isDefault": true,
-        "image": "https://placehold.co/600x600/png?text=Lenovo%20X1%20Yoga%20i5%2016%2F256%208th%20Gen%20Touch%20x360%20Black"
+        "image": "/images/products-cards/LENOVO-X1-YOGA-I5-16-256-8TH-GEN-TOUCH-X360-BLACK.svg"
       }
     ],
     "additionalInformation": [
@@ -6932,7 +6932,7 @@
         "color": "Default",
         "size": "Standard",
         "isDefault": true,
-        "image": "https://placehold.co/600x600/png?text=Lenovo%20X1%20Yoga%20i5%208%2F256%208th%20Gen%20Touch%20x360"
+        "image": "/images/products-cards/LENOVO-X1-YOGA-I5-8-256-8TH-GEN-TOUCH-X360.svg"
       }
     ],
     "additionalInformation": [
@@ -6970,7 +6970,7 @@
         "color": "Default",
         "size": "Standard",
         "isDefault": true,
-        "image": "https://placehold.co/600x600/png?text=Lenovo%20Yoga%20L390%20i5%2016%2F256%208th%20Gen"
+        "image": "/images/products-cards/LENOVO-YOGA-L390-I5-16-256-8TH-GEN.svg"
       }
     ],
     "additionalInformation": [
@@ -7008,7 +7008,7 @@
         "color": "Default",
         "size": "Standard",
         "isDefault": true,
-        "image": "https://placehold.co/600x600/png?text=Lenovo%20L13%20Yoga%20i5%208%2F256%20Touch%20x360%2011th%20Gen"
+        "image": "/images/products-cards/LENOVO-L13-YOGA-I5-8-256-TOUCH-X360-11TH-GEN.svg"
       }
     ],
     "additionalInformation": [
@@ -7046,7 +7046,7 @@
         "color": "Default",
         "size": "Standard",
         "isDefault": true,
-        "image": "https://placehold.co/600x600/png?text=Lenovo%20T490s%20i5%2016%2F256%208th%20Gen"
+        "image": "/images/products-cards/LENOVO-T490S-I5-16-256-8TH-GEN.svg"
       }
     ],
     "additionalInformation": [
@@ -7084,7 +7084,7 @@
         "color": "Default",
         "size": "Standard",
         "isDefault": true,
-        "image": "https://placehold.co/600x600/png?text=Lenovo%20T490s%20i5%208%2F256"
+        "image": "/images/products-cards/LENOVO-T490S-I5-8-256.svg"
       }
     ],
     "additionalInformation": [
@@ -7122,7 +7122,7 @@
         "color": "Default",
         "size": "Standard",
         "isDefault": true,
-        "image": "https://placehold.co/600x600/png?text=Lenovo%20T14s%20Ryzen%205%20Pro%208%2F256"
+        "image": "/images/products-cards/LENOVO-T14S-RYZEN-5-PRO-8-256.svg"
       }
     ],
     "additionalInformation": [
@@ -7160,7 +7160,7 @@
         "color": "Default",
         "size": "Standard",
         "isDefault": true,
-        "image": "https://placehold.co/600x600/png?text=Lenovo%20X280%20i5%208%2F256"
+        "image": "/images/products-cards/LENOVO-X280-I5-8-256.svg"
       }
     ],
     "additionalInformation": [
@@ -7198,7 +7198,7 @@
         "color": "Default",
         "size": "Standard",
         "isDefault": true,
-        "image": "https://placehold.co/600x600/png?text=Lenovo%20T460s%20i5%208%2F256"
+        "image": "/images/products-cards/LENOVO-T460S-I5-8-256.svg"
       }
     ],
     "additionalInformation": [
@@ -7236,7 +7236,7 @@
         "color": "Default",
         "size": "Standard",
         "isDefault": true,
-        "image": "https://placehold.co/600x600/png?text=Lenovo%20T460%20i5%208%2F256"
+        "image": "/images/products-cards/LENOVO-T460-I5-8-256.svg"
       }
     ],
     "additionalInformation": [
@@ -7274,7 +7274,7 @@
         "color": "Default",
         "size": "Standard",
         "isDefault": true,
-        "image": "https://placehold.co/600x600/png?text=Lenovo%20T470s%20i5%208%2F256%207th%20Gen"
+        "image": "/images/products-cards/LENOVO-T470S-I5-8-256-7TH-GEN.svg"
       }
     ],
     "additionalInformation": [
@@ -7312,7 +7312,7 @@
         "color": "Default",
         "size": "Standard",
         "isDefault": true,
-        "image": "https://placehold.co/600x600/png?text=Lenovo%20T470s%20i5%208%2F256"
+        "image": "/images/products-cards/LENOVO-T470S-I5-8-256.svg"
       }
     ],
     "additionalInformation": [
@@ -7350,7 +7350,7 @@
         "color": "Default",
         "size": "Standard",
         "isDefault": true,
-        "image": "https://placehold.co/600x600/png?text=Lenovo%20L470%20i7%208%2F256%207th%20Gen"
+        "image": "/images/products-cards/LENOVO-L470-I7-8-256-7TH-GEN.svg"
       }
     ],
     "additionalInformation": [
@@ -7388,7 +7388,7 @@
         "color": "Default",
         "size": "Standard",
         "isDefault": true,
-        "image": "https://placehold.co/600x600/png?text=Lenovo%20L480%20i5%208%2F256%207th%20Gen"
+        "image": "/images/products-cards/LENOVO-L480-I5-8-256-7TH-GEN.svg"
       }
     ],
     "additionalInformation": [
@@ -7426,7 +7426,7 @@
         "color": "Default",
         "size": "Standard",
         "isDefault": true,
-        "image": "https://placehold.co/600x600/png?text=Lenovo%20L490%20i5%208%2F256%208th%20Gen"
+        "image": "/images/products-cards/LENOVO-L490-I5-8-256-8TH-GEN.svg"
       }
     ],
     "additionalInformation": [
@@ -7464,7 +7464,7 @@
         "color": "Default",
         "size": "Standard",
         "isDefault": true,
-        "image": "https://placehold.co/600x600/png?text=Lenovo%20T450s%20i7%208%2F256"
+        "image": "/images/products-cards/LENOVO-T450S-I7-8-256.svg"
       }
     ],
     "additionalInformation": [
@@ -7502,7 +7502,7 @@
         "color": "Default",
         "size": "Standard",
         "isDefault": true,
-        "image": "https://placehold.co/600x600/png?text=Lenovo%20T450s%20i7%208%2F500"
+        "image": "/images/products-cards/LENOVO-T450S-I7-8-500.svg"
       }
     ],
     "additionalInformation": [
@@ -7540,7 +7540,7 @@
         "color": "Default",
         "size": "Standard",
         "isDefault": true,
-        "image": "https://placehold.co/600x600/png?text=Lenovo%20T450s%20i5%208%2F500"
+        "image": "/images/products-cards/LENOVO-T450S-I5-8-500.svg"
       }
     ],
     "additionalInformation": [
@@ -7578,7 +7578,7 @@
         "color": "Default",
         "size": "Standard",
         "isDefault": true,
-        "image": "https://placehold.co/600x600/png?text=Lenovo%20T450%20i5%208%2F500"
+        "image": "/images/products-cards/LENOVO-T450-I5-8-500.svg"
       }
     ],
     "additionalInformation": [
@@ -7616,7 +7616,7 @@
         "color": "Default",
         "size": "Standard",
         "isDefault": true,
-        "image": "https://placehold.co/600x600/png?text=Lenovo%20T440%20i7%208%2F500"
+        "image": "/images/products-cards/LENOVO-T440-I7-8-500.svg"
       }
     ],
     "additionalInformation": [
@@ -7654,7 +7654,7 @@
         "color": "Default",
         "size": "Standard",
         "isDefault": true,
-        "image": "https://placehold.co/600x600/png?text=Lenovo%20T440%20i5%208%2F500"
+        "image": "/images/products-cards/LENOVO-T440-I5-8-500.svg"
       }
     ],
     "additionalInformation": [
@@ -7692,7 +7692,7 @@
         "color": "Default",
         "size": "Standard",
         "isDefault": true,
-        "image": "https://placehold.co/600x600/png?text=Lenovo%20X270%20i7%208%2F256%207th%20Gen"
+        "image": "/images/products-cards/LENOVO-X270-I7-8-256-7TH-GEN.svg"
       }
     ],
     "additionalInformation": [
@@ -7730,7 +7730,7 @@
         "color": "Default",
         "size": "Standard",
         "isDefault": true,
-        "image": "https://placehold.co/600x600/png?text=Lenovo%20X270%20i5%208%2F256%207th%20Gen"
+        "image": "/images/products-cards/LENOVO-X270-I5-8-256-7TH-GEN.svg"
       }
     ],
     "additionalInformation": [
@@ -7768,7 +7768,7 @@
         "color": "Default",
         "size": "Standard",
         "isDefault": true,
-        "image": "https://placehold.co/600x600/png?text=Lenovo%20X270%20i5%208%2F256%206th%20Gen"
+        "image": "/images/products-cards/LENOVO-X270-I5-8-256-6TH-GEN.svg"
       }
     ],
     "additionalInformation": [
@@ -7806,7 +7806,7 @@
         "color": "Default",
         "size": "Standard",
         "isDefault": true,
-        "image": "https://placehold.co/600x600/png?text=Lenovo%20X260%20i5%208%2F256"
+        "image": "/images/products-cards/LENOVO-X260-I5-8-256.svg"
       }
     ],
     "additionalInformation": [
@@ -7844,7 +7844,7 @@
         "color": "Default",
         "size": "Standard",
         "isDefault": true,
-        "image": "https://placehold.co/600x600/png?text=Lenovo%20X240%20i7%208%2F500"
+        "image": "/images/products-cards/LENOVO-X240-I7-8-500.svg"
       }
     ],
     "additionalInformation": [
@@ -7882,7 +7882,7 @@
         "color": "Default",
         "size": "Standard",
         "isDefault": true,
-        "image": "https://placehold.co/600x600/png?text=Lenovo%20X250%20i5%208%2F500"
+        "image": "/images/products-cards/LENOVO-X250-I5-8-500.svg"
       }
     ],
     "additionalInformation": [
@@ -7920,7 +7920,7 @@
         "color": "Default",
         "size": "Standard",
         "isDefault": true,
-        "image": "https://placehold.co/600x600/png?text=Lenovo%20X240%20i5%208%2F500"
+        "image": "/images/products-cards/LENOVO-X240-I5-8-500.svg"
       }
     ],
     "additionalInformation": [
@@ -7958,7 +7958,7 @@
         "color": "Default",
         "size": "Standard",
         "isDefault": true,
-        "image": "https://placehold.co/600x600/png?text=Lenovo%20Yoga%2011e%20Core%20M3%204%2F128%208th%20Gen"
+        "image": "/images/products-cards/LENOVO-YOGA-11E-CORE-M3-4-128-8TH-GEN.svg"
       }
     ],
     "additionalInformation": [
@@ -7996,7 +7996,7 @@
         "color": "Default",
         "size": "Standard",
         "isDefault": true,
-        "image": "https://placehold.co/600x600/png?text=Lenovo%20Yoga%2011e%204%2F128%20Touch%20x360%20with%20Stylus"
+        "image": "/images/products-cards/LENOVO-YOGA-11E-4-128-TOUCH-X360-WITH-STYLUS.svg"
       }
     ],
     "additionalInformation": [
@@ -8034,7 +8034,7 @@
         "color": "Default",
         "size": "Standard",
         "isDefault": true,
-        "image": "https://placehold.co/600x600/png?text=Lenovo%20Yoga%2011e%20i3%204%2F128%20Touch%20x360"
+        "image": "/images/products-cards/LENOVO-YOGA-11E-I3-4-128-TOUCH-X360.svg"
       }
     ],
     "additionalInformation": [
@@ -8072,7 +8072,7 @@
         "color": "Default",
         "size": "Standard",
         "isDefault": true,
-        "image": "https://placehold.co/600x600/png?text=Lenovo%20Yoga%2012%208%2F128%20Touch%20x360"
+        "image": "/images/products-cards/LENOVO-YOGA-12-8-128-TOUCH-X360.svg"
       }
     ],
     "additionalInformation": [
@@ -8110,7 +8110,7 @@
         "color": "Default",
         "size": "Standard",
         "isDefault": true,
-        "image": "https://placehold.co/600x600/png?text=Lenovo%20Yoga%2014%20i7%208%2F256%20Touch%20x360"
+        "image": "/images/products-cards/LENOVO-YOGA-14-I7-8-256-TOUCH-X360.svg"
       }
     ],
     "additionalInformation": [
@@ -8148,7 +8148,7 @@
         "color": "Default",
         "size": "Standard",
         "isDefault": true,
-        "image": "https://placehold.co/600x600/png?text=Dell%205300%20i5%202-in-1%208%2F256"
+        "image": "/images/products-cards/DELL-5300-I5-2-IN-1-8-256.svg"
       }
     ],
     "additionalInformation": [
@@ -8186,7 +8186,7 @@
         "color": "Default",
         "size": "Standard",
         "isDefault": true,
-        "image": "https://placehold.co/600x600/png?text=Dell%207390%20i5%202-in-1%208%2F256"
+        "image": "/images/products-cards/DELL-7390-I5-2-IN-1-8-256.svg"
       }
     ],
     "additionalInformation": [
@@ -8224,7 +8224,7 @@
         "color": "Default",
         "size": "Standard",
         "isDefault": true,
-        "image": "https://placehold.co/600x600/png?text=Dell%207389%202-in-1%20i5%208%2F256%20Touch"
+        "image": "/images/products-cards/DELL-7389-2-IN-1-I5-8-256-TOUCH.svg"
       }
     ],
     "additionalInformation": [
@@ -8262,7 +8262,7 @@
         "color": "Default",
         "size": "Standard",
         "isDefault": true,
-        "image": "https://placehold.co/600x600/png?text=Dell%207300%20i5%20Touch"
+        "image": "/images/products-cards/DELL-7300-I5-TOUCH.svg"
       }
     ],
     "additionalInformation": [
@@ -8300,7 +8300,7 @@
         "color": "Default",
         "size": "Standard",
         "isDefault": true,
-        "image": "https://placehold.co/600x600/png?text=Dell%207300%20i5%208%2F256"
+        "image": "/images/products-cards/DELL-7300-I5-8-256.svg"
       }
     ],
     "additionalInformation": [
@@ -8338,7 +8338,7 @@
         "color": "Default",
         "size": "Standard",
         "isDefault": true,
-        "image": "https://placehold.co/600x600/png?text=Dell%205300%20i5%208%2F256%20Touch%208th%20Gen"
+        "image": "/images/products-cards/DELL-5300-I5-8-256-TOUCH-8TH-GEN.svg"
       }
     ],
     "additionalInformation": [
@@ -8376,7 +8376,7 @@
         "color": "Default",
         "size": "Standard",
         "isDefault": true,
-        "image": "https://placehold.co/600x600/png?text=Dell%205300%20i5%208%2F256"
+        "image": "/images/products-cards/DELL-5300-I5-8-256.svg"
       }
     ],
     "additionalInformation": [
@@ -8414,7 +8414,7 @@
         "color": "Default",
         "size": "Standard",
         "isDefault": true,
-        "image": "https://placehold.co/600x600/png?text=Dell%207290%20i5%208%2F256"
+        "image": "/images/products-cards/DELL-7290-I5-8-256.svg"
       }
     ],
     "additionalInformation": [
@@ -8452,7 +8452,7 @@
         "color": "Default",
         "size": "Standard",
         "isDefault": true,
-        "image": "https://placehold.co/600x600/png?text=Dell%207390%20i5%208%2F256%20Touch"
+        "image": "/images/products-cards/DELL-7390-I5-8-256-TOUCH.svg"
       }
     ],
     "additionalInformation": [
@@ -8490,7 +8490,7 @@
         "color": "Default",
         "size": "Standard",
         "isDefault": true,
-        "image": "https://placehold.co/600x600/png?text=Dell%207390%20i5%208%2F256"
+        "image": "/images/products-cards/DELL-7390-I5-8-256.svg"
       }
     ],
     "additionalInformation": [
@@ -8528,7 +8528,7 @@
         "color": "Default",
         "size": "Standard",
         "isDefault": true,
-        "image": "https://placehold.co/600x600/png?text=Dell%207280%20i5%208%2F256%206th%20Gen"
+        "image": "/images/products-cards/DELL-7280-I5-8-256-6TH-GEN.svg"
       }
     ],
     "additionalInformation": [
@@ -8566,7 +8566,7 @@
         "color": "Default",
         "size": "Standard",
         "isDefault": true,
-        "image": "https://placehold.co/600x600/png?text=Dell%207280%20i7%20Touch%208%2F256"
+        "image": "/images/products-cards/DELL-7280-I7-TOUCH-8-256.svg"
       }
     ],
     "additionalInformation": [
@@ -8604,7 +8604,7 @@
         "color": "Default",
         "size": "Standard",
         "isDefault": true,
-        "image": "https://placehold.co/600x600/png?text=Dell%207280%20i7%208%2F256"
+        "image": "/images/products-cards/DELL-7280-I7-8-256.svg"
       }
     ],
     "additionalInformation": [
@@ -8642,7 +8642,7 @@
         "color": "Default",
         "size": "Standard",
         "isDefault": true,
-        "image": "https://placehold.co/600x600/png?text=Dell%207450%20i7%208%2F256"
+        "image": "/images/products-cards/DELL-7450-I7-8-256.svg"
       }
     ],
     "additionalInformation": [
@@ -8680,7 +8680,7 @@
         "color": "Default",
         "size": "Standard",
         "isDefault": true,
-        "image": "https://placehold.co/600x600/png?text=Dell%207450%20i5%208%2F256"
+        "image": "/images/products-cards/DELL-7450-I5-8-256.svg"
       }
     ],
     "additionalInformation": [
@@ -8718,7 +8718,7 @@
         "color": "Default",
         "size": "Standard",
         "isDefault": true,
-        "image": "https://placehold.co/600x600/png?text=Dell%207440%20i5%208%2F256"
+        "image": "/images/products-cards/DELL-7440-I5-8-256.svg"
       }
     ],
     "additionalInformation": [
@@ -8832,7 +8832,7 @@
         "color": "Default",
         "size": "Standard",
         "isDefault": true,
-        "image": "https://placehold.co/600x600/png?text=Itel%202167"
+        "image": "/images/products-cards/ITEL-2167.svg"
       }
     ],
     "additionalInformation": [
@@ -9098,7 +9098,7 @@
         "color": "Default",
         "size": "Standard",
         "isDefault": true,
-        "image": "https://placehold.co/600x600/png?text=Tecno%20T316"
+        "image": "/images/products-cards/TECNO-T316.svg"
       }
     ],
     "additionalInformation": [
@@ -9136,7 +9136,7 @@
         "color": "Default",
         "size": "Standard",
         "isDefault": true,
-        "image": "https://placehold.co/600x600/png?text=Tecno%20T455"
+        "image": "/images/products-cards/TECNO-T455.svg"
       }
     ],
     "additionalInformation": [
@@ -9212,7 +9212,7 @@
         "color": "Default",
         "size": "Standard",
         "isDefault": true,
-        "image": "https://placehold.co/600x600/png?text=Tecno%20Pop%2020c%20(64%2B4)"
+        "image": "/images/products-cards/TECNO-POP-20C-64-PLUS-4.svg"
       }
     ],
     "additionalInformation": [
@@ -9478,7 +9478,7 @@
         "color": "Default",
         "size": "Standard",
         "isDefault": true,
-        "image": "https://placehold.co/600x600/png?text=Tecno%20Pova%20Curved%202%20(256%2B8)"
+        "image": "/images/products-cards/TECNO-POVA-CURVED-2-256-PLUS-8.svg"
       }
     ],
     "additionalInformation": [
@@ -9858,7 +9858,7 @@
         "color": "Default",
         "size": "Standard",
         "isDefault": true,
-        "image": "https://placehold.co/600x600/png?text=Infinix%20Note%2060%20Pro%20(256%2B8)"
+        "image": "/images/products-cards/INFINIX-NOTE-60-PRO-256-PLUS-8.svg"
       }
     ],
     "additionalInformation": [
@@ -10124,7 +10124,7 @@
         "color": "Default",
         "size": "Standard",
         "isDefault": true,
-        "image": "https://placehold.co/600x600/png?text=Oppo%20Reno%2015F%205G%20(512%2B12)"
+        "image": "/images/products-cards/OPPO-RENO-15F-5G-512-PLUS-12.svg"
       }
     ],
     "additionalInformation": [
@@ -10162,7 +10162,7 @@
         "color": "Default",
         "size": "Standard",
         "isDefault": true,
-        "image": "https://placehold.co/600x600/png?text=Oppo%20Reno%2016F%205G%20(256%2B8)"
+        "image": "/images/products-cards/OPPO-RENO-16F-5G-256-PLUS-8.svg"
       }
     ],
     "additionalInformation": [
@@ -10314,7 +10314,7 @@
         "color": "Default",
         "size": "Standard",
         "isDefault": true,
-        "image": "https://placehold.co/600x600/png?text=Samsung%20A07s%20(64%2B4)"
+        "image": "/images/products-cards/SAMSUNG-A07S-64-PLUS-4.svg"
       }
     ],
     "additionalInformation": [
@@ -10352,7 +10352,7 @@
         "color": "Default",
         "size": "Standard",
         "isDefault": true,
-        "image": "https://placehold.co/600x600/png?text=Atel%20Pop%208%20(64%2B3)"
+        "image": "/images/products-cards/ATEL-POP-8-64-PLUS-3.svg"
       }
     ],
     "additionalInformation": [
@@ -10390,7 +10390,7 @@
         "color": "Default",
         "size": "Standard",
         "isDefault": true,
-        "image": "https://placehold.co/600x600/png?text=Atel%20Hot%2040i%20(64%2B3)"
+        "image": "/images/products-cards/ATEL-HOT-40I-64-PLUS-3.svg"
       }
     ],
     "additionalInformation": [
@@ -10428,7 +10428,7 @@
         "color": "Default",
         "size": "Standard",
         "isDefault": true,
-        "image": "https://placehold.co/600x600/png?text=Atel%20Hot%2050i%20(64%2B3)"
+        "image": "/images/products-cards/ATEL-HOT-50I-64-PLUS-3.svg"
       }
     ],
     "additionalInformation": [
@@ -10466,7 +10466,7 @@
         "color": "Default",
         "size": "Standard",
         "isDefault": true,
-        "image": "https://placehold.co/600x600/png?text=Atel%2014c%20(64%2B3)"
+        "image": "/images/products-cards/ATEL-14C-64-PLUS-3.svg"
       }
     ],
     "additionalInformation": [
@@ -10656,7 +10656,7 @@
         "color": "Default",
         "size": "Standard",
         "isDefault": true,
-        "image": "https://placehold.co/600x600/png?text=Vifone%20SmartOpas"
+        "image": "/images/products-cards/VIFONE-SMARTOPAS.svg"
       }
     ],
     "additionalInformation": [
@@ -10694,7 +10694,7 @@
         "color": "Default",
         "size": "Standard",
         "isDefault": true,
-        "image": "https://placehold.co/600x600/png?text=Vifone%20We%2B%20W60"
+        "image": "/images/products-cards/VIFONE-WE-PLUS-W60.svg"
       }
     ],
     "additionalInformation": [
@@ -10732,7 +10732,7 @@
         "color": "Default",
         "size": "Standard",
         "isDefault": true,
-        "image": "https://placehold.co/600x600/png?text=Vifone%20Buddy%20A6"
+        "image": "/images/products-cards/VIFONE-BUDDY-A6.svg"
       }
     ],
     "additionalInformation": [
@@ -10770,7 +10770,7 @@
         "color": "Default",
         "size": "Standard",
         "isDefault": true,
-        "image": "https://placehold.co/600x600/png?text=Luxus%20X26%20Ultra%20(64%2B4)"
+        "image": "/images/products-cards/LUXUS-X26-ULTRA-64-PLUS-4.svg"
       }
     ],
     "additionalInformation": [
@@ -10808,7 +10808,7 @@
         "color": "Default",
         "size": "Standard",
         "isDefault": true,
-        "image": "https://placehold.co/600x600/png?text=Q-Seven%20Q-455"
+        "image": "/images/products-cards/Q-SEVEN-Q-455.svg"
       }
     ],
     "additionalInformation": [
@@ -10846,7 +10846,7 @@
         "color": "Default",
         "size": "Standard",
         "isDefault": true,
-        "image": "https://placehold.co/600x600/png?text=Q-Seven%20GT2520"
+        "image": "/images/products-cards/Q-SEVEN-GT2520.svg"
       }
     ],
     "additionalInformation": [
@@ -10884,7 +10884,7 @@
         "color": "Default",
         "size": "Standard",
         "isDefault": true,
-        "image": "https://placehold.co/600x600/png?text=X.Oda%20Mint"
+        "image": "/images/products-cards/X-ODA-MINT.svg"
       }
     ],
     "additionalInformation": [
@@ -10922,7 +10922,7 @@
         "color": "Default",
         "size": "Standard",
         "isDefault": true,
-        "image": "https://placehold.co/600x600/png?text=X.Oda%20T19"
+        "image": "/images/products-cards/X-ODA-T19.svg"
       }
     ],
     "additionalInformation": [
@@ -10960,7 +10960,7 @@
         "color": "Default",
         "size": "Standard",
         "isDefault": true,
-        "image": "https://placehold.co/600x600/png?text=X.Oda%20Flip%20F2"
+        "image": "/images/products-cards/X-ODA-FLIP-F2.svg"
       }
     ],
     "additionalInformation": [
@@ -10998,7 +10998,7 @@
         "color": "Default",
         "size": "Standard",
         "isDefault": true,
-        "image": "https://placehold.co/600x600/png?text=Corn%20B110%20(without%20charger)"
+        "image": "/images/products-cards/CORN-B110-WITHOUT-CHARGER.svg"
       }
     ],
     "additionalInformation": [
@@ -11036,7 +11036,7 @@
         "color": "Default",
         "size": "Standard",
         "isDefault": true,
-        "image": "https://placehold.co/600x600/png?text=Corn%20C501"
+        "image": "/images/products-cards/CORN-C501.svg"
       }
     ],
     "additionalInformation": [
@@ -11074,7 +11074,7 @@
         "color": "Default",
         "size": "Standard",
         "isDefault": true,
-        "image": "https://placehold.co/600x600/png?text=Corn%20C505"
+        "image": "/images/products-cards/CORN-C505.svg"
       }
     ],
     "additionalInformation": [
@@ -11112,7 +11112,7 @@
         "color": "Default",
         "size": "Standard",
         "isDefault": true,
-        "image": "https://placehold.co/600x600/png?text=Corn%20C502%20Pro"
+        "image": "/images/products-cards/CORN-C502-PRO.svg"
       }
     ],
     "additionalInformation": [
@@ -11150,7 +11150,7 @@
         "color": "Default",
         "size": "Standard",
         "isDefault": true,
-        "image": "https://placehold.co/600x600/png?text=Corn%20B313%20Mini"
+        "image": "/images/products-cards/CORN-B313-MINI.svg"
       }
     ],
     "additionalInformation": [
@@ -11188,7 +11188,7 @@
         "color": "Default",
         "size": "Standard",
         "isDefault": true,
-        "image": "https://placehold.co/600x600/png?text=Corn%20A380%20Mini"
+        "image": "/images/products-cards/CORN-A380-MINI.svg"
       }
     ],
     "additionalInformation": [
@@ -11226,7 +11226,7 @@
         "color": "Default",
         "size": "Standard",
         "isDefault": true,
-        "image": "https://placehold.co/600x600/png?text=Corn%20C9010"
+        "image": "/images/products-cards/CORN-C9010.svg"
       }
     ],
     "additionalInformation": [
@@ -11264,7 +11264,7 @@
         "color": "Default",
         "size": "Standard",
         "isDefault": true,
-        "image": "https://placehold.co/600x600/png?text=Corn%20C528%20New"
+        "image": "/images/products-cards/CORN-C528-NEW.svg"
       }
     ],
     "additionalInformation": [
@@ -11302,7 +11302,7 @@
         "color": "Default",
         "size": "Standard",
         "isDefault": true,
-        "image": "https://placehold.co/600x600/png?text=F%2B%20170L"
+        "image": "/images/products-cards/F-PLUS-170L.svg"
       }
     ],
     "additionalInformation": [
@@ -11340,7 +11340,7 @@
         "color": "Default",
         "size": "Standard",
         "isDefault": true,
-        "image": "https://placehold.co/600x600/png?text=Calus%20T316"
+        "image": "/images/products-cards/CALUS-T316.svg"
       }
     ],
     "additionalInformation": [
@@ -11378,7 +11378,7 @@
         "color": "Default",
         "size": "Standard",
         "isDefault": true,
-        "image": "https://placehold.co/600x600/png?text=Calus%20C5600N"
+        "image": "/images/products-cards/CALUS-C5600N.svg"
       }
     ],
     "additionalInformation": [
@@ -11416,7 +11416,7 @@
         "color": "Default",
         "size": "Standard",
         "isDefault": true,
-        "image": "https://placehold.co/600x600/png?text=Calus%20C3210%20Mini"
+        "image": "/images/products-cards/CALUS-C3210-MINI.svg"
       }
     ],
     "additionalInformation": [
@@ -11454,7 +11454,7 @@
         "color": "Default",
         "size": "Standard",
         "isDefault": true,
-        "image": "https://placehold.co/600x600/png?text=Calus%20T5810"
+        "image": "/images/products-cards/CALUS-T5810.svg"
       }
     ],
     "additionalInformation": [
@@ -11492,7 +11492,7 @@
         "color": "Default",
         "size": "Standard",
         "isDefault": true,
-        "image": "https://placehold.co/600x600/png?text=Oking%20K2163"
+        "image": "/images/products-cards/OKING-K2163.svg"
       }
     ],
     "additionalInformation": [
@@ -11530,7 +11530,7 @@
         "color": "Default",
         "size": "Standard",
         "isDefault": true,
-        "image": "https://placehold.co/600x600/png?text=Oking%20K2173"
+        "image": "/images/products-cards/OKING-K2173.svg"
       }
     ],
     "additionalInformation": [
@@ -11568,7 +11568,7 @@
         "color": "Default",
         "size": "Standard",
         "isDefault": true,
-        "image": "https://placehold.co/600x600/png?text=Oking%20K101"
+        "image": "/images/products-cards/OKING-K101.svg"
       }
     ],
     "additionalInformation": [
@@ -11606,7 +11606,7 @@
         "color": "Default",
         "size": "Standard",
         "isDefault": true,
-        "image": "https://placehold.co/600x600/png?text=Oking%20K301"
+        "image": "/images/products-cards/OKING-K301.svg"
       }
     ],
     "additionalInformation": [
@@ -11644,7 +11644,7 @@
         "color": "Default",
         "size": "Standard",
         "isDefault": true,
-        "image": "https://placehold.co/600x600/png?text=Oking%20K303"
+        "image": "/images/products-cards/OKING-K303.svg"
       }
     ],
     "additionalInformation": [
@@ -11682,7 +11682,7 @@
         "color": "Default",
         "size": "Standard",
         "isDefault": true,
-        "image": "https://placehold.co/600x600/png?text=Oking%20Ok%20i15%20Mini"
+        "image": "/images/products-cards/OKING-OK-I15-MINI.svg"
       }
     ],
     "additionalInformation": [
@@ -11720,7 +11720,7 @@
         "color": "Default",
         "size": "Standard",
         "isDefault": true,
-        "image": "https://placehold.co/600x600/png?text=Oking%20Ok%20G80"
+        "image": "/images/products-cards/OKING-OK-G80.svg"
       }
     ],
     "additionalInformation": [
@@ -11758,7 +11758,7 @@
         "color": "Default",
         "size": "Standard",
         "isDefault": true,
-        "image": "https://placehold.co/600x600/png?text=KGTel%20K5620"
+        "image": "/images/products-cards/KGTEL-K5620.svg"
       }
     ],
     "additionalInformation": [
@@ -11796,7 +11796,7 @@
         "color": "Default",
         "size": "Standard",
         "isDefault": true,
-        "image": "https://placehold.co/600x600/png?text=Winro%20W216"
+        "image": "/images/products-cards/WINRO-W216.svg"
       }
     ],
     "additionalInformation": [
@@ -11834,7 +11834,7 @@
         "color": "Default",
         "size": "Standard",
         "isDefault": true,
-        "image": "https://placehold.co/600x600/png?text=Winro%20T445"
+        "image": "/images/products-cards/WINRO-T445.svg"
       }
     ],
     "additionalInformation": [
@@ -11872,7 +11872,7 @@
         "color": "Default",
         "size": "Standard",
         "isDefault": true,
-        "image": "https://placehold.co/600x600/png?text=Gerd%20G14"
+        "image": "/images/products-cards/GERD-G14.svg"
       }
     ],
     "additionalInformation": [
@@ -11910,7 +11910,7 @@
         "color": "Default",
         "size": "Standard",
         "isDefault": true,
-        "image": "https://placehold.co/600x600/png?text=Ugbad%20U177"
+        "image": "/images/products-cards/UGBAD-U177.svg"
       }
     ],
     "additionalInformation": [
@@ -11948,7 +11948,7 @@
         "color": "Default",
         "size": "Standard",
         "isDefault": true,
-        "image": "https://placehold.co/600x600/png?text=Damal%20D2300"
+        "image": "/images/products-cards/DAMAL-D2300.svg"
       }
     ],
     "additionalInformation": [
@@ -11986,7 +11986,7 @@
         "color": "Default",
         "size": "Standard",
         "isDefault": true,
-        "image": "https://placehold.co/600x600/png?text=Damal%20D514"
+        "image": "/images/products-cards/DAMAL-D514.svg"
       }
     ],
     "additionalInformation": [
@@ -12024,7 +12024,7 @@
         "color": "Default",
         "size": "Standard",
         "isDefault": true,
-        "image": "https://placehold.co/600x600/png?text=Damal%20D515"
+        "image": "/images/products-cards/DAMAL-D515.svg"
       }
     ],
     "additionalInformation": [
@@ -12062,7 +12062,7 @@
         "color": "Default",
         "size": "Standard",
         "isDefault": true,
-        "image": "https://placehold.co/600x600/png?text=Damal%20D502"
+        "image": "/images/products-cards/DAMAL-D502.svg"
       }
     ],
     "additionalInformation": [
@@ -12100,7 +12100,7 @@
         "color": "Default",
         "size": "Standard",
         "isDefault": true,
-        "image": "https://placehold.co/600x600/png?text=Damal%20D503"
+        "image": "/images/products-cards/DAMAL-D503.svg"
       }
     ],
     "additionalInformation": [
@@ -12138,7 +12138,7 @@
         "color": "Default",
         "size": "Standard",
         "isDefault": true,
-        "image": "https://placehold.co/600x600/png?text=Generic%20Quality%20Pods"
+        "image": "/images/products-cards/GENERIC-QUALITY-PODS.svg"
       }
     ],
     "additionalInformation": [
@@ -12176,7 +12176,7 @@
         "color": "Default",
         "size": "Standard",
         "isDefault": true,
-        "image": "https://placehold.co/600x600/png?text=Generic%20Type-C%20Charger%2012W"
+        "image": "/images/products-cards/GENERIC-TYPE-C-CHARGER-12W.svg"
       }
     ],
     "additionalInformation": [
@@ -12214,7 +12214,7 @@
         "color": "Default",
         "size": "Standard",
         "isDefault": true,
-        "image": "https://placehold.co/600x600/png?text=Saffron%20Extension%20T64U"
+        "image": "/images/products-cards/SAFFRON-EXTENSION-T64U.svg"
       }
     ],
     "additionalInformation": [
@@ -12252,7 +12252,7 @@
         "color": "Default",
         "size": "Standard",
         "isDefault": true,
-        "image": "https://placehold.co/600x600/png?text=Saffron%20Extension%20T65U"
+        "image": "/images/products-cards/SAFFRON-EXTENSION-T65U.svg"
       }
     ],
     "additionalInformation": [

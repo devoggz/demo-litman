@@ -8,7 +8,7 @@ const get = (u) => fetch(u, { headers: UA, signal: AbortSignal.timeout(15000) })
 const seed = JSON.parse(fs.readFileSync(SEED, "utf8"));
 const id = (p) => p.sku || p.slug;
 const image = (p) => p.productVariants?.[0]?.image;
-const real = (u) => !!u && !u.includes("placehold") && (!u.startsWith("/") || fs.existsSync("public" + u));
+const real = (u) => !!u && !u.includes("placehold") && !u.includes("/products-cards/") && (!u.startsWith("/") || fs.existsSync("public" + u));
 const setImage = (p, url) => {
   const base = p.productVariants?.[0] ?? { color: "Default", size: "Standard" };
   p.productVariants = [{ ...base, image: url, isDefault: true }];
