@@ -1,3 +1,4 @@
+import { localDB } from "@/app/lib/local-db/client";
 import type { MetadataRoute } from "next";
 
 import { prisma } from "@/app/lib/prisma";
@@ -7,7 +8,7 @@ export const revalidate = 3600;
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const [products, categories] = await Promise.all([
-    prisma.product.findMany({ select: { slug: true, updatedAt: true } }),
+    localDB.product.findMany({ select: { slug: true, updatedAt: true } }),
     prisma.category.findMany({ select: { slug: true } }),
   ]);
 
@@ -16,7 +17,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { url: `${siteUrl}/shop-with-sidebar` },
     { url: `${siteUrl}/about` },
     ...categories.map((c) => ({ url: `${siteUrl}/category/${c.slug}` })),
-    ...products.map((p) => ({
+    ...products.map((p: any) => ({
       url: `${siteUrl}/products/${p.slug}`,
       lastModified: p.updatedAt,
     })),
