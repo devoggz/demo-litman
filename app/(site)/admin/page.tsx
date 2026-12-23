@@ -1,192 +1,125 @@
-/* eslint-disable @next/next/no-img-element */
 import type { Metadata } from "next";
 
 import Link from "next/link";
 
 import { requireAdmin } from "@/app/lib/auth";
 import { prisma } from "@/app/lib/prisma";
-import { updateStock } from "@/app/actions/products";
-import DeleteButton from "@/components/Admin/DeleteButton";
+import { formatPrice } from "@/utils/formatePrice";
 
-export const metadata: Metadata = {
-  title: "Products admin",
-  robots: { index: false },
-};
+export const metadata: Metadata = { title: "Dashboard", robots: { index: false } };
 
-const FILTERS = {
-  all: { label: "All products", where: {} },
-  low: { label: "Low stock", where: { quantity: { gt: 0, lt: 3 } } },
-  out: { label: "Out of stock", where: { quantity: { lte: 0 } } },
-};
+const DAY = 86_400_000;
+const dayKey = (d: Date) => d.toLocaleDateString("en-CA", { timeZone: "Africa/Nairobi" });
+const panel = "rounded-2xl border border-gray-3 bg-white p-4 sm:p-5";
 
-export default async function AdminPage({
-  searchParams,
-}: {
-  searchParams: Promise<{ q?: string; page?: string; stock?: string }>;
-}) {
+export default async function DashboardPage() {
   await requireAdmin();
-  const { q = "", page = "1", stock = "all" } = await searchParams;
-  const filter = stock === "low" || stock === "out" ? stock : "all";
-  const current = Math.max(1, Number(page) || 1);
-  const search = q
-    ? {
-        OR: [
-          { title: { contains: q, mode: "insensitive" as const } },
-          { sku: { contains: q, mode: "insensitive" as const } },
-        ],
-      }
-    : {};
-  const where = { ...search, ...FILTERS[filter].where };
-  const keys = ["all", "low", "out"] as const;
-  const [products, total, ...counts] = await Promise.all([
-    prisma.product.findMany({
-      where,
-      include: { category: true },
-      orderBy: { updatedAt: "desc" },
-      skip: (current - 1) * 25,
-      take: 25,
+  const now = Date.now();
+  const [waiting, sales, week, recent, restock, out, noPhoto] = await Promise.all([
+    prisma.order.count({ where: { status: "NEW" } }),
+    prisma.order.aggregate({
+      _sum: { total: true },
+      where: { status: { in: ["CONFIRMED", "DELIVERED"] }, createdAt: { gte: new Date(now - 30 * DAY) } },
     }),
-    prisma.product.count({ where }),
-    ...keys.map((k) => prisma.product.count({ where: FILTERS[k].where })),
+    prisma.order.findMany({
+      where: { status: { not: "CANCELLED" }, createdAt: { gte: new Date(now - 7 * DAY) } },
+      select: { createdAt: true },
+    }),
+    prisma.order.findMany({ orderBy: { createdAt: "desc" }, take: 5 }),
+    prisma.product.findMany({ where: { quantity: { lt: 3 } }, orderBy: { quantity: "asc" }, take: 6 }),
+    prisma.product.count({ where: { quantity: { lte: 0 } } }),
+    prisma.product.count({
+      where: {
+        OR: ["/products-cards/", "placehold"].map((text) => ({
+          productVariants: { path: ["0", "image"], string_contains: text },
+        })),
+      },
+    }),
   ]);
-  const link = (s: string, n = 1) =>
-    `/admin?stock=${s}&q=${encodeURIComponent(q)}&page=${n}`;
-  const pageLink = "rounded-full border border-gray-3 bg-white px-5 py-2";
+  const days = Array.from({ length: 7 }, (_, i) => {
+    const date = new Date(now - (6 - i) * DAY);
+
+    return {
+      name: date.toLocaleDateString("en-KE", { weekday: "short", timeZone: "Africa/Nairobi" }),
+      count: week.filter((o) => dayKey(o.createdAt) === dayKey(date)).length,
+    };
+  });
+  const top = Math.max(1, ...days.map((d) => d.count));
+  const stats = [
+    ["Sales, last 30 days", formatPrice(sales._sum.total ?? 0), "/admin/orders"],
+    ["Out of stock", out, "/admin/products?stock=out"],
+    ["Need a photo", noPhoto, "/admin/products?stock=photo"],
+  ] as const;
 
   return (
-    <>
-      <h1 className="mb-4 text-2xl font-bold">Products</h1>
-      <div className="mb-4 grid grid-cols-3 gap-3">
-        {keys.map((k, i) => (
-          <Link
-            key={k}
-            aria-current={filter === k ? "true" : undefined}
-            className={`rounded-2xl border bg-white p-4 ${filter === k ? "border-brand-black ring-2 ring-brand-neon" : "border-gray-3"}`}
-            href={link(k)}
-          >
-            <span className="block text-2xl font-bold">{counts[i]}</span>
-            <span className="text-sm text-dark-3">{FILTERS[k].label}</span>
+    <div className="space-y-4">
+      <h1 className="text-2xl font-bold">Today at the shop</h1>
+
+      <Link className="flex items-center justify-between gap-4 rounded-2xl bg-brand-black p-5 text-white" href="/admin/orders?status=NEW">
+        <span>
+          <span className="block text-4xl font-bold text-brand-neon">{waiting}</span>
+          {waiting === 1 ? "order waiting for you" : "orders waiting for you"}
+        </span>
+        <span className="rounded-full bg-brand-neon px-4 py-2 text-sm font-bold text-brand-black">
+          {waiting ? "Confirm orders" : "View orders"}
+        </span>
+      </Link>
+
+      <div className="grid gap-3 sm:grid-cols-3">
+        {stats.map(([label, value, href]) => (
+          <Link key={label} className={`${panel} hover:border-brand-black`} href={href}>
+            <span className="block text-sm text-dark-3">{label}</span>
+            <span className="text-2xl font-bold">{value}</span>
           </Link>
         ))}
       </div>
-      <form className="mb-4 flex gap-2">
-        <input name="stock" type="hidden" value={filter} />
-        <input
-          key={q}
-          aria-label="Search products"
-          className="min-w-0 flex-1 rounded-full border border-gray-3 bg-white px-5 py-2"
-          defaultValue={q}
-          name="q"
-          placeholder="Search by title or SKU"
-          type="search"
-        />
-        <button
-          className="rounded-full bg-brand-black px-5 font-bold text-brand-neon"
-          type="submit"
-        >
-          Search
-        </button>
-      </form>
-      {!products.length && (
-        <p className="rounded-2xl border border-gray-3 bg-white p-8 text-center">
-          No products match.{" "}
-          <Link className="underline" href="/admin">
-            Show all
-          </Link>
-        </p>
-      )}
-      <ul className="space-y-3">
-        {products.map((p) => {
-          const image = (p.productVariants as { image?: string }[])?.[0]?.image;
 
-          return (
-            <li
-              key={p.id}
-              className="flex flex-wrap items-center gap-4 rounded-2xl border border-gray-3 bg-white p-3"
-            >
-              {image ? (
-                <img
-                  alt=""
-                  className="h-16 w-16 rounded-xl bg-gray-1 object-contain"
-                  src={image}
-                />
-              ) : (
-                <span className="grid h-16 w-16 place-items-center rounded-xl bg-gray-2 text-xs">
-                  No photo
-                </span>
-              )}
-              <div className="min-w-0 flex-1 basis-48">
-                <Link
-                  className="font-semibold hover:underline"
-                  href={`/admin/products/${p.id}`}
-                >
-                  {p.title}
-                </Link>
-                <p className="text-sm text-dark-3">
-                  {p.category?.title ?? "No category"}
-                  {p.sku && ` · ${p.sku}`}
-                </p>
-                <p className="font-bold">
-                  KES {(p.discountedPrice ?? p.price).toLocaleString("en-US")}
-                  {p.discountedPrice != null && (
-                    <s className="ml-2 text-sm font-normal text-dark-3">
-                      {p.price.toLocaleString("en-US")}
-                    </s>
-                  )}
-                </p>
-              </div>
-              <form
-                action={updateStock.bind(null, p.id)}
-                className="flex items-center gap-2"
-              >
-                <input
-                  key={p.quantity}
-                  aria-label={`Stock for ${p.title}`}
-                  className={`w-20 rounded-lg border px-2 py-2 ${p.quantity < 3 ? "border-red bg-red-light-6" : "border-gray-3"}`}
-                  defaultValue={p.quantity}
-                  min={0}
-                  name="quantity"
-                  type="number"
-                />
-                <button
-                  className="rounded-lg bg-gray-2 px-3 py-2 text-sm font-semibold"
-                  type="submit"
-                >
-                  Save stock
-                </button>
-              </form>
-              <div className="flex items-center gap-3">
-                <Link
-                  className="rounded-lg bg-brand-black px-4 py-2 text-sm font-semibold text-brand-neon"
-                  href={`/admin/products/${p.id}`}
-                >
-                  Edit
-                </Link>
-                <DeleteButton id={p.id} title={p.title} />
-              </div>
+      <section className={panel}>
+        <h2 className="mb-3 font-bold">Orders this week</h2>
+        <ol className="flex h-36 items-end gap-2">
+          {days.map((d) => (
+            <li key={d.name} className="flex h-full flex-1 flex-col items-center justify-end gap-1 text-xs">
+              <span className="font-bold">{d.count}</span>
+              <span className="w-full rounded-t-md bg-brand-neon" style={{ height: `${(d.count / top) * 70}%`, minHeight: 2 }} />
+              <span className="text-dark-3">{d.name}</span>
             </li>
-          );
-        })}
-      </ul>
-      <div className="mt-6 flex items-center justify-between font-semibold">
-        {current > 1 ? (
-          <Link className={pageLink} href={link(filter, current - 1)}>
-            Previous
-          </Link>
-        ) : (
-          <span />
-        )}
-        <span className="text-sm">
-          Page {current} of {Math.max(1, Math.ceil(total / 25))}
-        </span>
-        {current * 25 < total ? (
-          <Link className={pageLink} href={link(filter, current + 1)}>
-            Next
-          </Link>
-        ) : (
-          <span />
-        )}
+          ))}
+        </ol>
+      </section>
+
+      <div className="grid gap-4 xl:grid-cols-2">
+        <section className={panel}>
+          <h2 className="mb-2 font-bold">Latest orders</h2>
+          {!recent.length && <p className="text-sm text-dark-3">No orders yet. New ones show up here.</p>}
+          <ul className="divide-y divide-gray-3">
+            {recent.map((o) => (
+              <li key={o.id}>
+                <Link className="flex justify-between gap-3 py-3 text-sm" href={`/admin/orders?q=${o.reference}`}>
+                  <span>
+                    <strong className="block">{o.reference}</strong>
+                    <span className="capitalize text-dark-3">{o.status.toLowerCase()}</span>
+                  </span>
+                  <span className="font-semibold">{formatPrice(o.total)}</span>
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </section>
+        <section className={panel}>
+          <h2 className="mb-2 font-bold">Restock soon</h2>
+          {!restock.length && <p className="text-sm text-dark-3">Everything has 3 or more in stock.</p>}
+          <ul className="divide-y divide-gray-3">
+            {restock.map((p) => (
+              <li key={p.id}>
+                <Link className="flex justify-between gap-3 py-3 text-sm" href={`/admin/products/${p.id}`}>
+                  <span className="min-w-0 truncate">{p.title}</span>
+                  <span className="whitespace-nowrap font-bold">{p.quantity} left</span>
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </section>
       </div>
-    </>
+    </div>
   );
 }

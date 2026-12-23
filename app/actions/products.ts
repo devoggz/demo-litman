@@ -133,7 +133,7 @@ export async function saveProduct(
   for (const variant of variants)
     if (removed.has(variant.image)) await dropImage(variant.image);
   refresh();
-  redirect("/admin");
+  redirect("/admin/products");
 }
 
 export async function deleteProduct(id: string) {

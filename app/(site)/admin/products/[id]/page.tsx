@@ -30,7 +30,7 @@ export default async function EditProductPage({
 
   return (
     <div className="max-w-2xl">
-      <Link className="text-sm font-semibold underline" href="/admin">
+      <Link className="text-sm font-semibold underline" href="/admin/products">
         Back to products
       </Link>
       <h1 className="mb-4 text-2xl font-bold text-dark">
