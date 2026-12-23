@@ -1,11 +1,11 @@
 "use client";
 /* eslint-disable @next/next/no-img-element */
 
+import { ChangeEvent, useState } from "react";
 import { useFormState, useFormStatus } from "react-dom";
 
 import { saveProduct } from "@/app/actions/products";
 import { button, input } from "@/components/Auth/AuthForm";
-import Image from "next/image";
 
 type Props = {
   categories: { id: number; title: string }[];
@@ -18,16 +18,38 @@ type Props = {
     sku: string | null;
     description: string | null;
     categoryId: number | null;
-    image: string;
+    images: string[];
   };
 };
 
-function Save() {
+// Resizes photos in the browser so uploads stay small and pages load fast
+async function shrink(file: File) {
+  const bitmap = await createImageBitmap(file);
+  const scale = Math.min(1, 1200 / Math.max(bitmap.width, bitmap.height));
+  const canvas = document.createElement("canvas");
+
+  canvas.width = Math.round(bitmap.width * scale);
+  canvas.height = Math.round(bitmap.height * scale);
+  canvas.getContext("2d")!.drawImage(bitmap, 0, 0, canvas.width, canvas.height);
+  const blob = await new Promise<Blob | null>((resolve) =>
+    canvas.toBlob(resolve, "image/webp", 0.82),
+  );
+
+  if (!blob || blob.size >= file.size) return file;
+  // Some browsers cannot write WebP and return PNG instead
+  const extension = blob.type.split("/")[1];
+
+  return new File([blob], file.name.replace(/\.\w+$/, `.${extension}`), {
+    type: blob.type,
+  });
+}
+
+function Save({ busy }: { busy: boolean }) {
   const { pending } = useFormStatus();
 
   return (
-    <button className={button} disabled={pending} type="submit">
-      {pending ? "Saving..." : "Save product"}
+    <button className={button} disabled={pending || busy} type="submit">
+      {busy ? "Preparing images..." : pending ? "Saving..." : "Save product"}
     </button>
   );
 }
@@ -37,6 +59,24 @@ export default function ProductForm({ categories, product }: Props) {
     saveProduct.bind(null, product?.id ?? null),
     { error: "" },
   );
+  const [busy, setBusy] = useState(false);
+
+  const prepare = async (event: ChangeEvent<HTMLInputElement>) => {
+    const field = event.currentTarget;
+
+    setBusy(true);
+    try {
+      const list = new DataTransfer();
+
+      for (const file of Array.from(field.files ?? []))
+        list.items.add(await shrink(file));
+      field.files = list.files;
+    } catch {
+      // Keep the originals; the server still checks them
+    }
+    setBusy(false);
+  };
+
   const field = (
     label: string,
     name: string,
@@ -104,21 +144,29 @@ export default function ProductForm({ categories, product }: Props) {
           rows={4}
         />
       </label>
-      {}
-      {product?.image && (
-        <Image
-          alt={product.title}
-          className="h-32 w-32 rounded-lg object-contain"
-          src={product.image}
-        />
+      {!!product?.images.length && (
+        <div className="flex flex-wrap gap-3">
+          {product.images.map((src) => (
+            <label key={src} className="text-center text-sm text-dark">
+              <img
+                alt={product.title}
+                className="h-28 w-28 rounded-lg border border-gray-3 object-contain"
+                src={src}
+              />
+              <input name="remove" type="checkbox" value={src} /> Remove
+            </label>
+          ))}
+        </div>
       )}
       <label className="block text-sm font-semibold text-dark">
-        Upload image (JPG, PNG or WebP, up to 2 MB)
+        Add images (you can choose several, up to 8 in total)
         <input
+          multiple
           accept="image/jpeg,image/png,image/webp"
           className={input}
-          name="image"
+          name="images"
           type="file"
+          onChange={prepare}
         />
       </label>
       {field("Or image link", "imageUrl", "")}
@@ -127,7 +175,7 @@ export default function ProductForm({ categories, product }: Props) {
           {state.error}
         </p>
       )}
-      <Save />
+      <Save busy={busy} />
     </form>
   );
 }

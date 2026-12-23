@@ -1,8 +1,17 @@
+import type { Metadata } from "next";
+
 import Link from "next/link";
 
 import { requireAdmin } from "@/app/lib/auth";
 import { prisma } from "@/app/lib/prisma";
+import { updateStock } from "@/app/actions/products";
+import AdminNav from "@/components/Admin/AdminNav";
 import DeleteButton from "@/components/Admin/DeleteButton";
+
+export const metadata: Metadata = {
+  title: "Products admin",
+  robots: { index: false },
+};
 
 export default async function AdminPage({
   searchParams,
@@ -26,6 +35,7 @@ export default async function AdminPage({
 
   return (
     <div className="mx-auto max-w-5xl px-4 pb-20 pt-35 text-dark lg:pt-28">
+      <AdminNav />
       <div className="mb-4 flex flex-wrap items-center justify-between gap-3">
         <h1 className="text-2xl font-bold">Products ({total})</h1>
         <Link
@@ -49,7 +59,25 @@ export default async function AdminPage({
           <li key={p.id} className="flex flex-wrap items-center gap-3 p-3">
             <span className="min-w-0 flex-1 font-semibold">{p.title}</span>
             <span>KES {p.price.toLocaleString("en-US")}</span>
-            <span className="text-sm">Stock {p.quantity}</span>
+            <form
+              action={updateStock.bind(null, p.id)}
+              className="flex items-center gap-2 text-sm"
+            >
+              <label>
+                Stock{" "}
+                <input
+                  key={p.quantity}
+                  className={`w-20 rounded-lg border px-2 py-1 ${p.quantity < 3 ? "border-red" : "border-gray-3"}`}
+                  defaultValue={p.quantity}
+                  min={0}
+                  name="quantity"
+                  type="number"
+                />
+              </label>
+              <button className="font-semibold underline" type="submit">
+                Save
+              </button>
+            </form>
             <Link
               className="font-semibold underline"
               href={`/admin/products/${p.id}`}

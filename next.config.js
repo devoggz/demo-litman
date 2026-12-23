@@ -1,6 +1,6 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  experimental: { serverActions: { bodySizeLimit: "3mb" } },
+  experimental: { serverActions: { bodySizeLimit: "4mb" } },
   reactStrictMode: false,
   outputFileTracingIncludes: {
     "/**": ["./app/lib/local-db/data/**/*.json"],

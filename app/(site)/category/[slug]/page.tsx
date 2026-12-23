@@ -1,8 +1,27 @@
+import type { Metadata } from "next";
+
 import { notFound } from "next/navigation";
 
 import { getAllProducts } from "@/components/get-api-data/product";
 import { getCategories } from "@/components/get-api-data/category";
 import ShopWithSidebarClient from "@/components/Shop/ShopWithSidebarClient";
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ slug: string }>;
+}): Promise<Metadata> {
+  const { slug } = await params;
+  const category = (await getCategories()).find((c) => String(c.slug) === slug);
+
+  if (!category) return {};
+
+  return {
+    title: `${category.title} Prices in Kenya`,
+    description: `Shop ${category.title} at Litman Technologies, Kakamega. See prices in KES and order on WhatsApp.`,
+    alternates: { canonical: `/category/${slug}` },
+  };
+}
 
 export default async function CategoryPage({
   params,

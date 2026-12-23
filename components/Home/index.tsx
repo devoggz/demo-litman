@@ -10,6 +10,9 @@ import BestSeller from "@/components/Home/BestSeller";
 const Home = () => {
   return (
     <main>
+      <h1 className="sr-only">
+        Phones, laptops and accessories in Kakamega, Kenya
+      </h1>
       <Hero />
       <Categories />
       <NewArrival />

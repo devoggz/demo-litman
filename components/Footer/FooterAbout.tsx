@@ -6,17 +6,17 @@ const aboutData = [
   {
     id: 1,
     icon: MapIcon,
-    text: "685 Market Street,Las Vegas, LA 95820,United States.",
+    text: "Kakamega, Kenya",
   },
   {
     id: 2,
     icon: CallIcon,
-    text: "(+099) 532-786-9843",
+    text: "+254 701 699 766",
   },
   {
     id: 3,
     icon: EmailIcon,
-    text: "support@example.com",
+    text: "shop@litman.co.ke",
   },
 ];
 

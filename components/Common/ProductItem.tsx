@@ -22,6 +22,7 @@ import { calculateDiscountPercentage } from "@/utils/calculateDiscountPercentage
 
 type Props = {
   // bgClr?: string;
+
   item: Product;
 };
 

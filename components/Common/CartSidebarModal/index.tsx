@@ -96,7 +96,7 @@ const CartSidebarModal = () => {
           <div className="flex items-center gap-4">
             <Link
               className="flex justify-center w-full px-6 py-3 text-base font-medium text-white duration-200 ease-out rounded-lg bg-dark-6 hover:bg-green-bright"
-              href="/cart"
+              href="/checkout"
               onClick={() => handleCartClick()}
             >
               View Cart

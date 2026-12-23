@@ -136,3 +136,24 @@ model ProductImage {
   data      Bytes
   createdAt DateTime @default(now())
 }
+
+enum OrderStatus {
+  NEW
+  CONFIRMED
+  DELIVERED
+  CANCELLED
+}
+
+// Recorded when a shopper taps "Order on WhatsApp"
+model Order {
+  id            String      @id @default(cuid())
+  reference     String      @unique
+  status        OrderStatus @default(NEW)
+  items         Json
+  total         Int
+  userId        String?
+  stockDeducted Boolean     @default(false)
+  createdAt     DateTime    @default(now())
+
+  @@index([createdAt])
+}

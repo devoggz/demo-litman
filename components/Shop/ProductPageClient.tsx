@@ -8,7 +8,7 @@ import { formatPrice } from "@/utils/formatePrice";
 import { calculateDiscountPercentage } from "@/utils/calculateDiscountPercentage";
 import { useCart } from "@/hooks/useCart";
 import { AppDispatch, useAppSelector } from "@/redux/store";
-import { openWhatsAppOrder } from "@/utils/whatsappOrder";
+import { sendWhatsAppOrder } from "@/utils/whatsappOrder";
 import { addItemToWishlist } from "@/redux/features/wishlist-slice";
 import { HeartIcon, HeartSolid } from "@/app/assets/icons";
 import Tooltip from "@/components/Common/Tooltip";
@@ -96,15 +96,18 @@ export default function ProductPageClient({ product }: ProductPageClientProps) {
   };
 
   const handleWhatsAppOrder = () => {
-    openWhatsAppOrder(
-      product.title,
-      product.discountedPrice || product.price,
-      product.slug,
-      quantity,
-      selectedVariant?.color,
-      selectedVariant?.size,
-      product.sku,
-    );
+    sendWhatsAppOrder([
+      {
+        id: product.id,
+        title: product.title,
+        slug: product.slug,
+        price: product.discountedPrice || product.price,
+        quantity,
+        options: [selectedVariant?.color, selectedVariant?.size]
+          .filter(Boolean)
+          .join(", "),
+      },
+    ]);
     toast.success("Opening WhatsApp...");
   };
 
@@ -200,7 +203,9 @@ export default function ProductPageClient({ product }: ProductPageClientProps) {
 
             {/* Reviews and Stock Status */}
             <div className="flex items-center gap-4 mb-4">
-              <div className="flex items-center gap-1">
+              <div
+                className={`items-center gap-1 ${product.reviews ? "flex" : "hidden"}`}
+              >
                 {[...Array(5)].map((_, i) => (
                   <span key={i} className="text-yellow-400">
                     {i < 4 ? "★" : "☆"}

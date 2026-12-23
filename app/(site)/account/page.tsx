@@ -1,8 +1,15 @@
+import type { Metadata } from "next";
+
 import Link from "next/link";
 import { redirect } from "next/navigation";
 
 import { logout } from "@/app/actions/auth";
 import { currentUser } from "@/app/lib/auth";
+
+export const metadata: Metadata = {
+  title: "My account",
+  robots: { index: false },
+};
 
 export default async function AccountPage() {
   const user = await currentUser();

@@ -5,16 +5,17 @@ import React from "react";
 
 import { siteConfig } from "@/config/site";
 import { fontSans } from "@/config/fonts";
+import { siteUrl } from "@/config/url";
 
 export const metadata: Metadata = {
+  metadataBase: new URL(siteUrl),
   title: {
-    default: siteConfig.name,
-    template: `%s - ${siteConfig.name}`,
+    default: "Phones & Laptops in Kakamega, Kenya | Litman Technologies",
+    template: `%s | ${siteConfig.name}`,
   },
   description: siteConfig.description,
-  icons: {
-    icon: "/favicon.ico",
-  },
+  openGraph: { type: "website", siteName: siteConfig.name, locale: "en_KE" },
+  twitter: { card: "summary_large_image" },
 };
 
 export const viewport: Viewport = {

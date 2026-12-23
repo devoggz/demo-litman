@@ -1,8 +1,15 @@
+import type { Metadata } from "next";
+
 import { notFound } from "next/navigation";
 
 import { requireAdmin } from "@/app/lib/auth";
 import { prisma } from "@/app/lib/prisma";
 import ProductForm from "@/components/Admin/ProductForm";
+
+export const metadata: Metadata = {
+  title: "Edit product",
+  robots: { index: false },
+};
 
 // The id "new" creates a product
 export default async function EditProductPage({
@@ -31,7 +38,9 @@ export default async function EditProductPage({
           product
             ? {
                 ...product,
-                image: (product.productVariants as any[])?.[0]?.image ?? "",
+                images: ((product.productVariants as any[]) ?? []).map(
+                  (v) => v.image,
+                ),
               }
             : undefined
         }

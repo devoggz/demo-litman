@@ -1,8 +1,32 @@
+import type { Metadata } from "next";
+
 import Link from "next/link";
 
 import { getAllProducts } from "@/components/get-api-data/product";
 import { getCategories } from "@/components/get-api-data/category";
 import ShopWithSidebarClient from "@/components/Shop/ShopWithSidebarClient";
+
+export async function generateMetadata({
+  searchParams,
+}: {
+  searchParams: Promise<{ q?: string; brand?: string }>;
+}): Promise<Metadata> {
+  const { q, brand } = await searchParams;
+
+  return {
+    title: brand
+      ? `${brand} Price in Kenya`
+      : "Shop Phones, Laptops & Accessories",
+    description: `Compare ${brand || "phone, laptop and accessory"} prices and order on WhatsApp from Litman Technologies, Kakamega.`,
+    alternates: {
+      canonical: brand
+        ? `/shop-with-sidebar?brand=${encodeURIComponent(brand)}`
+        : "/shop-with-sidebar",
+    },
+    // Search result pages stay out of Google
+    robots: q ? { index: false } : undefined,
+  };
+}
 
 export default async function ShopWithSidebarPage({
   searchParams,

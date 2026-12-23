@@ -63,21 +63,41 @@ export async function saveProduct(
 
   const old = id ? await prisma.product.findUnique({ where: { id } }) : null;
   const variants = (old?.productVariants as any[]) ?? [];
-  const oldImage: string | undefined = variants[0]?.image;
-  let image = text("imageUrl") || oldImage;
-  const file = form.get("image") as File | null;
+  const removed = new Set(form.getAll("remove").map(String));
+  const kept = variants.filter((v) => !removed.has(v.image));
+  const files = (form.getAll("images") as File[]).filter((f) => f.size);
+  const link = text("imageUrl");
 
-  if (file?.size) {
-    if (file.size > 2_000_000) return { error: "Keep the image under 2 MB." };
+  if (link && !/^(https:\/\/|\/)/.test(link))
+    return { error: "Image link must start with https:// or /" };
+  if (files.length + kept.length + (link ? 1 : 0) > 8)
+    return { error: "Use at most 8 images." };
+  if (!files.length && !link && !kept.length)
+    return { error: "Add a product image." };
+
+  // Check every file before saving any of them
+  const uploads: { type: string; data: Uint8Array }[] = [];
+
+  for (const file of files) {
+    if (file.size > 2_000_000) return { error: "Keep each image under 2 MB." };
     const data = new Uint8Array(await file.arrayBuffer());
     const type = imageType(data);
 
-    if (!type) return { error: "Upload a JPG, PNG or WebP image." };
-    image = `/api/images/${(await prisma.productImage.create({ data: { type, data } })).id}`;
-  } else if (image !== oldImage && !/^(https:\/\/|\/)/.test(image ?? "")) {
-    return { error: "Image link must start with https:// or /" };
+    if (!type) return { error: "Upload JPG, PNG or WebP images." };
+    uploads.push({ type, data });
   }
-  if (!image) return { error: "Add a product image." };
+  const added = link ? [link] : [];
+
+  for (const data of uploads)
+    added.push(
+      `/api/images/${(await prisma.productImage.create({ data })).id}`,
+    );
+
+  const template = variants[0] ?? { color: "Default", size: "Standard" };
+  const images = [
+    ...kept,
+    ...added.map((image) => ({ ...template, image })),
+  ].map((variant, i) => ({ ...variant, isDefault: i === 0 }));
 
   const description = text("description") || title;
   const categoryId = Number(text("categoryId")) || null;
@@ -90,16 +110,7 @@ export async function saveProduct(
     discountedPrice: sale,
     shortDescription: description,
     description,
-    productVariants: [
-      {
-        color: "Default",
-        size: "Standard",
-        isDefault: true,
-        ...variants[0],
-        image,
-      },
-      ...variants.slice(1),
-    ],
+    productVariants: images,
   };
 
   if (id) {
@@ -119,7 +130,8 @@ export async function saveProduct(
       data: { ...data, slug, tags: [title.split(" ")[0]] },
     });
   }
-  if (oldImage !== image) await dropImage(oldImage);
+  for (const variant of variants)
+    if (removed.has(variant.image)) await dropImage(variant.image);
   refresh();
   redirect("/admin");
 }
@@ -128,6 +140,16 @@ export async function deleteProduct(id: string) {
   await requireAdmin();
   const product = await prisma.product.delete({ where: { id } });
 
-  await dropImage((product.productVariants as any[])?.[0]?.image);
+  for (const variant of (product.productVariants as any[]) ?? [])
+    await dropImage(variant.image);
+  refresh();
+}
+
+export async function updateStock(id: string, form: FormData) {
+  await requireAdmin();
+  const quantity = Number(form.get("quantity"));
+
+  if (!Number.isInteger(quantity) || quantity < 0) return;
+  await prisma.product.update({ where: { id }, data: { quantity } });
   refresh();
 }

@@ -9,7 +9,7 @@ const accountLinks = [
   {
     id: 2,
     label: "Cart",
-    href: "/cart",
+    href: "/checkout",
   },
   {
     id: 3,

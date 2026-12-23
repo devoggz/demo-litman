@@ -1,8 +1,9 @@
 export type SiteConfig = typeof siteConfig;
 
 export const siteConfig = {
-  name: "Quality ni Sisi",
-  description: "Litman Technologies.",
+  name: "Litman Technologies",
+  description:
+    "Shop phones, laptops and accessories in Kakamega. Order on WhatsApp, with free delivery around Kakamega.",
   navItems: [
     {
       label: "Home",

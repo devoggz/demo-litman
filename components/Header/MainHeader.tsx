@@ -6,14 +6,8 @@ import { usePathname, useRouter } from "next/navigation";
 import { FormEvent, useEffect, useState } from "react";
 
 import { brandLinks, categoryLinks, mainLinks, PHONE } from "./menuData";
-import {
-  CartIcon,
-  CloseIcon,
-  HeartIcon,
-  MenuIcon,
-  SearchIcon,
-  UserIcon,
-} from "./icons";
+import AccountButton from "./AccountButton";
+import { CartIcon, CloseIcon, HeartIcon, MenuIcon, SearchIcon } from "./icons";
 
 import { useCart } from "@/hooks/useCart";
 import { HeaderSetting } from "@/types/header-setting";
@@ -218,9 +212,7 @@ const MainHeader = ({ headerData }: { headerData?: HeaderSetting | null }) => {
           </div>
           <div className="ml-auto flex items-center gap-1 lg:ml-0">
             <ThemeToggle />
-            <Link aria-label="Account" className={iconButton} href="/account">
-              <UserIcon />
-            </Link>
+            <AccountButton className={iconButton} />
             <Link aria-label="Wishlist" className={iconButton} href="/wishlist">
               <HeartIcon />
               <span className={badge}>{wishlistCount || 0}</span>
