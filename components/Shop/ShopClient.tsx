@@ -126,7 +126,6 @@ export default function ShopClient({
       {/* Sidebar */}
       <aside className="min-w-0 lg:col-span-3">
         <ShopSidebar
-          categories={categories}
           filters={filters}
           priceLimit={priceLimit}
           products={initialProducts}

@@ -3,7 +3,6 @@ import { SlidersHorizontal, X } from "lucide-react";
 import { useEffect, useState } from "react";
 
 import PriceRange from "@/components/Shop/PriceRange";
-import { Category } from "@/types/category";
 import { Product } from "@/types/product";
 
 export const BRANDS = [
@@ -45,14 +44,13 @@ export type FilterState = {
 };
 
 type Props = {
-  categories: Category[];
   products: Product[];
   filters: FilterState;
   priceLimit: number;
   onFilterChange: (filters: FilterState) => void;
 };
 
-const LIMIT = { categories: 6, brands: 9 };
+const LIMIT = { brands: 9 };
 
 function BrandLogo({ name }: { name: string }) {
   const [failed, setFailed] = useState(false);
@@ -101,13 +99,11 @@ function More({
 }
 
 export default function ShopSidebar({
-  categories,
   products,
   filters,
   priceLimit,
   onFilterChange,
 }: Props) {
-  const [allCategories, setAllCategories] = useState(false);
   const [allBrands, setAllBrands] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
 
@@ -130,7 +126,6 @@ export default function ShopSidebar({
   }, [mobileOpen]);
 
   const activeCount =
-    (filters.selectedCategory ? 1 : 0) +
     filters.selectedBrands.length +
     (filters.minPrice > 0 || filters.maxPrice < priceLimit ? 1 : 0);
 
@@ -144,19 +139,6 @@ export default function ShopSidebar({
         : [...filters.selectedBrands, brand],
     });
 
-  const categoryList = categories
-    .map((c) => {
-      const slug = String(c.slug);
-
-      return {
-        slug,
-        title: c.title,
-        active: filters.selectedCategory === slug,
-        count: products.filter((p) => String(p.category?.slug) === slug).length,
-      };
-    })
-    .filter((c) => c.count || c.active);
-
   const brandList = BRANDS.map((name) => {
     const slug = name.toLowerCase();
 
@@ -169,15 +151,12 @@ export default function ShopSidebar({
   }).filter((b) => b.count || b.active);
 
   // selected items stay visible when the list is collapsed
-  const shownCategories = categoryList.filter(
-    (c, i) => allCategories || i < LIMIT.categories || c.active,
-  );
   const shownBrands = brandList.filter(
     (b, i) => allBrands || i < LIMIT.brands || b.active,
   );
 
   return (
-    <div className="lg:sticky lg:top-28">
+    <div>
       <button aria-expanded={mobileOpen} className="flex h-11 w-full items-center justify-center gap-2 rounded-xl bg-white text-sm font-semibold text-dark ring-1 ring-line lg:hidden" type="button" onClick={() => setMobileOpen(true)}>
         <SlidersHorizontal aria-hidden size={16} />
         Filters{activeCount > 0 && ` (${activeCount})`}
@@ -185,11 +164,11 @@ export default function ShopSidebar({
       {mobileOpen && (
         <button aria-label="Close filters" className="fixed inset-0 z-[60] bg-brand-black/60 lg:hidden" type="button" onClick={() => setMobileOpen(false)} />
       )}
-      <div className={`${mobileOpen ? "flex" : "hidden"} fixed inset-x-0 bottom-0 z-[70] max-h-[85dvh] flex-col rounded-t-2xl bg-page lg:static lg:z-auto lg:flex lg:max-h-[calc(100vh-8rem)] lg:rounded-none lg:bg-transparent`}>
+      <div className={`${mobileOpen ? "flex" : "hidden"} fixed inset-x-0 bottom-0 z-[70] max-h-[85dvh] flex-col rounded-t-2xl bg-page lg:static lg:z-auto lg:flex lg:max-h-none lg:rounded-none lg:bg-transparent`}>
         <div className="flex items-center justify-between gap-3 px-4 py-3 lg:px-0 lg:pt-0">
           <h3 className="text-base font-bold text-dark">Filters</h3>
           <div className="flex items-center gap-3">
-            <button className="text-xs font-semibold text-dark underline underline-offset-4" type="button" onClick={() => onFilterChange({ selectedCategory: null, selectedBrands: [], minPrice: 0, maxPrice: priceLimit })}>
+            <button className="text-xs font-semibold text-dark underline underline-offset-4" type="button" onClick={() => onFilterChange({ selectedCategory: filters.selectedCategory, selectedBrands: [], minPrice: 0, maxPrice: priceLimit })}>
               Clear all
             </button>
             <button aria-label="Close filters" className="text-dark lg:hidden" type="button" onClick={() => setMobileOpen(false)}>
@@ -198,42 +177,7 @@ export default function ShopSidebar({
           </div>
         </div>
 
-        <div className="min-h-0 flex-1 space-y-3 overflow-y-auto overscroll-contain px-4 pb-4 lg:px-0">
-        <section className={card}>
-          <h4 className={heading}>Categories</h4>
-          <div className="grid grid-cols-2 gap-2">
-            {shownCategories.map((c) => (
-              <button
-                key={c.slug}
-                aria-pressed={c.active}
-                className={`flex min-h-16 flex-col justify-between gap-1 rounded-lg p-2.5 text-left transition ${
-                  c.active
-                    ? "bg-brand-neon text-brand-black"
-                    : "bg-page text-dark hover:ring-1 hover:ring-brand-neon"
-                }`}
-                type="button"
-                onClick={() =>
-                  update({ selectedCategory: c.active ? null : c.slug })
-                }
-              >
-                <span className="text-xs font-semibold leading-4">
-                  {c.title}
-                </span>
-                <span className="text-[11px] opacity-70">
-                  {c.count} {c.count === 1 ? "item" : "items"}
-                </span>
-              </button>
-            ))}
-          </div>
-          {categoryList.length > LIMIT.categories && (
-            <More
-              hidden={categoryList.length - shownCategories.length}
-              open={allCategories}
-              onClick={() => setAllCategories(!allCategories)}
-            />
-          )}
-        </section>
-
+        <div className="min-h-0 flex-1 space-y-3 overflow-y-auto overscroll-contain [scrollbar-width:none] [&::-webkit-scrollbar]:hidden lg:overflow-visible px-4 pb-4 lg:px-0">
         <section className={card}>
           <h4 className={heading}>Brands</h4>
           <div className="grid grid-cols-3 gap-2">

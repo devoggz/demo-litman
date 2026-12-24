@@ -2,6 +2,7 @@
 import type { SwiperRef } from "swiper/react";
 
 import { useCallback, useEffect, useRef, useState } from "react";
+import { usePathname } from "next/navigation";
 import { Swiper, SwiperSlide } from "swiper/react";
 
 import SingleItem from "./SingleItem";
@@ -13,9 +14,13 @@ import { Category } from "@/types/category";
 
 export default function CategoryCarouselArea({
   categories,
+  compact = false,
 }: {
+  compact?: boolean;
   categories: Category[];
 }) {
+  const pathname = usePathname();
+  const activeIndex = categories.findIndex((c) => pathname === `/shop/${c.slug}`);
   const sliderRef = useRef<SwiperRef>(null);
   const [currentIndex, setCurrentIndex] = useState(0);
   const [isEnd, setIsEnd] = useState(false);
@@ -47,7 +52,7 @@ export default function CategoryCarouselArea({
   return (
     <div className="swiper categories-carousel common-carousel">
       {/* <!-- section title --> */}
-      <div className="flex items-center justify-between mb-16">
+      <div className={`flex items-center justify-between ${compact ? "mb-3" : "mb-16"}`}>
         <div>
           <h2 className="text-xl font-semibold xl:text-heading-5 text-dark-6">
             Browse by Category
@@ -81,26 +86,23 @@ export default function CategoryCarouselArea({
 
       <Swiper
         ref={sliderRef}
-        breakpoints={{
-          // when window width is >= 640px
-          0: {
-            slidesPerView: 2,
-          },
-          1000: {
-            slidesPerView: 4,
-          },
-          // when window width is >= 768px
-          1200: {
-            slidesPerView: 6,
-          },
+        breakpoints={
+          compact
+            ? { 0: { slidesPerView: 3 }, 640: { slidesPerView: 5 }, 1200: { slidesPerView: 8 } }
+            : { 0: { slidesPerView: 2 }, 1000: { slidesPerView: 4 }, 1200: { slidesPerView: 6 } }
+        }
+        initialSlide={compact ? Math.max(0, activeIndex) : 0}
+        slidesPerView={compact ? 3 : 6}
+        onSwiper={(swiper) => {
+          setCurrentIndex(swiper.activeIndex);
+          setIsEnd(swiper.isEnd);
         }}
-        slidesPerView={6}
         onSlideChange={onSlideChange}
       >
         {categories.length > 0 &&
           categories.map((item, key) => (
             <SwiperSlide key={key}>
-              <SingleItem item={item} />
+              <SingleItem active={compact && key === activeIndex} compact={compact} item={item} />
             </SwiperSlide>
           ))}
       </Swiper>
