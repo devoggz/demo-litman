@@ -1,6 +1,7 @@
 "use client";
 import { useState } from "react";
 
+import PriceRange from "@/components/Shop/PriceRange";
 import { Category } from "@/types/category";
 import { Product } from "@/types/product";
 
@@ -38,6 +39,7 @@ export const brandOf = (p: Product) => p.title.split(" ")[0].toLowerCase();
 export type FilterState = {
   selectedCategory: string | null;
   selectedBrands: string[];
+  minPrice: number;
   maxPrice: number;
 };
 
@@ -162,6 +164,7 @@ export default function ShopSidebar({
               onFilterChange({
                 selectedCategory: null,
                 selectedBrands: [],
+                minPrice: 0,
                 maxPrice: priceLimit,
               })
             }
@@ -251,19 +254,12 @@ export default function ShopSidebar({
         </section>
 
         <section className={card}>
-          <h4 className={heading}>Max price</h4>
-          <p className="mb-3 text-base font-bold text-dark">
-            KES {filters.maxPrice.toLocaleString("en-US")}
-          </p>
-          <input
-            aria-label="Maximum price"
-            className="w-full cursor-pointer accent-brand-neon"
-            max={priceLimit}
-            min={0}
-            step={50}
-            type="range"
-            value={filters.maxPrice}
-            onChange={(e) => update({ maxPrice: Number(e.target.value) })}
+          <PriceRange
+            limit={priceLimit}
+            max={filters.maxPrice}
+            min={filters.minPrice}
+            prices={products.map((p) => p.price)}
+            onChange={(minPrice, maxPrice) => update({ minPrice, maxPrice })}
           />
         </section>
       </div>

@@ -26,13 +26,12 @@ export default function ShopWithSidebarClient({
   initialBrands = [],
   query = "",
 }: Props) {
-  const priceLimit =
-    Math.ceil(Math.max(500, ...initialProducts.map((p) => p.price)) / 500) *
-    500;
+  const priceLimit = Math.max(250_000, ...initialProducts.map((p) => p.price));
   const [currentPage, setCurrentPage] = useState(1);
   const [filters, setFilters] = useState<FilterState>({
     selectedCategory: initialCategory,
     selectedBrands: initialBrands,
+    minPrice: 0,
     maxPrice: priceLimit,
   });
 
@@ -44,6 +43,7 @@ export default function ShopWithSidebarClient({
           String(p.category?.slug) === filters.selectedCategory) &&
         (!filters.selectedBrands.length ||
           filters.selectedBrands.includes(brandOf(p))) &&
+        p.price >= filters.minPrice &&
         p.price <= filters.maxPrice &&
         query
           .toLowerCase()
