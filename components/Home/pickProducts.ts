@@ -51,13 +51,14 @@ function mixByCategory(products: Product[], day: number) {
 
 export async function getHomePicks() {
   const all = (await getAllProducts()).filter(hasPhoto);
-  const real = all.filter((p) => !String(p.id).startsWith("prod_"));
   const day = Math.floor(Date.now() / 86_400_000);
 
-  const newArrivals = mixByCategory(real.length >= 14 ? real : all, day).slice(0, 8);
+  const png = all.filter(isPng);
+
+  const newArrivals = mixByCategory(png, day).slice(0, 8);
   const shown = new Set(newArrivals.map((p) => p.id));
   const bestSellers = mixByCategory(
-    all.filter((p) => isPng(p) && !shown.has(p.id)),
+    png.filter((p) => !shown.has(p.id)),
     day,
   ).slice(0, 6);
 
