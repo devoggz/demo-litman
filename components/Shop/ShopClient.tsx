@@ -122,9 +122,9 @@ export default function ShopClient({
   };
 
   return (
-    <div className="grid grid-cols-1 lg:grid-cols-12 gap-8">
+    <div className="grid grid-cols-1 lg:grid-cols-12 gap-5 lg:gap-8">
       {/* Sidebar */}
-      <aside className="lg:col-span-3">
+      <aside className="min-w-0 lg:col-span-3">
         <ShopSidebar
           categories={categories}
           filters={filters}
@@ -135,7 +135,7 @@ export default function ShopClient({
       </aside>
 
       {/* Main Content */}
-      <main className="lg:col-span-9">
+      <main className="min-w-0 lg:col-span-9">
         <h1 className="mb-6 text-3xl font-bold text-dark">
           {categories.find((c) => String(c.slug) === filters.selectedCategory)
             ?.title ?? "All products"}

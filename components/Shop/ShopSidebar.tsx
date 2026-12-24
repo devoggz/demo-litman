@@ -1,5 +1,6 @@
 "use client";
-import { useState } from "react";
+import { SlidersHorizontal, X } from "lucide-react";
+import { useEffect, useState } from "react";
 
 import PriceRange from "@/components/Shop/PriceRange";
 import { Category } from "@/types/category";
@@ -75,7 +76,7 @@ function BrandLogo({ name }: { name: string }) {
   );
 }
 
-const card = "rounded-xl bg-white p-4";
+const card = "rounded-xl bg-white p-3";
 const heading = "mb-3 text-sm font-semibold text-dark";
 
 function More({
@@ -109,6 +110,29 @@ export default function ShopSidebar({
   const [allCategories, setAllCategories] = useState(false);
   const [allBrands, setAllBrands] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
+
+  // The mobile sheet locks page scroll, and closes on Escape or a wider screen
+  useEffect(() => {
+    if (!mobileOpen) return;
+    const wide = window.matchMedia("(min-width: 1024px)");
+    const close = () => setMobileOpen(false);
+    const onKey = (e: KeyboardEvent) => e.key === "Escape" && close();
+
+    document.body.style.overflow = "hidden";
+    window.addEventListener("keydown", onKey);
+    wide.addEventListener("change", close);
+
+    return () => {
+      document.body.style.overflow = "";
+      window.removeEventListener("keydown", onKey);
+      wide.removeEventListener("change", close);
+    };
+  }, [mobileOpen]);
+
+  const activeCount =
+    (filters.selectedCategory ? 1 : 0) +
+    filters.selectedBrands.length +
+    (filters.minPrice > 0 || filters.maxPrice < priceLimit ? 1 : 0);
 
   const update = (change: Partial<FilterState>) =>
     onFilterChange({ ...filters, ...change });
@@ -153,36 +177,28 @@ export default function ShopSidebar({
   );
 
   return (
-    <div className="space-y-4">
-      <div className="flex items-center justify-between gap-3">
-        <h3 className="text-lg font-bold text-dark">Filters</h3>
-        <div className="flex items-center gap-3">
-          <button
-            className="text-sm font-semibold text-dark underline underline-offset-4"
-            type="button"
-            onClick={() =>
-              onFilterChange({
-                selectedCategory: null,
-                selectedBrands: [],
-                minPrice: 0,
-                maxPrice: priceLimit,
-              })
-            }
-          >
-            Clear all
-          </button>
-          <button
-            aria-expanded={mobileOpen}
-            className="rounded-lg bg-brand-neon px-3 py-1.5 text-sm font-semibold text-brand-black lg:hidden"
-            type="button"
-            onClick={() => setMobileOpen(!mobileOpen)}
-          >
-            {mobileOpen ? "Hide" : "Show"}
-          </button>
+    <div className="lg:sticky lg:top-28">
+      <button aria-expanded={mobileOpen} className="flex h-11 w-full items-center justify-center gap-2 rounded-xl bg-white text-sm font-semibold text-dark ring-1 ring-line lg:hidden" type="button" onClick={() => setMobileOpen(true)}>
+        <SlidersHorizontal aria-hidden size={16} />
+        Filters{activeCount > 0 && ` (${activeCount})`}
+      </button>
+      {mobileOpen && (
+        <button aria-label="Close filters" className="fixed inset-0 z-[60] bg-brand-black/60 lg:hidden" type="button" onClick={() => setMobileOpen(false)} />
+      )}
+      <div className={`${mobileOpen ? "flex" : "hidden"} fixed inset-x-0 bottom-0 z-[70] max-h-[85dvh] flex-col rounded-t-2xl bg-page lg:static lg:z-auto lg:flex lg:max-h-[calc(100vh-8rem)] lg:rounded-none lg:bg-transparent`}>
+        <div className="flex items-center justify-between gap-3 px-4 py-3 lg:px-0 lg:pt-0">
+          <h3 className="text-base font-bold text-dark">Filters</h3>
+          <div className="flex items-center gap-3">
+            <button className="text-xs font-semibold text-dark underline underline-offset-4" type="button" onClick={() => onFilterChange({ selectedCategory: null, selectedBrands: [], minPrice: 0, maxPrice: priceLimit })}>
+              Clear all
+            </button>
+            <button aria-label="Close filters" className="text-dark lg:hidden" type="button" onClick={() => setMobileOpen(false)}>
+              <X size={20} />
+            </button>
+          </div>
         </div>
-      </div>
 
-      <div className={`space-y-4 lg:block ${mobileOpen ? "block" : "hidden"}`}>
+        <div className="min-h-0 flex-1 space-y-3 overflow-y-auto overscroll-contain px-4 pb-4 lg:px-0">
         <section className={card}>
           <h4 className={heading}>Categories</h4>
           <div className="grid grid-cols-2 gap-2">
@@ -262,6 +278,12 @@ export default function ShopSidebar({
             onChange={(minPrice, maxPrice) => update({ minPrice, maxPrice })}
           />
         </section>
+        </div>
+        <div className="border-t border-line p-3 pb-[calc(0.75rem+env(safe-area-inset-bottom))] lg:hidden">
+          <button className="h-11 w-full rounded-lg bg-brand-neon text-sm font-semibold text-brand-black" type="button" onClick={() => setMobileOpen(false)}>
+            View products
+          </button>
+        </div>
       </div>
     </div>
   );

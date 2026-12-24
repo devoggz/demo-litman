@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { Moon, Sun } from "lucide-react";
+import { ChevronDown, Moon, Phone, Sun } from "lucide-react";
 import { usePathname, useRouter } from "next/navigation";
 import { FormEvent, useEffect, useState } from "react";
 
@@ -88,14 +88,15 @@ function Group({
   onSelect: () => void;
 }) {
   return (
-    <details className="border-b border-gray-3" open={title === "Categories"}>
-      <summary className="cursor-pointer px-4 py-3 text-sm font-bold uppercase text-ink marker:text-brand-neon">
+    <details className="group border-b border-gray-3" open={title === "Categories"}>
+      <summary className="flex cursor-pointer list-none items-center justify-between px-4 py-3 text-sm font-semibold text-ink [&::-webkit-details-marker]:hidden">
         {title}
+        <ChevronDown aria-hidden className="h-4 w-4 transition group-open:rotate-180" />
       </summary>
       {links.map((l) => (
         <Link
           key={l.path}
-          className="block px-6 py-3 text-sm text-brand-black hover:bg-soft hover:text-accent"
+          className="block px-6 py-2.5 text-sm text-brand-black hover:bg-soft hover:text-accent"
           href={l.path}
           onClick={onSelect}
         >
@@ -130,6 +131,7 @@ function ThemeToggle() {
 
 const MainHeader = ({ headerData }: { headerData?: HeaderSetting | null }) => {
   const [open, setOpen] = useState(false);
+  const [searching, setSearching] = useState(false);
   const pathname = usePathname();
   const { handleCartClick, cartCount } = useCart();
   const wishlistCount = useAppSelector(
@@ -139,6 +141,7 @@ const MainHeader = ({ headerData }: { headerData?: HeaderSetting | null }) => {
 
   const closeAll = () => {
     setOpen(false);
+    setSearching(false);
   };
 
   useEffect(closeAll, [pathname]);
@@ -160,7 +163,7 @@ const MainHeader = ({ headerData }: { headerData?: HeaderSetting | null }) => {
       <header className="fixed left-0 top-0 z-50 w-full bg-card shadow-sm">
         <div className="hidden bg-brand-black text-white lg:block">
           <div className="flex h-8 w-full items-center justify-between px-4 text-xs font-medium sm:px-6">
-            <p>{headerData?.headerText || "Free delivery around Kakamega"}</p>
+            <p>{headerData?.headerText || "Free delivery countrywide"}</p>
             <a
               className="text-brand-neon hover:underline"
               href={`tel:${PHONE.replace(/\s/g, "")}`}
@@ -170,7 +173,7 @@ const MainHeader = ({ headerData }: { headerData?: HeaderSetting | null }) => {
           </div>
         </div>
 
-        <div className="flex h-14 w-full items-center gap-2 px-4 sm:px-6 lg:h-16 lg:gap-10">
+        <div className="flex h-14 w-full items-center gap-1 px-3 sm:gap-2 sm:px-6 lg:h-16 lg:gap-10">
           <button
             aria-expanded={open}
             aria-label="Open menu"
@@ -184,7 +187,7 @@ const MainHeader = ({ headerData }: { headerData?: HeaderSetting | null }) => {
             <Image
               priority
               alt="Logo"
-              className="dark:hidden h-10 w-auto lg:h-12"
+              className="h-9 w-auto dark:hidden lg:h-12"
               height={48}
               src={logo}
               width={120}
@@ -198,7 +201,7 @@ const MainHeader = ({ headerData }: { headerData?: HeaderSetting | null }) => {
             <Image
               priority
               alt="Logo"
-              className="hidden dark:block h-10 w-auto lg:h-12"
+              className="hidden h-9 w-auto dark:block lg:h-12"
               height={48}
               src="/images/logo/litman-dark.svg"
               width={120}
@@ -208,7 +211,12 @@ const MainHeader = ({ headerData }: { headerData?: HeaderSetting | null }) => {
             <Search />
           </div>
           <div className="ml-auto flex items-center gap-1 lg:ml-0">
-            <ThemeToggle />
+            <button aria-expanded={searching} aria-label="Search" className={`${iconButton} sm:hidden [&_svg]:h-5 [&_svg]:w-5`} type="button" onClick={() => setSearching(!searching)}>
+              <SearchIcon />
+            </button>
+            <span className="hidden sm:inline-flex">
+              <ThemeToggle />
+            </span>
             <AccountButton className={iconButton} />
             <Link aria-label="Wishlist" className={iconButton} href="/wishlist">
               <HeartIcon />
@@ -229,6 +237,11 @@ const MainHeader = ({ headerData }: { headerData?: HeaderSetting | null }) => {
         <div className="hidden px-4 pb-2 sm:block sm:px-6 lg:hidden">
           <Search />
         </div>
+        {searching && (
+          <div className="border-t border-line bg-card px-3 py-2 sm:hidden">
+            <Search />
+          </div>
+        )}
       </header>
 
       {open && (
@@ -277,12 +290,12 @@ const MainHeader = ({ headerData }: { headerData?: HeaderSetting | null }) => {
             />
             <Group links={brandLinks} title="Brands" onSelect={closeAll} />
             <Group links={mainLinks} title="Shop" onSelect={closeAll} />
-            <a
-              className="m-4 rounded-full bg-brand-black p-3 text-center text-sm font-bold text-brand-neon"
-              href={`tel:${PHONE.replace(/\s/g, "")}`}
-            >
-              Call us: {PHONE}
-            </a>
+            <div className="mt-auto flex items-center gap-3 p-4">
+              <a className="flex h-11 flex-1 items-center justify-center gap-2 rounded-full bg-brand-neon text-sm font-semibold text-brand-black" href={`tel:${PHONE.replace(/\s/g, "")}`}>
+                <Phone aria-hidden className="h-4 w-4" /> Call us
+              </a>
+              <ThemeToggle />
+            </div>
           </div>
         </div>
       )}

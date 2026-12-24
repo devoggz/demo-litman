@@ -27,8 +27,8 @@ function toPrice(position: number, limit: number) {
 // Two native range inputs share one track; only their thumbs take the pointer
 const css = `
 .price-thumb{position:absolute;inset:0;width:100%;height:100%;margin:0;background:none;appearance:none;-webkit-appearance:none;pointer-events:none;outline:none}
-.price-thumb::-webkit-slider-thumb{-webkit-appearance:none;pointer-events:auto;width:32px;height:32px;border-radius:9999px;border:1px solid #ccc;cursor:grab;box-shadow:0 2px 8px rgba(0,0,0,.18);background:linear-gradient(#777,#777) 10px 50%/1px 10px no-repeat,linear-gradient(#777,#777) 15px 50%/1px 10px no-repeat,linear-gradient(#777,#777) 20px 50%/1px 10px no-repeat,#fff}
-.price-thumb::-moz-range-thumb{pointer-events:auto;width:30px;height:30px;border-radius:9999px;border:1px solid #ccc;cursor:grab;box-shadow:0 2px 8px rgba(0,0,0,.18);background:linear-gradient(#777,#777) 9px 50%/1px 10px no-repeat,linear-gradient(#777,#777) 14px 50%/1px 10px no-repeat,linear-gradient(#777,#777) 19px 50%/1px 10px no-repeat,#fff}
+.price-thumb::-webkit-slider-thumb{-webkit-appearance:none;pointer-events:auto;width:24px;height:24px;border-radius:9999px;border:1px solid #ccc;cursor:grab;box-shadow:0 2px 8px rgba(0,0,0,.18);background:linear-gradient(#777,#777) 7px 50%/1px 8px no-repeat,linear-gradient(#777,#777) 11px 50%/1px 8px no-repeat,linear-gradient(#777,#777) 15px 50%/1px 10px no-repeat,#fff}
+.price-thumb::-moz-range-thumb{pointer-events:auto;width:22px;height:22px;border-radius:9999px;border:1px solid #ccc;cursor:grab;box-shadow:0 2px 8px rgba(0,0,0,.18);background:linear-gradient(#777,#777) 6px 50%/1px 8px no-repeat,linear-gradient(#777,#777) 10px 50%/1px 8px no-repeat,linear-gradient(#777,#777) 14px 50%/1px 10px no-repeat,#fff}
 .price-thumb:focus-visible::-webkit-slider-thumb{outline:2px solid currentColor;outline-offset:2px}
 .price-thumb:focus-visible::-moz-range-thumb{outline:2px solid currentColor;outline-offset:2px}
 `;
@@ -51,12 +51,12 @@ function PriceField({
   };
 
   return (
-    <label className="block min-w-0 text-center">
-      <span className="mb-1 block text-xs text-dark opacity-70">{label}</span>
-      <span className="flex items-center justify-center gap-1 rounded-full border border-line px-3 py-2 text-sm font-semibold text-dark focus-within:ring-2 focus-within:ring-brand-neon">
+    <label className="block min-w-0">
+      <span className="mb-1 block text-[11px] text-dark opacity-70">{label}</span>
+      <span className="flex items-center gap-1 overflow-hidden rounded-lg border border-line px-2 py-1.5 text-[11px] font-semibold text-dark focus-within:ring-2 focus-within:ring-brand-neon">
         KES
         <input
-          className="w-full min-w-0 border-0 bg-transparent p-0 text-sm font-semibold focus:outline-none focus:ring-0"
+          className="w-full min-w-0 border-0 bg-transparent p-0 text-xs font-semibold focus:outline-none focus:ring-0"
           inputMode="numeric"
           value={draft ?? value.toLocaleString("en-US") + (suffix ?? "")}
           onBlur={commit}
@@ -95,7 +95,7 @@ export default function PriceRange({
         Price range
       </h4>
 
-      <div aria-hidden className="mx-4 mt-4 flex h-16 items-end gap-px">
+      <div aria-hidden className="mx-3 mt-3 flex h-12 items-end gap-px">
         {counts.map((count, i) => {
           const centre = ((i + 0.5) / BARS) * STEPS;
 
@@ -118,7 +118,7 @@ export default function PriceRange({
       </div>
 
       <div className="relative h-8 -translate-y-4 text-dark">
-        <div className="absolute inset-x-4 top-1/2 h-0.5 -translate-y-1/2">
+        <div className="absolute inset-x-3 top-1/2 h-0.5 -translate-y-1/2">
           <div className="h-full bg-dark opacity-15" />
           <div
             className="absolute inset-y-0 bg-brand-neon"
@@ -156,7 +156,7 @@ export default function PriceRange({
         />
       </div>
 
-      <div className="grid grid-cols-2 gap-3">
+      <div className="grid grid-cols-2 gap-2">
         <PriceField
           label="Minimum"
           value={min}
