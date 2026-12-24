@@ -52,7 +52,7 @@ export default function CategoryCarouselArea({
   return (
     <div className="swiper categories-carousel common-carousel">
       {/* <!-- section title --> */}
-      <div className={`flex items-center justify-between ${compact ? "mb-3" : "mb-16"}`}>
+      <div className={`flex items-center justify-between ${compact ? "mb-3" : "mb-4"}`}>
         <div>
           <h2 className="text-xl font-semibold xl:text-heading-5 text-dark-6">
             Browse by Category
