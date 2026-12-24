@@ -16,7 +16,6 @@ We offer **free delivery countrywide**.
 
 Ambwere Plaza, ground floor, Cannon Awori Street, Kakamega, next to Equity Bank and Premier Building.
 
-WhatsApp: [+254 747 896 429](https://wa.me/254747896429)
 
 ## Features
 
