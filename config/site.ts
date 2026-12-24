@@ -3,7 +3,7 @@ export type SiteConfig = typeof siteConfig;
 export const siteConfig = {
   name: "Litman Technologies",
   description:
-    "Shop phones, laptops and accessories in Kakamega. Order on WhatsApp, with free delivery around Kakamega.",
+    "Shop phones, laptops and accessories in Kakamega. Order on WhatsApp, with free delivery countrywide.",
   navItems: [
     {
       label: "Home",

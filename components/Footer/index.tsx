@@ -1,105 +1,56 @@
 import Link from "next/link";
 
-import AccountLinks from "./AccountLinks";
-import FooterBottom from "./FooterBottom";
-import QuickLinks from "./QuickLinks";
+const columns = [
+  {
+    title: "Shop",
+    links: [
+      ["All products", "/shop"],
+      ["Cart", "/checkout"],
+      ["Wishlist", "/wishlist"],
+      ["My account", "/signin"],
+    ],
+  },
+  {
+    title: "Help",
+    links: [
+      ["About us", "/about"],
+      ["Terms of Use", "/terms"],
+      ["Privacy Policy", "/privacy"],
+      ["Refund Policy", "/refunds"],
+    ],
+  },
+];
 
-import {
-  FacebookIcon,
-  InstagramIcon,
-  LinkedInIcon,
-  TwitterIcon,
-} from "@/app/assets/icons/social";
-import { CallIcon, EmailIcon, MapIcon } from "@/app/assets/icons";
+const link = "hover:underline underline-offset-4";
 
-const Footer = () => {
+export default function Footer() {
   return (
-    <footer className="overflow-hidden bg-card">
-      <div className="px-4 mx-auto max-w-7xl sm:px-8 xl:px-0">
-        {/* <!-- footer menu start --> */}
-        <div className="flex flex-wrap xl:flex-nowrap gap-10 xl:gap-19 xl:justify-between pt-17.5 xl:pt-22.5 pb-10 xl:pb-20">
-          <div className="max-w-[330px] w-full">
-            <h2 className="mb-7.5 text-xl font-semibold text-dark">
-              Visit or Talk to Us
-            </h2>
-
-            <ul className="flex flex-col gap-3">
-              <li className="flex gap-4.5 text-base">
-                <span className="shrink-0">
-                  <MapIcon className="fill-dark-6" height={24} width={24} />
-                </span>
-                Ground Floor Premiere Building, Cannon Awuor Street Kakamega.
-              </li>
-
-              <li>
-                <Link
-                  className="flex items-center gap-4.5 text-base"
-                  href="tel:+099 532-786-9843"
-                >
-                  <CallIcon className="fill-dark-6" height={24} width={24} />
-                  +254 701 699 766
-                </Link>
-              </li>
-
-              <li>
-                <Link
-                  className="flex items-center gap-4.5 text-base"
-                  href="mailto:support@example.com"
-                >
-                  <EmailIcon className="fill-dark-6" height={24} width={24} />
-                  support@litman.co.ke
-                </Link>
-              </li>
-            </ul>
-
-            {/* <!-- Social Links start --> */}
-            <div className="flex items-center gap-4 mt-7.5">
-              <Link
-                className="flex duration-200 ease-out hover:text-green-bright"
-                href="#"
-              >
-                <span className="sr-only">Facebook link</span>
-                <FacebookIcon />
-              </Link>
-
-              <Link
-                className="flex duration-200 ease-out hover:text-green-bright"
-                href="#"
-              >
-                <span className="sr-only">Twitter link</span>
-                <TwitterIcon />
-              </Link>
-
-              <Link
-                className="flex duration-200 ease-out hover:text-green-bright"
-                href="#"
-              >
-                <span className="sr-only">Instagram link</span>
-                <InstagramIcon />
-              </Link>
-
-              <Link
-                aria-label="Linkedin Social Link"
-                className="flex duration-200 ease-out hover:text-green-bright"
-                href="#"
-              >
-                <span className="sr-only">LinkedIn link</span>
-                <LinkedInIcon />
-              </Link>
-            </div>
-            {/* <!-- Social Links end --> */}
-          </div>
-
-          <AccountLinks />
-
-          <QuickLinks />
+    <footer className="border-t border-line bg-card text-sm text-dark">
+      <div className="mx-auto grid max-w-7xl grid-cols-2 gap-6 px-4 py-8 sm:px-8 md:grid-cols-4 xl:px-0">
+        <div className="col-span-2 space-y-1.5">
+          <p className="text-base font-bold">Litman Technologies</p>
+          <p>Ambwere Plaza, ground floor, Cannon Awori Street, Kakamega</p>
+          <p>
+            <a className={link} href="https://wa.me/254747896429">WhatsApp 0747 896 429</a>
+            {" | "}
+            <a className={link} href="tel:+254701699766">Call 0701 699 766</a>
+          </p>
+          <p><a className={link} href="mailto:support@litman.co.ke">support@litman.co.ke</a></p>
         </div>
-        {/* <!-- footer menu end --> */}
+        {columns.map((column) => (
+          <nav key={column.title} aria-label={column.title}>
+            <p className="mb-2 font-semibold">{column.title}</p>
+            <ul className="space-y-1.5">
+              {column.links.map(([label, href]) => (
+                <li key={href}><Link className={link} href={href}>{label}</Link></li>
+              ))}
+            </ul>
+          </nav>
+        ))}
       </div>
-
-      <FooterBottom />
+      <p className="border-t border-line px-4 py-3 text-center text-xs">
+        &copy; {new Date().getFullYear()} Litman Technologies. Free delivery countrywide.
+      </p>
     </footer>
   );
-};
-
-export default Footer;
+}
