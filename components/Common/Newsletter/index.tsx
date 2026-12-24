@@ -11,8 +11,8 @@ const Newsletter = () => {
                 Don&apos;t Miss Out Latest Trends & Offers
               </h2>
               <p className="text-ink">
-                Register to receive news about the latest offers & discount
-                codes
+                Get our latest offers and discount
+                codes on WhatsApp.
               </p>
             </div>
 

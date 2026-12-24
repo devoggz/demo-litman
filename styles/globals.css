@@ -714,3 +714,24 @@ main:has([data-admin]) { max-width: none !important; padding: 0 !important; }
   .hero-carousel p { font-size: 0.875rem; line-height: 1.35rem; }
   .hero-carousel a.mt-10 { display: flex; justify-content: center; margin-top: 1rem; }
 }
+
+/* phone-two-columns: New Arrivals and Best Sellers */
+@media (max-width: 639px) {
+  #new-arrivals .grid,
+  #best-sellers .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem 0.625rem; }
+
+  /* New Arrivals cards: fit the buttons into half the width */
+  #new-arrivals article img { padding: 0.5rem 0.5rem 3rem; }
+  #new-arrivals article .absolute.bottom-0 { gap: 0.375rem; padding-bottom: 0.5rem; }
+  #new-arrivals article button.w-\[38px\] { display: none; }
+  #new-arrivals article button.px-5,
+  #new-arrivals article a.px-5 { height: 38px; align-items: center; padding-inline: 0.625rem; font-size: 0.75rem; }
+  #new-arrivals article h3 { font-size: 0.875rem; line-height: 1.25rem; }
+  #new-arrivals article h3 + span { flex-wrap: wrap; column-gap: 0.5rem; font-size: 0.875rem; }
+
+  /* Best Sellers cards */
+  #best-sellers .grid .text-center { padding: 0.75rem 0.5rem 0; }
+  #best-sellers .grid h3 { font-size: 0.875rem; line-height: 1.25rem; min-height: 2.5rem; }
+  #best-sellers .grid h3 + span { flex-wrap: wrap; column-gap: 0.5rem; font-size: 0.875rem; }
+  #best-sellers .grid img { padding: 0.5rem; }
+}
