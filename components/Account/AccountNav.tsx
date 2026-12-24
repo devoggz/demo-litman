@@ -13,7 +13,7 @@ export default function AccountNav() {
   const links = [
     { href: "/account", label: "Overview", Icon: LayoutDashboard },
     { href: "/account/orders", label: "My orders", Icon: ShoppingBag },
-    { href: "/shop-with-sidebar", label: "Shop", Icon: Store },
+    { href: "/shop", label: "Shop", Icon: Store },
   ];
 
   return (

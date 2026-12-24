@@ -45,14 +45,14 @@ const HeroCarousel = ({ sliders }: { sliders: IHeroSlider[] }) => {
                 </span>
               </div>
               <h1 className="mb-3 text-xl font-semibold text-muted sm:text-3xl">
-                <Link href="/shop-with-sidebar">{slider?.product?.title}</Link>
+                <Link href="/shop">{slider?.product?.title}</Link>
               </h1>
               <p className="text-base text-muted">
                 {slider?.product?.shortDescription?.slice(0, 100)}
               </p>
               <Link
                 className="inline-flex py-3 mt-10 font-medium text-brand-black duration-200 ease-out rounded-lg text-custom-sm bg-brand-neon px-9 hover:bg-green-bright/50"
-                href="/shop-with-sidebar"
+                href="/shop"
               >
                 Shop Now
               </Link>

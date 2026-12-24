@@ -44,7 +44,7 @@ export default async function AccountPage() {
         <ul><OrderCard order={orders[0]} /></ul>
       ) : (
         <p className="rounded-2xl border border-gray-3 bg-white p-6 text-center">
-          No orders yet. <Link className="underline" href="/shop-with-sidebar">Browse the shop</Link>
+          No orders yet. <Link className="underline" href="/shop">Browse the shop</Link>
         </p>
       )}
     </div>

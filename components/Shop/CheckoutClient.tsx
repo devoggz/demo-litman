@@ -20,7 +20,7 @@ export default function CheckoutClient() {
         </h1>
         <Link
           className="inline-block rounded-full bg-brand-neon px-6 py-3 font-bold text-brand-black"
-          href="/shop-with-sidebar"
+          href="/shop"
         >
           Browse products
         </Link>

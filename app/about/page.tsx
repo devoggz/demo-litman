@@ -26,7 +26,7 @@ export default function AboutPage() {
       </p>
       <Link
         className="inline-block rounded-full bg-brand-neon px-6 py-3 font-bold text-brand-black"
-        href="/shop-with-sidebar"
+        href="/shop"
       >
         Shop now
       </Link>

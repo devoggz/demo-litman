@@ -23,7 +23,7 @@ const BestSeller = async () => {
         <div className="text-center mt-12.5">
           <Link
             className="inline-flex font-medium text-custom-sm py-3 px-7 sm:px-12.5 rounded-lg border-gray-3 border bg-gray-1 text-dark-6 ease-out duration-200 hover:bg-green-bright hover:text-white hover:border-transparent"
-            href="/shop-with-sidebar"
+            href="/shop"
           >
             View All
           </Link>

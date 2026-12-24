@@ -20,8 +20,8 @@ const iconButton =
   "relative inline-flex h-11 w-11 items-center justify-center rounded-full text-ink transition hover:bg-soft hover:text-accent";
 
 const searchCategories = [
-  { title: "Phones & Tablets", path: "/category/mobile" },
-  { title: "Laptops & PC", path: "/category/laptops" },
+  { title: "Phones & Tablets", path: "/shop/mobile" },
+  { title: "Laptops & PC", path: "/shop/laptops" },
   ...categoryLinks,
 ];
 
@@ -36,7 +36,7 @@ function Search() {
 
     if (q.trim()) params.set("q", q.trim());
     if (category) params.set("category", category);
-    router.push(`/shop-with-sidebar?${params}`);
+    router.push(`/shop?${params}`);
   };
 
   return (

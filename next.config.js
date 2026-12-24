@@ -2,6 +2,12 @@
 const nextConfig = {
   experimental: { serverActions: { bodySizeLimit: "4mb" } },
   reactStrictMode: false,
+  async redirects() {
+    return [
+      { source: "/shop-with-sidebar", destination: "/shop", permanent: true },
+      { source: "/category/:slug", destination: "/shop/:slug", permanent: true },
+    ];
+  },
   async headers() {
     // browsers must always check for a newer service worker
     return [{ source: "/sw.js", headers: [{ key: "Cache-Control", value: "no-cache" }] }];

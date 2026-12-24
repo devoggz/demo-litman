@@ -50,7 +50,7 @@ export default function WishlistClient() {
           </p>
           <button
             className="px-6 py-3 bg-dark-6 text-white rounded-lg hover:bg-green-bright transition"
-            onClick={() => router.push("/shop-with-sidebar")}
+            onClick={() => router.push("/shop")}
           >
             Browse products
           </button>

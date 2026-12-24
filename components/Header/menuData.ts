@@ -1,12 +1,12 @@
-const shop = "/shop-with-sidebar";
+const shop = "/shop";
 
 export const categoryLinks = [
-  { title: "Power & Charging", path: "/category/power" },
-  { title: "Audio", path: "/category/audio" },
-  { title: "Smartwatches", path: "/category/watches" },
-  { title: "Accessories", path: "/category/accessories" },
-  { title: "Personal Care", path: "/category/care" },
-  { title: "Home Appliances", path: "/category/appliances" },
+  { title: "Power & Charging", path: "/shop/power" },
+  { title: "Audio", path: "/shop/audio" },
+  { title: "Smartwatches", path: "/shop/watches" },
+  { title: "Accessories", path: "/shop/accessories" },
+  { title: "Personal Care", path: "/shop/care" },
+  { title: "Home Appliances", path: "/shop/appliances" },
 ];
 
 export const brandLinks = ["Oraimo", "Itel", "Tecno"].map((title) => ({
@@ -15,8 +15,8 @@ export const brandLinks = ["Oraimo", "Itel", "Tecno"].map((title) => ({
 }));
 
 export const mainLinks = [
-  { title: "Phones", path: "/category/mobile" },
-  { title: "Laptops", path: "/category/laptops" },
+  { title: "Phones", path: "/shop/mobile" },
+  { title: "Laptops", path: "/shop/laptops" },
   { title: "All Products", path: shop },
   { title: "New Arrivals", path: "/#new-arrivals" },
   { title: "Best Sellers", path: "/#best-sellers" },
