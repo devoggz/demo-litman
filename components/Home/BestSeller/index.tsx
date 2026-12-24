@@ -1,7 +1,7 @@
 import Link from "next/link";
 
 import BestSellerSectionTitle from "./BestSellerSectionTitle";
-import SingleItem from "./SingleItem";
+import ProductItem from "@/components/Common/ProductItem";
 
 import { getHomePicks } from "@/components/Home/pickProducts";
 
@@ -16,7 +16,7 @@ const BestSeller = async () => {
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-7.5">
           {bestSellProducts.length > 0 &&
             bestSellProducts.map((item, key) => (
-              <SingleItem key={key} item={item} />
+              <ProductItem key={key} item={item} />
             ))}
         </div>
 
