@@ -2,6 +2,10 @@
 const nextConfig = {
   experimental: { serverActions: { bodySizeLimit: "4mb" } },
   reactStrictMode: false,
+  async headers() {
+    // browsers must always check for a newer service worker
+    return [{ source: "/sw.js", headers: [{ key: "Cache-Control", value: "no-cache" }] }];
+  },
   outputFileTracingIncludes: {
     "/**": ["./app/lib/local-db/data/**/*.json"],
   },

@@ -661,3 +661,20 @@ body:has([data-admin]) footer { display: none; }
 
 /* full-width-admin: dashboards ignore the shop's centred, padded wrapper */
 main:has([data-admin]) { max-width: none !important; padding: 0 !important; }
+
+
+/* mobile-compact: everything sized in rem shrinks together on phones */
+@media (max-width: 639px) {
+  html { font-size: 15px; }
+  /* 16px fields stop iPhones zooming in */
+  input, select, textarea { font-size: 16px !important; }
+  main h1.text-3xl, main .text-3xl.font-bold { font-size: 1.375rem; line-height: 1.8rem; }
+  main .text-heading-3 { font-size: 1.75rem; line-height: 2.1rem; }
+  main section.py-20 { padding-block: 2.5rem; }
+  main .pb-20 { padding-bottom: 2.5rem; }
+  main .gap-7\.5 { gap: 0.875rem; }
+  main .min-h-\[500px\] { min-height: 18rem; }
+  main .hero-carousel .py-10 { padding-block: 1.25rem; }
+  main .hero-carousel .mt-10 { margin-top: 1rem; }
+  main .hero-carousel img { max-height: 15rem; width: auto; }
+}

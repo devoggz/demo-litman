@@ -13,7 +13,7 @@ const BestSeller = async () => {
       <div className="w-full px-4 mx-auto max-w-7xl sm:px-8 mb-16 xl:px-0">
         <BestSellerSectionTitle />
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-7.5">
+        <div className="grid grid-cols-2 lg:grid-cols-3 gap-3 sm:gap-7.5">
           {bestSellProducts.length > 0 &&
             bestSellProducts.map((item, key) => (
               <SingleItem key={key} item={item} />

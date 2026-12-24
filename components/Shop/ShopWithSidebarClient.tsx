@@ -146,7 +146,7 @@ export default function ShopWithSidebarClient({
         {/*</div>*/}
 
         {/* Products Grid */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-x-7.5 gap-y-9">
+        <div className="grid grid-cols-2 xl:grid-cols-3 gap-x-3 gap-y-6 sm:gap-x-7.5 sm:gap-y-9">
           {currentProducts.length > 0 ? (
             currentProducts.map((item) => (
               <ProductItem key={item.id} item={item} />

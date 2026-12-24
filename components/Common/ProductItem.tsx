@@ -110,7 +110,7 @@ const ProductItem = ({ item }: Props) => {
         >
           <Image
             alt={item.title || "product-image"}
-            className="absolute inset-0 h-full w-full object-contain p-4"
+            className="absolute inset-0 h-full w-full object-contain p-4 max-sm:p-2 max-sm:pb-12"
             height={250}
             src={defaultVariant?.image ? defaultVariant.image : ""}
             width={250}
@@ -129,10 +129,10 @@ const ProductItem = ({ item }: Props) => {
             ) : null}
           </div>
 
-          <div className="absolute bottom-0 left-0 flex w-full translate-y-full items-center justify-center gap-2.5 pb-5 duration-200 ease-linear group-hover:translate-y-0">
+          <div className="absolute bottom-0 left-0 flex w-full translate-y-full items-center justify-center gap-2.5 pb-5 duration-200 ease-linear group-hover:translate-y-0 max-sm:gap-1.5 max-sm:pb-2 [@media(hover:none)]:translate-y-0">
             <Tooltip content="Quick View" placement="top">
               <button
-                className="flex h-[38px] w-[38px] items-center justify-center rounded-lg bg-page text-dark-6 hover:text-green-bright"
+                className="max-sm:hidden flex h-[38px] w-[38px] items-center justify-center rounded-lg bg-page text-dark-6 hover:text-green-bright"
                 type="button"
                 onClick={(e) => {
                   e.stopPropagation();
@@ -152,7 +152,7 @@ const ProductItem = ({ item }: Props) => {
               </div>
             ) : (
               <button
-                className="inline-flex h-[38px] rounded-lg bg-dark-6 px-5 py-2 text-custom-sm font-medium text-white duration-200 ease-out hover:bg-green-bright"
+                className="inline-flex h-[38px] rounded-lg bg-dark-6 px-5 py-2 text-custom-sm max-sm:h-[38px] max-sm:items-center max-sm:px-3 max-sm:text-xs font-medium text-white duration-200 ease-out hover:bg-green-bright"
                 disabled={item.quantity < 1}
                 type="button"
                 onClick={(e) => {
@@ -175,11 +175,11 @@ const ProductItem = ({ item }: Props) => {
         </div>
       </div>
 
-      <h3 className="mb-1.5 line-clamp-1 text-base font-semibold text-dark-6 duration-200 ease-out hover:text-green-bright">
+      <h3 className="mb-1.5 line-clamp-2 sm:line-clamp-1 text-sm sm:text-base font-semibold text-dark-6 duration-200 ease-out hover:text-green-bright">
         {item.title}
       </h3>
 
-      <span className="flex items-center gap-2 text-base font-medium">
+      <span className="flex flex-wrap items-center gap-x-2 text-sm sm:text-base font-medium">
         {item.discountedPrice && (
           <span className="text-dark-4 line-through">
             {formatPrice(item.price)}

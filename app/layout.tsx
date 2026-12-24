@@ -3,6 +3,7 @@ import { Metadata, Viewport } from "next";
 import clsx from "clsx";
 import React from "react";
 
+import PwaApp from "@/components/Common/PwaApp";
 import { siteConfig } from "@/config/site";
 import { fontSans } from "@/config/fonts";
 import { siteUrl } from "@/config/url";
@@ -16,6 +17,8 @@ export const metadata: Metadata = {
   description: siteConfig.description,
   openGraph: { type: "website", siteName: siteConfig.name, locale: "en_KE" },
   twitter: { card: "summary_large_image" },
+  appleWebApp: { capable: true, title: "Litman", statusBarStyle: "default" },
+  icons: { apple: "/icons/apple-touch-icon.png" },
 };
 
 export const viewport: Viewport = {
@@ -50,6 +53,7 @@ export default function RootLayout({
             {children}
           </main>
         </div>
+        <PwaApp />
       </body>
     </html>
   );
