@@ -1,34 +1,36 @@
 [
   {
     "id": 1,
-    "bannerName": "oraimo SpaceBuds",
-    "bannerImage": "/images/hero/ear02.png",
+    "bannerName": "Oraimo SpaceBuds 2 AI ANC",
+    "bannerImage": "/images/products-local/ORAIMO-OTW-631.png",
     "slug": "summer-sale-banner",
-    "productId": "prod_001",
-    "subtitle": "Hybrid ANC True Wireless Earbuds",
+    "productId": "p_oraimo-otw-631",
+    "subtitle": "Grey / Magenta, AI ANC, Bluetooth 6.0, 45 hrs",
     "createdAt": "2024-01-15T10:00:00.000Z",
     "updatedAt": "2024-01-20T15:30:00.000Z",
     "product": {
-      "price": 4999.99,
-      "discountedPrice": 4599.99,
-      "title": "oraimo SpaceBuds",
-      "slug": "oraimo-spaceBuds"
+      "price": 4320,
+      "discountedPrice": null,
+      "title": "Oraimo SpaceBuds 2 AI ANC",
+      "slug": "oraimo-spacebuds-2-ai-anc-otw-631",
+      "shortDescription": "Grey / Magenta, AI ANC, Bluetooth 6.0, 45 hrs"
     }
   },
   {
     "id": 2,
-    "bannerName": "5G Routers",
-    "bannerImage": "/images/hero/airtel-5g.png",
+    "bannerName": "Oppo Reno 15F 5G (512+12)",
+    "bannerImage": "/images/products-local/OPPO-RENO-15F-5G-512-PLUS-12.webp",
     "slug": "new-arrivals-banner",
-    "productId": "prod_002",
-    "subtitle": "Built to perform reliably in all conditions.",
+    "productId": "p_oppo-reno-15f-5g-512-plus-12",
+    "subtitle": "5G phone, 512GB storage",
     "createdAt": "2024-01-16T10:00:00.000Z",
     "updatedAt": "2024-01-21T15:30:00.000Z",
     "product": {
-      "price": 5999.99,
-      "discountedPrice": 2999,
-      "title": "5G Smart Connect",
-      "slug": "smart-connect"
+      "price": 51500,
+      "discountedPrice": null,
+      "title": "Oppo Reno 15F 5G (512+12)",
+      "slug": "oppo-reno-15f-5g-512-plus-12",
+      "shortDescription": "Oppo Reno 15F 5G (512+12)"
     }
   }
 ]

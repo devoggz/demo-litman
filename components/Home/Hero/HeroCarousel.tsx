@@ -34,25 +34,20 @@ const HeroCarousel = ({ sliders }: { sliders: IHeroSlider[] }) => {
         <SwiperSlide key={key} className="h-full">
           <div className="flex flex-col-reverse items-center justify-center bg-card h-full sm:flex-row">
             <div className="max-w-[396px] py-10 sm:py-8 lg:py-24.5 pl-4 z-10 sm:pl-7.5 lg:pl-8">
-              <div className="flex items-center gap-4 mb-5">
-                <span className="block font-bold text-heading-3 sm:text-[58px] text-accent">
-                  {slider?.discountRate}%
-                </span>
-                <span className="block text-sm uppercase text-muted sm:text-xl sm:leading-6">
-                  Sale
-                  <br />
-                  Off
-                </span>
-              </div>
+              {!!slider.product?.discountedPrice && slider.product.discountedPrice < slider.product.price && (
+                <p className="mb-5 text-3xl font-bold text-accent">
+                  {Math.round((1 - slider.product.discountedPrice / slider.product.price) * 100)}% off
+                </p>
+              )}
               <h1 className="mb-3 text-xl font-semibold text-muted sm:text-3xl">
-                <Link href="/shop">{slider?.product?.title}</Link>
+                <Link href={`/products/${slider.product?.slug}`}>{slider.product?.title}</Link>
               </h1>
               <p className="text-base text-muted">
                 {slider?.product?.shortDescription?.slice(0, 100)}
               </p>
               <Link
                 className="inline-flex py-3 mt-10 font-medium text-brand-black duration-200 ease-out rounded-lg text-custom-sm bg-brand-neon px-9 hover:bg-green-bright/50"
-                href="/shop"
+                href={`/products/${slider.product?.slug}`}
               >
                 Shop Now
               </Link>

@@ -22,9 +22,9 @@ export default function HeroBannerItem({
             <p className="text-sm text-muted">{bannerItem?.subtitle}</p>
           </div>
           <div>
-            <p className="font-medium text-muted text-xs mb-1.5 uppercase">
-              limited time offer
-            </p>
+            {!!bannerItem?.product?.discountedPrice && (
+              <p className="font-medium text-muted text-xs mb-1.5">Offer price</p>
+            )}
             <span className="flex items-center gap-2.5">
               <span className="font-bold text-md text-muted">
                 {formatPrice(

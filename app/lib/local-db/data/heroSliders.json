@@ -2,52 +2,52 @@
   {
     "id": 1,
     "sliderName": "Featured Deal",
-    "sliderImage": "/images/hero/hero-04.png",
-    "discountRate": 20,
+    "sliderImage": "/images/products-local/ORAIMO-OBS-682.png",
+    "discountRate": 0,
     "slug": "featured-deal-slider",
-    "productId": "prod_003",
+    "productId": "p_oraimo-obs-682",
     "createdAt": "2024-01-15T10:00:00.000Z",
     "updatedAt": "2024-01-20T15:30:00.000Z",
     "product": {
-      "price": 299.99,
-      "discountedPrice": 239.99,
-      "title": "SpaceBox Max 200W Auracast",
-      "slug": "ultra-hd-4k-monitor",
-      "shortDescription": "Feel the Beat, Command the Crowd"
+      "price": 9190,
+      "discountedPrice": null,
+      "title": "Oraimo SpaceBox Pro 80W 2.1 Speaker",
+      "slug": "oraimo-spacebox-pro-80w-2-1-speaker-obs-682",
+      "shortDescription": "Karaoke support, 24 hrs, shoulder strap"
     }
   },
   {
     "id": 2,
     "sliderName": "Best Seller",
-    "sliderImage": "/images/hero/slider-4.png",
-    "discountRate": 15,
+    "sliderImage": "/images/products-local/ORAIMO-OSW-814.webp",
+    "discountRate": 0,
     "slug": "best-seller-slider",
-    "productId": "prod_004",
+    "productId": "p_oraimo-osw-814",
     "createdAt": "2024-01-16T10:00:00.000Z",
     "updatedAt": "2024-01-21T15:30:00.000Z",
     "product": {
-      "price": 199.99,
-      "discountedPrice": 169.99,
-      "title": "Oraimo AMOLED IP68 Smart Watch",
-      "slug": "mechanical-gaming-keyboard",
-      "shortDescription": "The watch has diverse built-in gadgets to meet your various daily usage scenarios."
+      "price": 4490,
+      "discountedPrice": null,
+      "title": "Oraimo Watch Nova 2 AMOLED",
+      "slug": "oraimo-watch-nova-2-amoled-osw-814",
+      "shortDescription": "2.01\" AMOLED, 20 days"
     }
   },
   {
     "id": 3,
     "sliderName": "Limited Edition",
-    "sliderImage": "/images/hero/slider-5.png",
-    "discountRate": 25,
+    "sliderImage": "/images/products-local/ITEL-AIRFRYER-5L.webp",
+    "discountRate": 0,
     "slug": "limited-edition-slider",
-    "productId": "prod_005",
+    "productId": "p_itel-airfryer-5l",
     "createdAt": "2024-01-17T10:00:00.000Z",
     "updatedAt": "2024-01-22T15:30:00.000Z",
     "product": {
-      "price": 399.99,
-      "discountedPrice": 299.99,
-      "title": "SmartAirFryer 1500W Cooking ",
-      "slug": "professional-graphics-tablet",
-      "shortDescription": "oraimo SmartAirFryer offers the ultimate crispy experience with less oil."
+      "price": 7500,
+      "discountedPrice": null,
+      "title": "Itel Air Fryer 5L",
+      "slug": "itel-air-fryer-5l-airfryer-5l",
+      "shortDescription": "Itel Air Fryer 5L"
     }
   }
 ]
