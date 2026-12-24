@@ -682,3 +682,35 @@ main:has([data-admin]) { max-width: none !important; padding: 0 !important; }
 @media (max-width: 639px) {
   main .pt-35:not([data-admin]) { padding-top: 1rem; }
 }
+
+/* phone-spacing: one 12px gutter, matching the menu icon */
+@media (max-width: 639px) {
+  main.container:not(:has([data-admin])) { padding-inline: 0.75rem !important; }
+  /* wrappers inside the page must not add a second gutter */
+  main.container .max-w-7xl,
+  main.container .container,
+  main.container .max-w-\[1060px\],
+  main.container .pt-35:not([data-admin]) { padding-inline: 0 !important; }
+  main.container footer .max-w-7xl { padding-inline: 0.75rem !important; }
+
+  /* space between sections */
+  main.container section.py-20 { padding-block: 1.5rem; }
+  main.container section.pt-15,
+  main.container section.pt-17\.5 { padding-top: 1.5rem; }
+  main.container section.pb-\[60px\],
+  main.container section .pb-16 { padding-bottom: 1.5rem; }
+  main.container section .mb-16 { margin-bottom: 1.5rem; }
+  main.container .pb-20 { padding-bottom: 2rem; }
+  main.container .gap-7\.5 { gap: 0.75rem; }
+  main.container section > .pt-16 { padding-top: 0.25rem; }
+  main.container .gap-5.grid { gap: 0.75rem; }
+
+  /* hero: picture, offer, then a full-width button */
+  .hero-carousel img { width: auto; height: 13.5rem; object-fit: contain; margin-top: 1rem; }
+  .hero-carousel .max-w-\[396px\] { width: 100%; max-width: none; padding: 0.75rem 1.25rem 2.5rem; }
+  .hero-carousel .mb-5 { margin-bottom: 0.5rem; }
+  .hero-carousel .text-heading-3 { font-size: 2rem; line-height: 2.25rem; }
+  .hero-carousel h1 { font-size: 1.125rem; line-height: 1.5rem; margin-bottom: 0.25rem; }
+  .hero-carousel p { font-size: 0.875rem; line-height: 1.35rem; }
+  .hero-carousel a.mt-10 { display: flex; justify-content: center; margin-top: 1rem; }
+}
