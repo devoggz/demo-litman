@@ -226,7 +226,7 @@ const MainHeader = ({ headerData }: { headerData?: HeaderSetting | null }) => {
           </div>
         </div>
 
-        <div className="px-4 pb-2 sm:px-6 lg:hidden">
+        <div className="hidden px-4 pb-2 sm:block sm:px-6 lg:hidden">
           <Search />
         </div>
       </header>
@@ -258,7 +258,7 @@ const MainHeader = ({ headerData }: { headerData?: HeaderSetting | null }) => {
                 alt="Logo"
                 className="hidden dark:block h-10 w-auto"
                 height={40}
-                src="/litman-dark.png"
+                src="/images/logo/litman-dark.svg"
                 width={100}
               />
               <button

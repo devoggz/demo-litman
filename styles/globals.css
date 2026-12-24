@@ -662,19 +662,23 @@ body:has([data-admin]) footer { display: none; }
 /* full-width-admin: dashboards ignore the shop's centred, padded wrapper */
 main:has([data-admin]) { max-width: none !important; padding: 0 !important; }
 
+/* half-shadows: every component shadow at half its previous strength */
+@theme {
+  --shadow-xs: 0 1px 2px 0 rgb(0 0 0 / 0.025);
+  --shadow-sm: 0 1px 3px 0 rgb(0 0 0 / 0.05), 0 1px 2px -1px rgb(0 0 0 / 0.05);
+  --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.05), 0 2px 4px -2px rgb(0 0 0 / 0.05);
+  --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.05), 0 4px 6px -4px rgb(0 0 0 / 0.05);
+  --shadow-xl: 0 20px 25px -5px rgb(0 0 0 / 0.05), 0 8px 10px -6px rgb(0 0 0 / 0.05);
+  --shadow-2xl: 0 25px 50px -12px rgb(0 0 0 / 0.125);
+  --shadow-1: 0px 1px 2px 0px rgba(166, 175, 195, 0.125);
+  --shadow-2: 0px 6px 24px 0px rgba(235, 238, 251, 0.2), 0px 2px 4px 0px rgba(148, 163, 184, 0.025);
+  --shadow-3: 0px 2px 16px 0px rgba(13, 10, 44, 0.06);
+  --shadow-testimonial: 0px 0px 4px 0px rgba(148, 163, 184, 0.05), 0px 6px 12px 0px rgba(224, 227, 238, 0.225);
+}
+.bg-card.rounded-xl, .bg-card.rounded-2xl, .bg-white.rounded-xl { box-shadow: 0 8px 24px rgb(4 13 8 / 0.04); }
+.dark .bg-card.rounded-xl, .dark .bg-card.rounded-2xl, .dark .bg-white.rounded-xl { box-shadow: 0 10px 30px rgb(0 0 0 / 0.3); }
 
-/* mobile-compact: everything sized in rem shrinks together on phones */
+/* phone-header: no search bar below 640px */
 @media (max-width: 639px) {
-  html { font-size: 15px; }
-  /* 16px fields stop iPhones zooming in */
-  input, select, textarea { font-size: 16px !important; }
-  main h1.text-3xl, main .text-3xl.font-bold { font-size: 1.375rem; line-height: 1.8rem; }
-  main .text-heading-3 { font-size: 1.75rem; line-height: 2.1rem; }
-  main section.py-20 { padding-block: 2.5rem; }
-  main .pb-20 { padding-bottom: 2.5rem; }
-  main .gap-7\.5 { gap: 0.875rem; }
-  main .min-h-\[500px\] { min-height: 18rem; }
-  main .hero-carousel .py-10 { padding-block: 1.25rem; }
-  main .hero-carousel .mt-10 { margin-top: 1rem; }
-  main .hero-carousel img { max-height: 15rem; width: auto; }
+  main .pt-35:not([data-admin]) { padding-top: 1rem; }
 }

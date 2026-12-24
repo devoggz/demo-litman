@@ -10,7 +10,7 @@ const NewArrival = async () => {
     <section className="overflow-hidden pt-15 scroll-mt-36" id="new-arrivals">
       <div className="max-w-7xl w-full mx-auto px-4 sm:px-8 xl:px-0">
         <NewArrivalTitle />
-        <div className="grid grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-x-3 gap-y-6 sm:gap-x-7.5 sm:gap-y-9">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-x-7.5 gap-y-9">
           {newProducts.map((item, key) => (
             <ProductItem key={key} item={item} />
           ))}

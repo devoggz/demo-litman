@@ -1,6 +1,6 @@
 // Pages always come from the network so prices and stock stay current.
 // Only static files and pictures are cached.
-const CACHE = "litman-v1";
+const CACHE = "litman-v2";
 const OFFLINE = "/offline.html";
 const CACHEABLE = /^\/(_next\/static|images|icons|api\/images)\//;
 
